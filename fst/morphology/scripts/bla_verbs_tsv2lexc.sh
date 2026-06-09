@@ -31,32 +31,41 @@ gawk -F"\t" '{
   else
     check="";  
 
-  if(notes!="")
-    initlexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, initial, contlex, notes);
-  else
-    initlexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, initial, contlex);
-  if(check=="")
-    initstems[pos]=initstems[pos] initlexc;
-  else
-    initstems[pos]=initstems[pos] "! CHECK: " initlexc;
+  if(initial!="")
+    {
+      if(notes!="")
+        initlexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, initial, contlex, notes);
+      else
+        initlexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, initial, contlex);
+      if(check=="")
+        initstems[pos]=initstems[pos] initlexc;
+      else
+        initstems[pos]=initstems[pos] "! CHECK: " initlexc;
+    }
 
-  if(notes!="")
-    personlexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, initial, contlex, notes);
-  else
-    personlexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, initial, contlex);
-  if(check=="")
-    personstems[pos]=personstems[pos] elselexc;
-  else
-    personstems[pos]=personstems[pos] "! CHECK: " elselexc;
+  if(person!="")
+    {
+      if(notes!="")
+        personlexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, person, contlex, notes);
+      else
+        personlexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, person, contlex);
+      if(check=="")
+        personstems[pos]=personstems[pos] personlexc;
+      else
+        personstems[pos]=personstems[pos] "! CHECK: " personlexc;
+    }
 
-  if(notes!="")
-    elselexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, initial, contlex, notes);
-  else
-    elselexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, initial, contlex);
-  if(check=="")
-    elsestems[pos]=elsestems[pos] elselexc;
-  else
-    elsestems[pos]=elsestems[pos] "! CHECK: " elselexc;
+  if(elsewhere!="")
+    {
+      if(notes!="")
+        elselexc=sprintf("%s%s:%s%s %s ; ! %s\n", flags, stem, flags, elsewhere, contlex, notes);
+      else
+        elselexc=sprintf("%s%s:%s%s %s ;\n", flags, stem, flags, elsewhere, contlex);
+      if(check=="")
+        elsestems[pos]=elsestems[pos] elselexc;
+      else
+        elsestems[pos]=elsestems[pos] "! CHECK: " elselexc;
+    }
 
 }
 END {
