@@ -11,7 +11,7 @@ cat \
 ./defs/multichars.lexc \
 ./defs/root.lexc \
 ./affixes/prefixes.lexc \
-./affixes/prestems.lexc \
+./stems/prestems.lexc \
 ./stems/verb_stems.lexc \
 ./affixes/verb_suffixes.lexc \
 ./stems/noun_indep_stems.lexc \
