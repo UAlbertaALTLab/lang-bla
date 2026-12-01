@@ -622,7 +622,7 @@ LEXICON ENCLITICS_BOUND
 +PRO+D%0Pl:%>aistsi # ;
 
 LEXICON VERB_DER_NOM_SUFFIXES
-+Der/Nom:0                     NOUN_SUFFIXES "weight: 15" ;
++Der/Nom:0                     NOUN_SUFFIXES "weight: 10" ; ! consider making this cost more bc it's zero-marked?
 +Der/Nom2:%>n                  NOUN_SUFFIXES "weight: 10" ;
 +Der/Nom3:%>i2hsin             NOUN_SUFFIXES "weight: 10" ;
 +Der/Nom4:%>hp                 NOUN_SUFFIXES "weight: 10" ;
