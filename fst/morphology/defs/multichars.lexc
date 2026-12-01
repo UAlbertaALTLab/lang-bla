@@ -2,9 +2,16 @@
 
 
 Multichar_Symbols
-!! Morphophonemic special characters
-a3
+
+! Special_characters
 i2
+i3
+í2
+í3
+a2
+a3
+a4
+o2
 m2
 m3
 m4
@@ -17,23 +24,6 @@ x1
 x2
 x21
 x3
-í2
-í3
-
-
-! Special_characters
-i2
-i3
-i2
-i3
-í3
-a2
-a3
-a4
-o2
-m2
-n2
-s2
 y2
 '
 %^SP
@@ -1186,36 +1176,6 @@ PS/ipssit+
 @R.count1.T@
 @R.count1.A@
 
-! Special_characters
-i2
-i3
-i2
-i3
-a2
-a3
-a4
-o2
-m2
-n2
-s2
-y2
-'
-%^SP
-%<
-%>
-%^RCPR
-%^DEM
-%^BNF
-%^DIS
-%^INV
-%^AIM
-%^DIPH
-%^VLV
-%^IMP
-%^PRO
-%^3MM
-%^IC
-%^POSS
 
 ! Previously missing
 GlotReductRule
