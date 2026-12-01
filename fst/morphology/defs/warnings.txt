@@ -1,0 +1,724 @@
+Warning: multichar symbol 'í3' used but not defined
+Warning: multichar symbol 'í3' used but not defined
+Defined 'Ix'
+Warning: multichar symbol 'í3' used but not defined
+Warning: multichar symbol 'á3' used but not defined
+Warning: multichar symbol 'á4' used but not defined
+Warning: multichar symbol 'ó2' used but not defined
+Warning: multichar symbol 'í3' used but not defined
+Warning: multichar symbol 'á3' used but not defined
+Warning: multichar symbol 'á4' used but not defined
+Warning: multichar symbol 'ó2' used but not defined
+Defined 'Vshort'
+Defined 'Vlong'
+Warning: multichar symbol 'Vshort' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Vshort' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Defined 'Vowel'
+Defined 'Vacc'
+Defined 'Cshort'
+Defined 'Clong'
+Warning: multichar symbol 'Cshort' used but not defined
+Warning: multichar symbol 'Clong' used but not defined
+Warning: multichar symbol 'Cshort' used but not defined
+Warning: multichar symbol 'Clong' used but not defined
+Defined 'Consonant'
+Defined 'Gx'
+Defined 'rmAccent'
+Defined 'y2iRule'
+Defined 'y22yRule'
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Defined 'shortPrefix'
+Defined 'rmSP'
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'weakm'
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Defined 'rcprRule'
+Defined 'rmRcpr'
+Defined 'bnfRule'
+Defined 'rmBnf'
+Defined 'Demwa20Rule'
+Defined 'DemPli20Rule'
+Defined 'Demtrigger20'
+Defined 'Invo20Rule'
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Defined 'Invo2ooRule'
+Defined 'Invtrigger20'
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Defined '3MMsuffixRule'
+Defined '3MMtrigger20'
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Defined 'VLVsuffixRule'
+Defined 'VLVtrigger20'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'IMPsuffixRule1'
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'IMPsuffixRule2'
+Warning: multichar symbol 'IMPsuffixRule1' used but not defined
+Warning: multichar symbol 'IMPsuffixRule2' used but not defined
+Warning: multichar symbol 'IMPsuffixRule1' used but not defined
+Warning: multichar symbol 'IMPsuffixRule2' used but not defined
+Defined 'IMPsuffixRule'
+Defined 'IMPit2istRule'
+Defined 'IMPtrigger20'
+Defined 'a20ProRule'
+Defined 'i20ProRule'
+Defined 'PROtrigger20'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'ICpastRule'
+Defined 'ICpastii20'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'ICimpRule'
+Defined 'ICtrigger20'
+Warning: multichar symbol 'Cshort' used but not defined
+Warning: multichar symbol 'Cshort' used but not defined
+Defined 'Ck2kkRule'
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Defined 'imRule1'
+Defined 'imRule2'
+Warning: multichar symbol 'imRule1' used but not defined
+Warning: multichar symbol 'imRule2' used but not defined
+Warning: multichar symbol 'imRule1' used but not defined
+Warning: multichar symbol 'imRule2' used but not defined
+Defined 'imRule'
+Defined 'AIMtrigger20'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'nonpermCRule'
+Defined 'pluralPossSuffixRule'
+Defined 'POSStrigger20'
+Defined 'iaa2aaRule'
+Defined 'i2deletion'
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'oaawaRule'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Defined 'pastPrefix'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Defined 'pastPrefixSik'
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'Dipthongization'
+Defined 'wyVarRule1'
+Defined 'wyVarRule2'
+Warning: multichar symbol 'wyVarRule1' used but not defined
+Warning: multichar symbol 'wyVarRule2' used but not defined
+Warning: multichar symbol 'wyVarRule1' used but not defined
+Warning: multichar symbol 'wyVarRule2' used but not defined
+Defined 'wyVarRule'
+Defined 'DIPHtrigger20'
+Defined 'moveDur'
+Defined 'sInsRule2'
+Defined 'h2ssRule'
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'sConnRuleA'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'sConnRuleB'
+Defined 'oReplaceRule'
+Defined 'wi2oRuleA1'
+Defined 'wi2oRuleA2'
+Defined 'wi2oRuleB1'
+Defined 'wi2oRuleB2'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'k2ksRule'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'i2yRule'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'o2wRule'
+Warning: multichar symbol 'i2yRule' used but not defined
+Warning: multichar symbol 'o2wRule' used but not defined
+Warning: multichar symbol 'i2yRule' used but not defined
+Warning: multichar symbol 'o2wRule' used but not defined
+Defined 'Vowel2GlideRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'ii2iRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'aa2aRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Defined 'oo2oRule'
+Warning: multichar symbol 'ii2iRule' used but not defined
+Warning: multichar symbol 'aa2aRule' used but not defined
+Warning: multichar symbol 'oo2oRule' used but not defined
+Warning: multichar symbol 'ii2iRule' used but not defined
+Warning: multichar symbol 'aa2aRule' used but not defined
+Warning: multichar symbol 'oo2oRule' used but not defined
+Defined 'VV2VRule'
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'iLossRule'
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Ix' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'iAbsorbRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'tAffricRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'ihLossRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'ihs2ssRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'iihs2issRule'
+Warning: multichar symbol 'ihs2ssRule' used but not defined
+Warning: multichar symbol 'iihs2issRule' used but not defined
+Warning: multichar symbol 'ihs2ssRule' used but not defined
+Warning: multichar symbol 'iihs2issRule' used but not defined
+Defined 'PresibRule'
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'WeakGlide'
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Defined 'GlideInitial'
+Warning: multichar symbol 'WeakGlide' used but not defined
+Warning: multichar symbol 'GlideInitial' used but not defined
+Warning: multichar symbol 'WeakGlide' used but not defined
+Warning: multichar symbol 'GlideInitial' used but not defined
+Defined 'GlideLossRule'
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Gx' used but not defined
+Defined 'GlideReductRule'
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'iyiReductRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'PostsibRule'
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vowel' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'GlotMetaRule'
+Warning: multichar symbol 'Vshort' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Vshort' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vlong' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'GlotLossRule'
+Defined 'Glot2aRule'
+Defined 'Glot2oRule'
+Warning: multichar symbol 'Glot2aRule' used but not defined
+Warning: multichar symbol 'Glot2oRule' used but not defined
+Warning: multichar symbol 'Glot2aRule' used but not defined
+Warning: multichar symbol 'Glot2oRule' used but not defined
+Defined 'GlotAssRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'GlotReductRule'
+Defined 'aEpenRule'
+Defined 'iEpenRule'
+Defined 'oEpenRule'
+Warning: multichar symbol 'aEpenRule' used but not defined
+Warning: multichar symbol 'iEpenRule' used but not defined
+Warning: multichar symbol 'oEpenRule' used but not defined
+Warning: multichar symbol 'aEpenRule' used but not defined
+Warning: multichar symbol 'iEpenRule' used but not defined
+Warning: multichar symbol 'oEpenRule' used but not defined
+Defined 'VowelEpenRule'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Defined 'sss2ssRule'
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'aAccentRule'
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'iAccentRule'
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Vacc' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'oAccentRule'
+Warning: multichar symbol 'aAccentRule' used but not defined
+Warning: multichar symbol 'iAccentRule' used but not defined
+Warning: multichar symbol 'oAccentRule' used but not defined
+Warning: multichar symbol 'aAccentRule' used but not defined
+Warning: multichar symbol 'iAccentRule' used but not defined
+Warning: multichar symbol 'oAccentRule' used but not defined
+Defined 'AccentRule'
+Defined 'i2NeutRule'
+Defined 'deep2surfRule'
+Warning: multichar symbol 'rmAccent' used but not defined
+Warning: multichar symbol 'y2iRule' used but not defined
+Warning: multichar symbol 'y22yRule' used but not defined
+Warning: multichar symbol 'shortPrefix' used but not defined
+Warning: multichar symbol 'rmSP' used but not defined
+Warning: multichar symbol 'weakm' used but not defined
+Warning: multichar symbol 'wyVarRule' used but not defined
+Warning: multichar symbol 'Demwa20Rule' used but not defined
+Warning: multichar symbol 'DemPli20Rule' used but not defined
+Warning: multichar symbol 'Demtrigger20' used but not defined
+Warning: multichar symbol 'Invo20Rule' used but not defined
+Warning: multichar symbol 'Invo2ooRule' used but not defined
+Warning: multichar symbol 'VLVsuffixRule' used but not defined
+Warning: multichar symbol 'IMPsuffixRule' used but not defined
+Warning: multichar symbol 'IMPit2istRule' used but not defined
+Warning: multichar symbol 'ICpastRule' used but not defined
+Warning: multichar symbol 'ICimpRule' used but not defined
+Warning: multichar symbol 'ICpastii20' used but not defined
+Warning: multichar symbol 'a20ProRule' used but not defined
+Warning: multichar symbol 'i20ProRule' used but not defined
+Warning: multichar symbol 'Invtrigger20' used but not defined
+Warning: multichar symbol '3MMsuffixRule' used but not defined
+Warning: multichar symbol '3MMtrigger20' used but not defined
+Warning: multichar symbol 'VLVtrigger20' used but not defined
+Warning: multichar symbol 'IMPtrigger20' used but not defined
+Warning: multichar symbol 'PROtrigger20' used but not defined
+Warning: multichar symbol 'ICtrigger20' used but not defined
+Warning: multichar symbol 'rcprRule' used but not defined
+Warning: multichar symbol 'rmRcpr' used but not defined
+Warning: multichar symbol 'bnfRule' used but not defined
+Warning: multichar symbol 'rmBnf' used but not defined
+Warning: multichar symbol 'sConnRuleB' used but not defined
+Warning: multichar symbol 'sConnRuleA' used but not defined
+Warning: multichar symbol 'Ck2kkRule' used but not defined
+Warning: multichar symbol 'imRule' used but not defined
+Warning: multichar symbol 'AIMtrigger20' used but not defined
+Warning: multichar symbol 'nonpermCRule' used but not defined
+Warning: multichar symbol 'pluralPossSuffixRule' used but not defined
+Warning: multichar symbol 'POSStrigger20' used but not defined
+Warning: multichar symbol 'oaawaRule' used but not defined
+Warning: multichar symbol 'pastPrefix' used but not defined
+Warning: multichar symbol 'h2ssRule' used but not defined
+Warning: multichar symbol 'oReplaceRule' used but not defined
+Warning: multichar symbol 'wi2oRuleA1' used but not defined
+Warning: multichar symbol 'wi2oRuleA2' used but not defined
+Warning: multichar symbol 'wi2oRuleB1' used but not defined
+Warning: multichar symbol 'wi2oRuleB2' used but not defined
+Warning: multichar symbol 'imRule' used but not defined
+Warning: multichar symbol 'oaawaRule' used but not defined
+Warning: multichar symbol 'pastPrefix' used but not defined
+Warning: multichar symbol 'pastPrefixSik' used but not defined
+Warning: multichar symbol 'Dipthongization' used but not defined
+Warning: multichar symbol 'DIPHtrigger20' used but not defined
+Warning: multichar symbol 'moveDur' used but not defined
+Warning: multichar symbol 'k2ksRule' used but not defined
+Warning: multichar symbol 'iLossRule' used but not defined
+Warning: multichar symbol 'ihLossRule' used but not defined
+Warning: multichar symbol 'PresibRule' used but not defined
+Warning: multichar symbol 'GlideReductRule' used but not defined
+Warning: multichar symbol 'GlideLossRule' used but not defined
+Warning: multichar symbol 'tAffricRule' used but not defined
+Warning: multichar symbol 'iAbsorbRule' used but not defined
+Warning: multichar symbol 'Vowel2GlideRule' used but not defined
+Warning: multichar symbol 'VV2VRule' used but not defined
+Warning: multichar symbol 'iaa2aaRule' used but not defined
+Warning: multichar symbol 'i2deletion' used but not defined
+Warning: multichar symbol 'iyiReductRule' used but not defined
+Warning: multichar symbol 'PostsibRule' used but not defined
+Warning: multichar symbol 'GlotMetaRule' used but not defined
+Warning: multichar symbol 'GlotLossRule' used but not defined
+Warning: multichar symbol 'GlotAssRule' used but not defined
+Warning: multichar symbol 'GlotReductRule' used but not defined
+Warning: multichar symbol 'VowelEpenRule' used but not defined
+Warning: multichar symbol 'sss2ssRule' used but not defined
+Warning: multichar symbol 'AccentRule' used but not defined
+Warning: multichar symbol 'deep2surfRule' used but not defined
+Warning: multichar symbol 'sInsRule2' used but not defined
+Warning: multichar symbol 'i2NeutRule' used but not defined
+? bytes. 18425 states, 1093041 arcs, ? paths
+ Defined 'Phon'
+Redefined 'Consonant'
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol 'Consonant' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Warning: multichar symbol '.#.' used but not defined
+Defined 'SpellRelaxWeighted'
+? bytes. 31 states, 752 arcs, ? paths
+Defined 'SpellRelax'
+Warning: multichar symbol 'n1' used but not defined
+Warning: multichar symbol 'n1' used but not defined
+Defined 'nLemmaNorm'
+Warning: multichar symbol 'Bx' used but not defined
+Warning: multichar symbol 'Bx' used but not defined
+Defined 'rmBx'
+Warning: multichar symbol '+Err/Morph' used but not defined
+Warning: multichar symbol '+Err/Orth' used but not defined
+Warning: multichar symbol '+Err/Morph' used but not defined
+Warning: multichar symbol '+Err/Orth' used but not defined
+Defined 'ErrTags'
+Warning: multichar symbol 'ErrTags' used but not defined
+Warning: multichar symbol 'ErrTags' used but not defined
+Defined 'ErrFilter'
+Defined 'dePitchAccentify'
+variable flag-is-epsilon = ON
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'ErrFilter' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'rmBx' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'ErrFilter' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'rmBx' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Defined 'FSTnorm'
+? bytes. 38104 states, 71468 arcs, ? paths
+? bytes. 38104 states, 71468 arcs, ? paths
+TropicalWeightOutputStream: ERROR: failbit set (1).
+ERROR: SymbolTable::Write: Write failed
+ERROR: SymbolTable::Write: Write failed
+ERROR: VectorFst::Write: Write failed: <unspecified>
+? bytes. 38104 states, 71468 arcs, ? paths
+TropicalWeightOutputStream: ERROR: failbit set (1).
+ERROR: SymbolTable::Write: Write failed
+ERROR: SymbolTable::Write: Write failed
+ERROR: VectorFst::Write: Write failed: <unspecified>
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Defined 'FSTbound'
+? bytes. 38154 states, 71335 arcs, ? paths
+? bytes. 38154 states, 71335 arcs, ? paths
+TropicalWeightOutputStream: ERROR: failbit set (1).
+ERROR: SymbolTable::Write: Write failed
+ERROR: SymbolTable::Write: Write failed
+ERROR: VectorFst::Write: Write failed: <unspecified>
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'rmBx' used but not defined
+Warning: multichar symbol 'SpellRelax' used but not defined
+Warning: multichar symbol 'dePitchAccentify' used but not defined
+Warning: multichar symbol 'nLemmaNorm' used but not defined
+Warning: multichar symbol 'Morph' used but not defined
+Warning: multichar symbol 'Phon' used but not defined
+Warning: multichar symbol 'rmBx' used but not defined
+Warning: multichar symbol 'SpellRelax' used but not defined

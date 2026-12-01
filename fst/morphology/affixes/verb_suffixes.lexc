@@ -22,7 +22,7 @@ LEXICON VTA
 
 LEXICON VAI_DERIVATION
 @R.pos.VERB@+VAI:@R.pos.VERB@0                                           VAI_SUFFIXES ;
-@R.pos.VERB@+VAI+Der/Caus:@R.pos.VERB@%>áttsi                            VTA "weight: 10" ;
+@R.pos.VERB@+VAI+Der/Caus:@R.pos.VERB@%>attsi                            VTA "weight: 10" ;
 @R.pos.VERB@+VAI+Der/Caus2:@R.pos.VERB@%>pi                              VTA "weight: 10" ; ! Rare, give low weight
 @R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight: 10" ;
 @R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight: 10" ;
@@ -300,12 +300,12 @@ LEXICON INDEP_VTA_SUFFIXES
 @R.person.NI@+1Sg+4SgO+Interr:@R.person.NI@%>ayiniwaatsiksi # ;
 @R.person.KI@+2Sg+4SgO+Interr:@R.person.KI@%>ayiniwaatsiksi # ;
 @R.person.NULL@+3Sg+4SgO+Interr:@R.person.NULL@%>yiiwaatsiksi # ;
-@R.person.NI@+1Pl+3SgO+Interr:@R.person.NI@%>annáánawaatsiksi # ;
-@R.person.KI@+2Pl+3SgO+Interr:@R.person.KI@%>awááwaatsiksi # ;
-@R.person.NULL@+21Pl+3SgO+Interr:@R.person.NULL@%>ááwa # ;
-@R.person.NI@+1Pl+4SgO+Interr:@R.person.NI@%>annáániwa # ;
-@R.person.KI@+2Pl+4SgO+Interr:@R.person.KI@%>awááyiniwa # ;
-@R.person.KI@+21Pl+4SgO+Interr:@R.person.KI@%>ááwa # ;
+@R.person.NI@+1Pl+3SgO+Interr:@R.person.NI@%>annaanawaatsiksi # ;
+@R.person.KI@+2Pl+3SgO+Interr:@R.person.KI@%>awaawaatsiksi # ;
+@R.person.NULL@+21Pl+3SgO+Interr:@R.person.NULL@%>aawa # ;
+@R.person.NI@+1Pl+4SgO+Interr:@R.person.NI@%>annaaniwa # ;
+@R.person.KI@+2Pl+4SgO+Interr:@R.person.KI@%>awaayiniwa # ;
+@R.person.KI@+21Pl+4SgO+Interr:@R.person.KI@%>aawa # ;
 @R.person.NULL@+3Pl+4SgO+Interr:@R.person.NULL@%>waiksaawa # ;
 ! Interrogatives DIRECT Plural Object
 @R.person.NI@+1Sg+3PlO+Interr:@R.person.NI@%>waiksaawa # ;
@@ -314,12 +314,12 @@ LEXICON INDEP_VTA_SUFFIXES
 @R.person.KI@+2Sg+4PlO+Interr:@R.person.KI@%>waiksaawa # ;
 @R.person.NULL@+3Sg+4PlO+Interr:@R.person.NULL@%>waiksaawa # ;
 @R.person.NULL@+3Sg+4PlO+Interr:@R.person.NULL@%>waiksaawa # ;
-@R.person.KI@+1Pl+2PlO+Interr:@R.person.KI@%>ohpinnáánawa # ;	
-@R.person.NI@+1Pl+3PlO+Interr:@R.person.NI@%>annáániwa # ;	
-@R.person.NI@+1Pl+4PlO+Interr:@R.person.NI@%>annáániwa # ;	
-@R.person.KI@+2Pl+3PlO+Interr:@R.person.KI@%>awááyiwa # ;
-@R.person.KI@+2Pl+4PlO+Interr:@R.person.KI@%>awááyiwa # ;
-@R.person.NULL@+21Pl+3PlO+Interr:@R.person.NULL@%>ááyiwa # ;
+@R.person.KI@+1Pl+2PlO+Interr:@R.person.KI@%>ohpinnaanawa # ;	
+@R.person.NI@+1Pl+3PlO+Interr:@R.person.NI@%>annaaniwa # ;	
+@R.person.NI@+1Pl+4PlO+Interr:@R.person.NI@%>annaaniwa # ;	
+@R.person.KI@+2Pl+3PlO+Interr:@R.person.KI@%>awaayiwa # ;
+@R.person.KI@+2Pl+4PlO+Interr:@R.person.KI@%>awaayiwa # ;
+@R.person.NULL@+21Pl+3PlO+Interr:@R.person.NULL@%>aayiwa # ;
 ! Interrogatives INVERSE Singular Object
 @R.person.NI@+3Sg+1SgO+Interr:@R.person.NI@%>%^INVokaatsiksi # ;
 @R.person.KI@+3Sg+2SgO+Interr:@R.person.KI@%>%^INVokaatsiksi # ;
@@ -335,20 +335,20 @@ LEXICON INDEP_VTA_SUFFIXES
 @R.person.NULL@+4Pl+3PlO+Interr:@R.person.NULL@%>%^INVokaiksaawa # ;
 ! Interrogatives INVERSE Plural Object
 @R.person.KI@+2Sg+1PlO+Interr:@R.person.KI@%>%^INVokihpinnaana # ;
-@R.person.NI@+3Sg+1PlO+Interr:@R.person.NI@%>%^INVokinnáánawa # ;
-@R.person.KI@+3Sg+2PlO+Interr:@R.person.KI@%>%^INVokoááwa # ;
-@R.person.KI@+3Sg+21PlO+Interr:@R.person.KI@%>%^INVokááwa # ;
-@R.person.NI@+4Sg+1PlO+Interr:@R.person.NI@%>%^INVokinnáániniwa # ;
-@R.person.KI@+4Sg+2PlO+Interr:@R.person.KI@%>%^INVokoááyiniwa # ;
-@R.person.KI@+4Sg+3PlO+Interr:@R.person.KI@%>%^INVokawááyiniwa # ;
+@R.person.NI@+3Sg+1PlO+Interr:@R.person.NI@%>%^INVokinnaanawa # ;
+@R.person.KI@+3Sg+2PlO+Interr:@R.person.KI@%>%^INVokoaawa # ;
+@R.person.KI@+3Sg+21PlO+Interr:@R.person.KI@%>%^INVokaawa # ;
+@R.person.NI@+4Sg+1PlO+Interr:@R.person.NI@%>%^INVokinnaaniniwa # ;
+@R.person.KI@+4Sg+2PlO+Interr:@R.person.KI@%>%^INVokoaayiniwa # ;
+@R.person.KI@+4Sg+3PlO+Interr:@R.person.KI@%>%^INVokawaayiniwa # ;
 @R.person.KI@+4Sg+21PlO+Interr:@R.person.KI@%>%^INVokiyiniwa # ;
 @R.person.NULL@+4Sg+3SgO+Interr:@R.person.NULL@%>%^INVokaiksaawa # ;
-@R.person.NI@+3Pl+1PlO+Interr:@R.person.NI@%>%^INVokinnáániwa # ;
-@R.person.KI@+3Pl+2PlO+Interr:@R.person.KI@%>%^INVokoááyiwa # ;
+@R.person.NI@+3Pl+1PlO+Interr:@R.person.NI@%>%^INVokinnaaniwa # ;
+@R.person.KI@+3Pl+2PlO+Interr:@R.person.KI@%>%^INVokoaayiwa # ;
 @R.person.KI@+3Pl+21PlO+Interr:@R.person.KI@%>%^INVokiyiwa # ;
-@R.person.NI@+4Pl+1PlO+Interr:@R.person.NI@%>%^INVokinnáániwa # ;
-@R.person.KI@+4Pl+2PlO+Interr:@R.person.KI@%>%^INVokoááyiwa # ;
-@R.person.KI@+4Pl+3PlO+Interr:@R.person.KI@%>%^INVokoááyiwa # ;
+@R.person.NI@+4Pl+1PlO+Interr:@R.person.NI@%>%^INVokinnaaniwa # ;
+@R.person.KI@+4Pl+2PlO+Interr:@R.person.KI@%>%^INVokoaayiwa # ;
+@R.person.KI@+4Pl+3PlO+Interr:@R.person.KI@%>%^INVokoaayiwa # ;
 @R.person.KI@+4Pl+21PlO+Interr:@R.person.KI@%>%^INVokiyiwa # ;
 @R.person.NULL@+4Pl+3SgO+Interr:@R.person.NULL@%>%^INVokaiksaawa # ;
 
@@ -611,18 +611,18 @@ LEXICON ENCLITICS
 0 # ;
 +PRO+3/%0Pl:%>aawa ENCLITICS_BOUND ;
 +PRO+D3Pl:%>%^PROaiksi ENCLITICS_BOUND ;
-+PRO+D3Sg:%>%^PROáyi ENCLITICS_BOUND ;
++PRO+D3Sg:%>%^PROayi ENCLITICS_BOUND ;
 +PRO+D%0Pl:%>%^PROaistsi ENCLITICS_BOUND ;
 
 LEXICON ENCLITICS_BOUND
 0 # ;
 +PRO+3/%0Pl:%>aawa # ;
 +PRO+D3Pl:%>aiksi # ;
-+PRO+D3Sg:%>áyi # ;
++PRO+D3Sg:%>ayi # ;
 +PRO+D%0Pl:%>aistsi # ;
 
 LEXICON VERB_DER_NOM_SUFFIXES
-+Der/Nom:0                     NOUN_SUFFIXES "weight: 10" ;
++Der/Nom:0                     NOUN_SUFFIXES "weight: 10" ; ! consider making this cost more bc it's zero-marked?
 +Der/Nom2:%>n                  NOUN_SUFFIXES "weight: 10" ;
 +Der/Nom3:%>i2hsin             NOUN_SUFFIXES "weight: 10" ;
 +Der/Nom4:%>hp                 NOUN_SUFFIXES "weight: 10" ;
@@ -749,7 +749,7 @@ LEXICON N_ENCLITICS !! [OLD: ENCLITICS]
 0 # ;
 +PRO+3/%0Pl:%>aawa # ;
 +PRO+D3Pl:%>%^PROaiksi # ;
-+PRO+D3Sg:%>%^PROáyi # ;
++PRO+D3Sg:%>%^PROayi # ;
 +PRO+D%0Pl:%>%^PROaistsi # ;
 
 !! END OF VERBINESS

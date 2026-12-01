@@ -33,7 +33,7 @@ clear stack
 
 ! Normative generator FST with morpheme boundaries in surface forms
 
-define FSTbound [ dePitchAccentify.i .o. nLemmaNorm .o. Morph .o. Phon .o. dePitchAccentify ].i;
+define FSTbound [ dePitchAccentify.i .o. nLemmaNorm .o. Morph .o. Phon .o. dePitchAccentify ];
 push FSTbound
 invert net
 save stack fst/generator-gt-norm-bound.hfst
