@@ -1,0 +1,10 @@
+morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes
+im,poss,,,,,,,@D.person.NULL@%>im,1,,"sometimes -m cf. Frantz p.79, Smith appendix 1"
+innaan,1pl,,,,,,Px1Pl,@R.person.NI@%>%^POSSinnaan,1,,"the (i) of (i)nnaan is not present after stems ending in i, a, w, y (Frantz p.81)"
+innoon,21.poss,,,,,,Px21Pl,@R.person.KI@%>%^POSSinnoon,1,,"the (i) of (i)nnoon is not present after stems ending in i, a, w, y  (Frantz p.81); NOTE sometimes seen simply as ""21"""
+oaawa,"2pl.poss, 3pl.poss",,,,,,Px2Pl; Px3Pl,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,,ambiguous. Add 4pl.poss?
+yi,"in.sg, 4sg",,,,,wa,Obv; Obv; Obv; Sg,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,,ambiguous. Should this also be 3pl? Cf. Smith p.31. NOTE sometimes seen as sg.in
+iksi,an.pl,,,,,,Pl,%>iksi,1,,
+i,nref,,,,,,Non; Non,%>i; @D.number.SG@@D.number.PL@%>i,2,,
+wa,an.sg,,,,,,Sg,@D.person.OT@%>wa,1,,
+istsi,in.pl,,,,,iksi,Pl,@D.number.SG@%>istsi,1,,
