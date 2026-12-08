@@ -1,4 +1,4 @@
-# from fst/morphology RUN: 
+# from fst/morphology RUN: python3 scripts/extract-morphemes-to-csv.py affixes
 # or python3 scripts/extract-morphemes-to-csv.py stems
 
 import sys, os
@@ -15,7 +15,7 @@ def extractMorfs(lexc_path, triggers, out_path):
 
     csv will include:
         - morpheme
-        - original lexc form of morpheme before 
+        - original lexc form of morpheme before `
         - list of glossing tags for morpheme
     '''
 
@@ -86,7 +86,7 @@ def main():
         print(f"Extracting  morphemes from {lexc_file}")
        
         lexc_path = os.path.join(path, lexc_file)
-        csv_filename = lexc_file.replace(".lexc",".csv") #TODO: need to create generated csv folder ?
+        csv_filename = lexc_file.replace(".lexc","_gen.csv") #TODO: need to create generated csv folder ?
 
         out_path = os.path.join(MORPH_PATH, "glossing", folder, "generated_csvs", csv_filename)
 

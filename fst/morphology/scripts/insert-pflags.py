@@ -9,7 +9,6 @@ import re
 from glossing_tools import *
 
 MORPH_PATH = Path(__file__).resolve().parents[1]
-WRITE_TO_LEXC = False
 
 def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
     '''
@@ -51,10 +50,10 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
                     #print(f"morf: {clean_morf}")
                     new_line = flag + line
      
-                    if WRITE_TO_LEXC: out_file.write(new_line)
+                    out_file.write(new_line)
 
                 else: # if not a contentful line, don't modify it
-                    if WRITE_TO_LEXC: out_file.write(line)                  
+                    out_file.write(line)                  
 
     if glosses_unavail: 
         message = f"\n\n {glosses_unavail.keys()}" if len(glosses_unavail) < 50 else f"{len(glosses_unavail)} forms >> see glossing/{folder}/errors for details"

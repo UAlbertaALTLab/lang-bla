@@ -1,192 +1,192 @@
-morpheme,gloss1
-attsi
-pi
-mo
-omo
-o
-m
-ohsi
-otsiiyi
-waatsiksi
-waatsiksiwa
-waiksaawa
-waiksaawayi
-wa
-yini
-hpinnaana
-hpinnaan
-o'pa
-hpoaawa
-yi
-hsi
-hsinnaana
-hsoaayi
-iniki
-si
-innaaniki
-inoainiki
-o'ki
-htopi
-wahtopi
-wahtopini
-hpinnaanopi
-hpoaawopi
-wahtopiyi
-wahtopiyini
-t
-k
-waistsaawa
-hpaatsiksi
-maatsiksi
-minaatsiksi
-hpinnanaatsiksi
-hpoaawaatsiksi
-'paatsiksi
-miaatsiksi
-hpaistsaawa
-maistsaawa
-minaistsaawa
-hpinnanaistsaawa
-hpoaawaistsaawa
-'paistsaawa
-miaistsaawa
-hpa
-hpi
-ma
-mini
-'pa
-hpinnaani
-'pi
-hpoaayi
-mi
-hsinnaani
-mmiiniki
-isi
-mmiinnainiki
-mmiinoainiki
-i'ki
-mahtopi
-mahtopiyini
-mahtopiyi
-'pohtopi
-ta
-tsi
-ka
-ki
-aawaatsiksi
-ayiniwaatsiksi
-yiiwaatsiksi
-annaanawaatsiksi
-awaawaatsiksi
-aawa
-annaaniwa
-awaayiniwa
-ohpinnaanawa
-awaayiwa
-aayiwa
-okaatsiksi
-okaiksaawa
-okihpinnaana
-okinnaanawa
-okoaawa
-okaawa
-okinnaaniniwa
-okoaayiniwa
-okawaayiniwa
-okiyiniwa
-okinnaaniwa
-okoaayiwa
-okiyiwa
-awa
-ayini
-ayi
-yiiwa
-yiiyini
-ohpinnaana
-annaana
-annaanini
-awaawa
-awaayini
-yiiyi
-annaani
-awaayi
-ohpoaawa
-oki
-oka
-okini
-okihpoaawa
-okiyi
-okinnaani
-okoaayi
-okoaayini
-okinnaana
-okiyini
-okinnaanini
-okoo
-otsspinnaana
-otsspoaawa
-otssp
-ahsi
-ahsini
-ohsinnaani
-ahsinnaani
-ahsinnaanini
-ahsoaayi
-ahsoaayini
-ohsoaayi
-okssi
-yssi
-okssoaayi
-yssinnaani
-okssinnaani
-yssoaayi
-okoohsi
-otssinnaani
-otssoaayi
-otssi
-ainiki
-asi
-ainnaaniki
-ainoainiki
-ahki
-ainainiki
-okiiniki
-otsiiniki
-okiinoainiki
-okinnaaniki
-otsiinoainiki
-otsiinnaaniki
-okisi
-okoiniki
-okoinnaaniki
-okoinoainiki
-otsski
-okit
-is
-okik
-ok
-aiksi
-aistsi
-n
-ihsin
-hp
-o'p
-yihpinnaana
-yio'pa
-yihpoaawa
-yihsi
-yihsinnaana
-yihsinnaan
-yihsoaayi
-yiniki
-yisi
-yinnaaniki
-yinoainiki
-yio'ki
-yihtopi
-yiwahtopi
-yiwahtopini
-yihpinnaanopi
-yihpoaawopi
-yiwahtopiyi
-yiwahtopiyini
+morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes
+attsi,,,,,,,VAIDer/Caus,@R.pos.VERB@%>attsi,1,,
+pi,,,,,,,VAIDer/Caus2,@R.pos.VERB@%>pi,1,,
+mo,,,,,,,VAIDer/BnfVTA; VTIDer/BnfVTA,@R.pos.VERB@@P.class.VTA@%>mo; @R.pos.VERB@@P.class.VTA@%>mo,2,,
+omo,,,,,,mo; mo,VAIDer/BnfVTA; VTIDer/BnfVTA; VTADer/BnfVTA,@R.pos.VERB@@P.class.VTA@%>omo; @R.pos.VERB@@P.class.VTA@%>omo; @R.pos.VERB@@P.class.VTA@%>%^BNFomo,3,,
+o,,,,,,mo; omo; mo; omo; omo,VAIDer/BnfVTA; VTIDer/BnfVTA; VTADer/BnfVTA; 1Sg2SgO,@R.pos.VERB@@P.class.VTA@%>o; @R.pos.VERB@@P.class.VTA@%>o; @R.pos.VERB@@P.class.VTA@%>o; @R.person.KI@%>%^VLVo,4,,
+m,,,,,,,VAIAccomp,@R.pos.VERB@@R.accomp.A@%>m,1,,
+ohsi,,,,,,o,VTADer/RflxVAI; 1Sg2SgO,@R.pos.VERB@@P.class.VAI@%>ohsi; @R.person.KI@%>%^VLVohsi,2,,
+otsiiyi,,,,,,,VTADer/RcprVAI,@R.pos.VERB@@P.class.VAI@%>%^RCPRotsiiyi,1,,
+waatsiksi,,,,,,waatsiksiwa,3SgInterr; %0SgInterr; 3SgInterr; %0SgInterr,@R.person.NULL@%>waatsiksi; @R.person.NULL@%>waatsiksi; @R.person.NULL@%>waatsiksi; @R.person.NULL@%>waatsiksi,4,,
+waatsiksiwa,,,,,,waatsiksi,3SgInterr,@R.person.NULL@%>waatsiksiwa,1,,
+waiksaawa,,,,,,waiksaawayi,3PlInterr; 3Pl4SgOInterr; 1Sg3PlOInterr; 2Sg3PlOInterr; 1Sg4PlOInterr; 2Sg4PlOInterr; 3Sg4PlOInterr; 3Sg4PlOInterr; 3PlInterr,@R.person.NULL@%>waiksaawa; @R.person.NULL@%>waiksaawa; @R.person.NI@%>waiksaawa; @R.person.KI@%>waiksaawa; @R.person.NI@%>waiksaawa; @R.person.KI@%>waiksaawa; @R.person.NULL@%>waiksaawa; @R.person.NULL@%>waiksaawa; @R.person.NULL@%>waiksaawa,9,,
+waiksaawayi,,,,,,waiksaawa,3PlInterr,@R.person.NULL@%>waiksaawayi,1,,
+wa,,,,,,hsi; si; wahtopi; hsi; si; wahtopi,3Sg; %0Sg; 3Sg; %0Sg,@R.person.NULL@%>wa; @R.person.NULL@%>wa; @R.person.NULL@%>wa; @R.person.NULL@%>wa,4,,
+yini,,,,,,hsi; si; wahtopini,4Sg; 4Sg,@R.person.NULL@%>yini; @R.person.NULL@%>yini,2,,
+hpinnaana,,,,,,,1Pl; 1Pl%0SgO,@R.person.NI@%>hpinnaana; @R.person.NI@%>hpinnaana,2,,
+hpinnaan,,,,,,hpinnaana,1Pl,@R.person.NI@%>hpinnaan,1,,
+o'pa,,,,,,,21Pl,@R.person.NULL@%>o'pa,1,,
+o'p,,,,,,o'pa,21Pl; Der/Nom5,@R.person.NULL@%>o'p; %>o'p,2,,
+hpoaawa,,,,,,,2Pl; 2Pl%0SgO,@R.person.KI@%>hpoaawa; @R.person.KI@%>hpoaawa,2,,
+yi,,,,,,; hsi; iniki; htopi; ; hsi; iniki; htopi; t; hsi; si; wahtopiyi; hsi; si; wahtopiyini; hsi; si; wahtopiyi,3Pl; 4Pl; %0Pl; 1Sg; 2Sg; 3Pl; 4Pl; %0Pl,@R.person.NULL@%>yi; @R.person.NULL@%>yi; @R.person.NULL@%>yi; @R.person.NI@%>yi; @R.person.KI@%>yi; @R.person.NULL@%>yi; @R.person.NULL@%>yi; @R.person.NULL@%>yi,8,,
+hsi,,,,,,; ; wa; yini; o'pa; o'p; yi; yi; wa; yi; hpa; hpa; ma; mini; hpi; hpi; 'pa; 'pi; mi; mi,1Sg; 2Sg; 3Sg; 4Sg; 21Pl; 3Pl; 4Pl; %0Sg; %0Pl; 1Sg%0SgO; 2Sg%0SgO; 3Sg%0SgO; 4Sg%0SgO; 1Sg%0PlO; 2Sg%0PlO; 3Sg%0PlO; 4Sg%0PlO; 21Pl%0SgO; 3Pl%0SgO; 4Pl%0SgO; 21Pl%0PlO; 3Pl%0PlO; 4Pl%0PlO,@R.person.NI@%>hsi; @R.person.KI@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi; @R.person.NULL@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi; @R.person.OT@%>hsi; @R.person.OT@%>hsi; @R.person.NI@%>hsi; @R.person.KI@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi; @R.person.NI@%>hsi; @R.person.KI@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi; @R.person.NULL@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi; @R.person.NULL@%>hsi; @R.person.OT@%>hsi; @R.person.NULL@%>hsi,23,,
+hsinnaana,,,,,,hpinnaana; hpinnaan,1Pl,@R.person.NI@%>hsinnaana,1,,
+hsoaayi,,,,,,hpoaawa; hpoaawa; hpoaayi,2Pl; 2Pl%0SgO; 2Pl%0PlO,@R.person.KI@%>hsoaayi; @R.person.KI@%>hsoaayi; @R.person.KI@%>hsoaayi,3,,
+iniki,,,,,,; hsi; ; hsi; o; ohsi,1Sg; 2Sg; 1Sg2SgO,@R.person.NULL@%>iniki; @R.person.NULL@%>iniki; @R.person.NULL@%>iniki,3,,
+si,,,,,,wa; hsi; yini; hsi; yi; hsi; yi; hsi; wa; hsi; yi; hsi,3Sg; 4Sg; 3Pl; 4Pl; %0Sg; %0Pl,@R.person.NULL@%>si; @R.person.NULL@%>si; @R.person.NULL@%>si; @R.person.NULL@%>si; @R.person.NULL@%>si; @R.person.NULL@%>si,6,,
+innaaniki,,,,,,hpinnaana; hpinnaan; hsinnaana; ohpinnaana; ohsinnaani; ohpinnaana; ohsinnaani,1Pl; 1Pl2SgO; 1Pl2PlO,@R.person.NULL@%>innaaniki; @R.person.NULL@%>innaaniki; @R.person.NULL@%>innaaniki,3,,
+inoainiki,,,,,,o'pa; o'p; hsi; ohpoaawa; ohsoaayi,21Pl; 1Sg2PlO,@R.person.NULL@%>inoainiki; @R.person.NULL@%>inoainiki,2,,
+o'ki,,,,,,hpoaawa; hsoaayi,2Pl,@R.person.NULL@%>o'ki,1,,
+htopi,,,,,,; hsi; iniki; ; hsi; iniki; hpa; hsi; mmiiniki; hpa; hsi; mmiiniki; hpi; hsi; mmiiniki; hpi; hsi; mmiiniki,1Sg; 2Sg; 1Sg%0SgO; 2Sg%0SgO; 1Sg%0PlO; 2Sg%0PlO,@R.person.NI@%>htopi; @R.person.KI@%>htopi; @R.person.NI@%>htopi; @R.person.KI@%>htopi; @R.person.NI@%>htopi; @R.person.KI@%>htopi,6,,
+wahtopi,,,,,,wa; hsi; si; wa; hsi; si,3Sg; %0Sg,@R.person.NULL@%>wahtopi; @R.person.NULL@%>wahtopi,2,,
+wahtopini,,,,,,yini; hsi; si,4Sg,@R.person.NULL@%>wahtopini,1,,
+hpinnaanopi,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaana; hsinnaani; mmiinnainiki; hpinnaani; hsinnaani; mmiinnainiki,1Pl; 1Pl%0SgO; 1Pl%0PlO,@R.person.NI@%>hpinnaanopi; @R.person.NI@%>hpinnaanopi; @R.person.NI@%>hpinnaanopi,3,,
+hpoaawopi,,,,,,o'pa; o'p; hsi; inoainiki,21Pl,@R.person.NULL@%>hpoaawopi,1,,
+wahtopiyi,,,,,,hpoaawa; hsoaayi; o'ki; yi; hsi; si; yi; hsi; si,2Pl; 3Pl; %0Pl,@R.person.KI@%>wahtopiyi; @R.person.NULL@%>wahtopiyi; @R.person.NULL@%>wahtopiyi,3,,
+wahtopiyini,,,,,,yi; hsi; si,4Pl,@R.person.NULL@%>wahtopiyini,1,,
+t,,,,,,; hsi; iniki; htopi; ; hsi; iniki; htopi; yi; yihsi; yiniki; yihtopi,2Sg; 2Sg,@R.person.IMP@%>t; @R.person.IMP@%>t,2,,
+k,,,,,,hpoaawa; hsoaayi; o'ki; wahtopiyi; hpoaawa; hsoaayi; o'ki; wahtopiyi; yihpoaawa; yihsoaayi; yio'ki; yiwahtopiyi,2Pl; 2Pl,@R.person.IMP@%>k; @R.person.IMP@%>k,2,,
+waistsaawa,,,,,,,%0PlInterr; %0PlInterr,@R.person.NULL@%>waistsaawa; @R.person.NULL@%>waistsaawa,2,,
+hpaatsiksi,,,,,,,1Sg%0SgOInterr; 2Sg%0SgOInterr,@R.person.NI@%>hpaatsiksi; @R.person.KI@%>hpaatsiksi,2,,
+maatsiksi,,,,,,,3Sg%0SgOInterr,@R.person.NULL@%>maatsiksi,1,,
+minaatsiksi,,,,,,,4Sg%0SgOInterr,@R.person.NULL@%>minaatsiksi,1,,
+hpinnanaatsiksi,,,,,,,1Pl%0SgOInterr,@R.person.NI@%>hpinnanaatsiksi,1,,
+hpoaawaatsiksi,,,,,,,2Pl%0SgOInterr,@R.person.KI@%>hpoaawaatsiksi,1,,
+'paatsiksi,,,,,,,21Pl%0SgOInterr,@R.person.NULL@%>'paatsiksi,1,,
+miaatsiksi,,,,,,,4Pl%0SgOInterr; 4Pl%0SgOInterr,@R.person.NULL@%>miaatsiksi; @R.person.NULL@%>miaatsiksi,2,,
+hpaistsaawa,,,,,,,1Sg%0PlOInterr; 2Sg%0PlOInterr,@R.person.NI@%>hpaistsaawa; @R.person.KI@%>hpaistsaawa,2,,
+maistsaawa,,,,,,,3Sg%0PlOInterr,@R.person.NULL@%>maistsaawa,1,,
+minaistsaawa,,,,,,,4Sg%0PlOInterr,@R.person.NULL@%>minaistsaawa,1,,
+hpinnanaistsaawa,,,,,,,1Pl%0PlOInterr,@R.person.NI@%>hpinnanaistsaawa,1,,
+hpoaawaistsaawa,,,,,,,2Pl%0PlOInterr,@R.person.KI@%>hpoaawaistsaawa,1,,
+'paistsaawa,,,,,,,21Pl%0PlOInterr,@R.person.NULL@%>'paistsaawa,1,,
+miaistsaawa,,,,,,,4Pl%0PlOInterr; 4Pl%0PlOInterr,@R.person.NULL@%>miaistsaawa; @R.person.NULL@%>miaistsaawa,2,,
+hpa,,,,,,,1Sg%0SgO; 2Sg%0SgO; Interr; Interr,@R.person.NI@%>hpa; @R.person.KI@%>hpa; %>hpa; %>hpa,4,,
+hpi,,,,,,,1Sg%0PlO; 2Sg%0PlO,@R.person.NI@%>hpi; @R.person.KI@%>hpi,2,,
+ma,,,,,,,3Sg%0SgO,@R.person.NULL@%>ma,1,,
+mini,,,,,,,4Sg%0SgO,@R.person.NULL@%>mini,1,,
+'pa,,,,,,,21Pl%0SgO,@R.person.NULL@%>'pa,1,,
+hpinnaani,,,,,,,1Pl%0PlO,@R.person.NI@%>hpinnaani,1,,
+'pi,,,,,,,21Pl%0PlO,@R.person.NULL@%>'pi,1,,
+hpoaayi,,,,,,,2Pl%0PlO,@R.person.KI@%>hpoaayi,1,,
+mi,,,,,,,3Pl%0PlO; 4Pl%0PlO,@R.person.NULL@%>mi; @R.person.NULL@%>mi,2,,
+hsinnaani,,,,,,hpinnaana; hpinnaani,1Pl%0SgO; 1Pl%0PlO,@R.person.NI@%>hsinnaani; @R.person.NI@%>hsinnaani,2,,
+mmiiniki,,,,,,hpa; hsi; hpa; hsi; hpi; hsi; hpi; hsi,1Sg%0SgO; 2Sg%0SgO; 1Sg%0PlO; 2Sg%0PlO,@R.person.NULL@%>mmiiniki; @R.person.NULL@%>mmiiniki; @R.person.NULL@%>mmiiniki; @R.person.NULL@%>mmiiniki,4,,
+isi,,,,,,ma; hsi; mini; hsi; hsi; hsi; hsi; hsi; mi; hsi; mi; hsi,3Sg%0SgO; 4Sg%0SgO; 3Sg%0PlO; 4Sg%0PlO; 3Pl%0SgO; 4Pl%0SgO; 3Pl%0PlO; 4Pl%0PlO,@R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi; @R.person.NULL@%>isi,8,,
+mmiinnainiki,,,,,,hpinnaana; hsinnaani; hpinnaani; hsinnaani,1Pl%0SgO; 1Pl%0PlO,@R.person.NULL@%>mmiinnainiki; @R.person.NULL@%>mmiinnainiki,2,,
+mmiinoainiki,,,,,,'pa; hsi; 'pi; hsi,21Pl%0SgO; 21Pl%0PlO,@R.person.NULL@%>mmiinoainiki; @R.person.NULL@%>mmiinoainiki,2,,
+i'ki,,,,,,hpoaawa; hsoaayi; hpoaayi; hsoaayi,2Pl%0SgO; 2Pl%0PlO,@R.person.NULL@%>i'ki; @R.person.NULL@%>i'ki,2,,
+mahtopi,,,,,,ma; hsi; isi; hsi; isi,3Sg%0SgO; 3Sg%0PlO,@R.person.NULL@%>mahtopi; @R.person.NULL@%>mahtopi,2,,
+mahtopiyini,,,,,,mini; hsi; isi; hsi; isi; hsi; isi; mi; hsi; isi,4Sg%0SgO; 4Sg%0PlO; 4Pl%0SgO; 4Pl%0PlO,@R.person.NULL@%>mahtopiyini; @R.person.NULL@%>mahtopiyini; @R.person.NULL@%>mahtopiyini; @R.person.NULL@%>mahtopiyini,4,,
+'pohtopi,,,,,,'pa; hsi; mmiinoainiki; 'pi; hsi; mmiinoainiki,21Pl%0SgO; 21Pl%0PlO,@R.person.NULL@%>'pohtopi; @R.person.NULL@%>'pohtopi,2,,
+mahtopiyi,,,,,,hpoaawa; hsoaayi; i'ki; hsi; isi; hpoaayi; hsoaayi; i'ki; mi; hsi; isi,2Pl%0SgO; 3Pl%0SgO; 2Pl%0PlO; 3Pl%0PlO,@R.person.KI@%>mahtopiyi; @R.person.NULL@%>mahtopiyi; @R.person.KI@%>mahtopiyi; @R.person.NULL@%>mahtopiyi,4,,
+ta,,,,,,hpa; hsi; mmiiniki; htopi,2Sg%0SgO,@R.person.IMP@%>ta,1,,
+tsi,,,,,,hpi; hsi; mmiiniki; htopi,2Sg%0PlO,@R.person.IMP@%>tsi,1,,
+ka,,,,,,hpoaawa; hsoaayi; i'ki; mahtopiyi,2Pl%0SgO,@R.person.IMP@%>ka,1,,
+ki,,,,,,hpoaayi; hsoaayi; i'ki; mahtopiyi,2Pl%0PlO,@R.person.IMP@%>ki,1,,
+aawaatsiksi,,,,,,,1Sg3SgOInterr; 2Sg3SgOInterr,@R.person.NI@%>aawaatsiksi; @R.person.KI@%>aawaatsiksi,2,,
+ayiniwaatsiksi,,,,,,,1Sg4SgOInterr; 2Sg4SgOInterr,@R.person.NI@%>ayiniwaatsiksi; @R.person.KI@%>ayiniwaatsiksi,2,,
+yiiwaatsiksi,,,,,,,3Sg4SgOInterr,@R.person.NULL@%>yiiwaatsiksi,1,,
+annaanawaatsiksi,,,,,,,1Pl3SgOInterr,@R.person.NI@%>annaanawaatsiksi,1,,
+awaawaatsiksi,,,,,,,2Pl3SgOInterr,@R.person.KI@%>awaawaatsiksi,1,,
+aawa,,,,,,,21Pl3SgOInterr; 21Pl4SgOInterr; PRO3/%0Pl; PRO3/%0Pl; PRO3/%0Pl,@R.person.NULL@%>aawa; @R.person.KI@%>aawa; %>aawa; %>aawa; %>aawa,5,,
+annaaniwa,,,,,,,1Pl4SgOInterr; 1Pl3PlOInterr; 1Pl4PlOInterr,@R.person.NI@%>annaaniwa; @R.person.NI@%>annaaniwa; @R.person.NI@%>annaaniwa,3,,
+awaayiniwa,,,,,,,2Pl4SgOInterr,@R.person.KI@%>awaayiniwa,1,,
+ohpinnaanawa,,,,,,,1Pl2PlOInterr,@R.person.KI@%>ohpinnaanawa,1,,
+awaayiwa,,,,,,,2Pl3PlOInterr; 2Pl4PlOInterr,@R.person.KI@%>awaayiwa; @R.person.KI@%>awaayiwa,2,,
+aayiwa,,,,,,,21Pl3PlOInterr,@R.person.NULL@%>aayiwa,1,,
+okaatsiksi,,,,,,,3Sg1SgOInterr; 3Sg2SgOInterr; 3Sg1SgOInterr; 3Sg2SgOInterr; 4Sg3SgOInterr; 4Sg3SgOInterr,@R.person.NI@%>%^INVokaatsiksi; @R.person.KI@%>%^INVokaatsiksi; @R.person.NI@%>%^INVokaatsiksi; @R.person.KI@%>%^INVokaatsiksi; @R.person.NULL@%>%^INVokaatsiksi; @R.person.NULL@%>%^INVokaatsiksi,6,,
+okaiksaawa,,,,,,okaatsiksi,3Pl1SgOInterr; 3Pl2SgOInterr; 4Pl1SgOInterr; 4Pl2SgOInterr; 4Sg3PlOInterr; 4Pl3PlOInterr; 4Sg3SgOInterr; 4Pl3SgOInterr,@R.person.NI@%>%^INVokaiksaawa; @R.person.KI@%>%^INVokaiksaawa; @R.person.NI@%>%^INVokaiksaawa; @R.person.KI@%>%^INVokaiksaawa; @R.person.NULL@%>%^INVokaiksaawa; @R.person.NULL@%>%^INVokaiksaawa; @R.person.NULL@%>%^INVokaiksaawa; @R.person.NULL@%>%^INVokaiksaawa,8,,
+okihpinnaana,,,,,,,2Sg1PlOInterr; 2Pl1PlO; 2Sg1PlO,@R.person.KI@%>%^INVokihpinnaana; @R.person.KI@%>%^INVokihpinnaana; @R.person.KI@%>%^INVokihpinnaana,3,,
+okinnaanawa,,,,,,,3Sg1PlOInterr,@R.person.NI@%>%^INVokinnaanawa,1,,
+okoaawa,,,,,,,3Sg2PlOInterr; 3Sg2PlO,@R.person.KI@%>%^INVokoaawa; @R.person.KI@%>%^INVokoaawa,2,,
+okaawa,,,,,,,3Sg21PlOInterr,@R.person.KI@%>%^INVokaawa,1,,
+okinnaaniniwa,,,,,,,4Sg1PlOInterr,@R.person.NI@%>%^INVokinnaaniniwa,1,,
+okoaayiniwa,,,,,,,4Sg2PlOInterr,@R.person.KI@%>%^INVokoaayiniwa,1,,
+okawaayiniwa,,,,,,okaiksaawa,4Sg3PlOInterr,@R.person.KI@%>%^INVokawaayiniwa,1,,
+okiyiniwa,,,,,,,4Sg21PlOInterr,@R.person.KI@%>%^INVokiyiniwa,1,,
+okinnaaniwa,,,,,,,3Pl1PlOInterr; 4Pl1PlOInterr,@R.person.NI@%>%^INVokinnaaniwa; @R.person.NI@%>%^INVokinnaaniwa,2,,
+okoaayiwa,,,,,,okaiksaawa,3Pl2PlOInterr; 4Pl2PlOInterr; 4Pl3PlOInterr,@R.person.KI@%>%^INVokoaayiwa; @R.person.KI@%>%^INVokoaayiwa; @R.person.KI@%>%^INVokoaayiwa,3,,
+okiyiwa,,,,,,,3Pl21PlOInterr; 4Pl21PlOInterr,@R.person.KI@%>%^INVokiyiwa; @R.person.KI@%>%^INVokiyiwa,2,,
+awa,,,,,,,1Sg3SgO; 2Sg3SgO; 21Pl3SgO; Unspec3SgO,@R.person.NI@%>%^VLVawa; @R.person.KI@%>%^VLVawa; @R.person.NULL@%>%^VLVawa; @R.person.NULL@%>%^VLVawa,4,,
+ayini,,,,,,,1Sg4SgO; 2Sg4SgO; 21Pl4SgO; Unspec4SgO,@R.person.NI@%>%^VLVayini; @R.person.KI@%>%^VLVayini; @R.person.NULL@%>%^VLVayini; @R.person.NULL@%>%^VLVayini,4,,
+ayi,,,,,,,2Sg4PlO; 21Pl3PlO; 21Pl4PlO; 1Sg3PlO; 1Sg4PlO; 2Sg3PlO; Unspec3PlO; Unspec4PlO; PROD3Sg; PROD3Sg; PROD3Sg,@R.person.KI@%>%^VLVayi; @R.person.NULL@%>%^VLVayi; @R.person.NULL@%>%^VLVayi; @R.person.NI@%>%^VLVayi; @R.person.NI@%>%^VLVayi; @R.person.KI@%>%^VLVayi; @R.person.NULL@%>%^VLVayi; @R.person.NULL@%>%^VLVayi; %>%^PROayi; %>ayi; %>%^PROayi,11,,
+yiiwa,,,,,,,3Sg4SgO; 3Sg4PlO,@R.person.NULL@%>yiiwa; @R.person.NULL@%>yiiwa,2,,
+yiiyini,,,,,,,4Sg5Sg/PlO,@R.person.NULL@%>yiiyini,1,,
+ohpinnaana,,,,,,,1Pl2SgO; 1Pl2PlO,@R.person.KI@%>%^VLVohpinnaana; @R.person.KI@%>%^VLVohpinnaana,2,,
+annaana,,,,,,,1Pl3SgO,@R.person.NI@%>%^VLVannaana,1,,
+annaanini,,,,,,,1Pl4SgO,@R.person.NI@%>%^VLVannaanini,1,,
+awaawa,,,,,,,2Pl3SgO,@R.person.KI@%>%^VLVawaawa,1,,
+awaayini,,,,,,,2Pl4SgO,@R.person.KI@%>%^VLVawaayini,1,,
+yiiyi,,,,,,,3Pl4SgO; 3Pl4PlO; 4Pl5Sg/PlO,@R.person.NULL@%>yiiyi; @R.person.NULL@%>yiiyi; @R.person.NULL@%>yiiyi,3,,
+annaani,,,,,,,1Pl3PlO; 1Pl4PlO,@R.person.NI@%>%^VLVannaani; @R.person.NI@%>%^VLVannaani,2,,
+awaayi,,,,,,,2Pl3PlO; 2Pl4PlO,@R.person.KI@%>%^VLVawaayi; @R.person.KI@%>%^VLVawaayi,2,,
+ohpoaawa,,,,,,,1Sg2PlO,@R.person.KI@%>%^VLVohpoaawa,1,,
+oki,,,,,,,2Sg1SgO; 3Pl1SgO; 3Pl2SgO; 4Pl1SgO; 4Pl2SgO,@R.person.KI@%>%^INVoki; @R.person.NI@%>%^INVoki; @R.person.KI@%>%^INVoki; @R.person.NI@%>%^INVoki; @R.person.KI@%>%^INVoki,5,,
+oka,,,,,,,3Sg2SgO; 3Sg1SgO; 4Sg3SgO; 4Pl3SgO,@R.person.KI@%>%^INVoka; @R.person.NI@%>%^INVoka; @R.person.OT@%>%^INVoka; @R.person.OT@%>%^INVoka,4,,
+okini,,,,,,,4Sg2SgO; 4Sg1SgO; 5Sg/Pl4SgO,@R.person.KI@%>%^INVokini; @R.person.NI@%>%^INVokini; @R.person.OT@%>%^INVokini,3,,
+okihpoaawa,,,,,,,2Pl1SgO,@R.person.KI@%>%^INVokihpoaawa,1,,
+okiyi,,,,,,,3Pl21PlO; 4Pl21PlO,@R.person.NULL@%>%^INVokiyi; @R.person.NULL@%>%^INVokiyi,2,,
+okinnaani,,,,,,,3Pl1PlO; 4Pl1PlO,@R.person.NI@%>%^INVokinnaani; @R.person.NI@%>%^INVokinnaani,2,,
+okoaayi,,,,,,,3Pl2PlO; 4Pl3PlO; 4Pl2PlO; 4Sg3PlO,@R.person.KI@%>%^INVokoaayi; @R.person.OT@%>%^INVokoaayi; @R.person.KI@%>%^INVokoaayi; @R.person.OT@%>%^INVokoaayi,4,,
+okoaayini,,,,,,,5Sg/Pl4PlO; 4Sg2PlO,@R.person.OT@%>%^INVokoaayini; @R.person.KI@%>%^INVokoaayini,2,,
+okinnaana,,,,,,okihpinnaana; okssinnaani; okinnaaniki; okihpinnaana; okssinnaani; okinnaaniki,3Sg1PlO; 2Sg1PlO; 2Pl1PlO,@R.person.NI@%>%^INVokinnaana; @R.person.IMP@%>%^INVokinnaana; @R.person.IMP@%>%^INVokinnaana,3,,
+okiyini,,,,,,,4Sg21PlO,@R.person.NULL@%>%^INVokiyini,1,,
+okinnaanini,,,,,,,4Sg1PlO,@R.person.NI@%>%^INVokinnaanini,1,,
+okoo,,,,,,,Unspec1SgO; Unspec2SgO,@R.person.NI@%>%^INVokoo; @R.person.KI@%>%^INVokoo,2,,
+otsspinnaana,,,,,,,Unspec1PlO,@R.person.NI@%>%^INVotsspinnaana,1,,
+otsspoaawa,,,,,,,Unspec2PlO,@R.person.KI@%>%^INVotsspoaawa,1,,
+otssp,,,,,,,Unspec21PlO,@R.person.NULL@%>%^INVotssp,1,,
+ahsi,,,,,,awa; awa; yiiwa; awa; yiiyi; ayi; ayi; yiiyi; ayi; ayi; ayi; ayi; yiiwa; awa; ayi; ayi,1Sg3SgO; 2Sg3SgO; 3Sg4SgO; 21Pl3SgO; 3Pl4SgO; 21Pl3PlO; 21Pl4PlO; 3Pl4PlO; 1Sg3PlO; 1Sg4PlO; 2Sg3PlO; 2Sg4PlO; 3Sg4PlO; Unspec3SgO; Unspec3PlO; Unspec4PlO,@R.person.NI@%>%^VLVahsi; @R.person.KI@%>%^VLVahsi; @R.person.OT@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi; @R.person.OT@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi; @R.person.OT@%>%^VLVahsi; @R.person.NI@%>%^VLVahsi; @R.person.NI@%>%^VLVahsi; @R.person.KI@%>%^VLVahsi; @R.person.KI@%>%^VLVahsi; @R.person.OT@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi; @R.person.NULL@%>%^VLVahsi,16,,
+ahsini,,,,,,ayini; ayini; ayini; ayini,1Sg4SgO; 2Sg4SgO; 21Pl4SgO; Unspec4SgO,@R.person.NI@%>%^VLVahsini; @R.person.KI@%>%^VLVahsini; @R.person.NULL@%>%^VLVahsini; @R.person.NULL@%>%^VLVahsini,4,,
+ohsinnaani,,,,,,ohpinnaana; ohpinnaana,1Pl2SgO; 1Pl2PlO,@R.person.KI@%>%^VLVohsinnaani; @R.person.KI@%>%^VLVohsinnaani,2,,
+ahsinnaani,,,,,,annaana; annaani; annaani,1Pl3SgO; 1Pl3PlO; 1Pl4PlO,@R.person.NI@%>%^VLVahsinnaani; @R.person.NI@%>%^VLVahsinnaani; @R.person.NI@%>%^VLVahsinnaani,3,,
+ahsinnaanini,,,,,,annaanini,1Pl4SgO,@R.person.NI@%>%^VLVahsinnaanini,1,,
+ahsoaayi,,,,,,awaawa; awaayi; awaayi,2Pl3SgO; 2Pl3PlO; 2Pl4PlO,@R.person.KI@%>%^VLVahsoaayi; @R.person.KI@%>%^VLVahsoaayi; @R.person.KI@%>%^VLVahsoaayi,3,,
+ahsoaayini,,,,,,awaayini,2Pl4SgO,@R.person.KI@%>%^VLVahsoaayini,1,,
+ohsoaayi,,,,,,ohpoaawa,1Sg2PlO,@R.person.KI@%>%^VLVohsoaayi,1,,
+okssi,,,,,,oki; okiyi,2Sg1SgO; 3Pl21PlO; 3Sg21PlO,@R.person.KI@%>%^INVokssi; @R.person.NI@%>%^INVokssi; @R.person.OT@%>%^INVokssi,3,,
+yssi,,,,,,oka; oka; oka; oki; oka; okoaayi; okoaayi,3Sg2SgO; 3Sg1SgO; 4Sg3SgO; 3Pl2SgO; 4Pl3SgO; 4Pl3PlO; 4Pl4PlO; 4Sg3PlO; 4Sg4PlO,@R.person.KI@%>yssi; @R.person.NI@%>yssi; @R.person.OT@%>yssi; @R.person.KI@%>yssi; @R.person.OT@%>yssi; @R.person.OT@%>yssi; @R.person.OT@%>yssi; @R.person.OT@%>yssi; @R.person.OT@%>yssi,9,,
+okssoaayi,,,,,,okihpoaawa,2Pl1SgO,@R.person.KI@%>%^INVokssoaayi,1,,
+yssinnaani,,,,,,oki; okinnaani; okinnaana,3Pl1SgO; 3Pl1PlO; 3Sg1PlO,@R.person.NI@%>yssinnaani; @R.person.NI@%>yssinnaani; @R.person.NI@%>yssinnaani,3,,
+okssinnaani,,,,,,okihpinnaana; okihpinnaana,2Pl1PlO; 2Sg1PlO,@R.person.KI@%>%^INVokssinnaani; @R.person.KI@%>%^INVokssinnaani,2,,
+yssoaayi,,,,,,okoaayi; okoaawa,3Pl2PlO; 3Sg2PlO,@R.person.KI@%>yssoaayi; @R.person.KI@%>yssoaayi,2,,
+okoohsi,,,,,,okoo; okoo,Unspec1SgO; Unspec2SgO,@R.person.NI@%>%^INVokoohsi; @R.person.KI@%>%^INVokoohsi,2,,
+otssinnaani,,,,,,otsspinnaana,Unspec1PlO,@R.person.NI@%>%^INVotssinnaani,1,,
+otssoaayi,,,,,,otsspoaawa,Unspec2PlO,@R.person.KI@%>%^INVotssoaayi,1,,
+otssi,,,,,,otssp,Unspec21PlO,@R.person.NULL@%>%^INVotssi,1,,
+ainiki,,,,,,awa; ahsi; awa; ahsi; ayi; ahsi; ayi; ahsi,1Sg3SgO; 2Sg3SgO; 1Sg3PlO; 2Sg3PlO,@R.person.NULL@%>%^VLVainiki; @R.person.NULL@%>%^VLVainiki; @R.person.NULL@%>%^VLVainiki; @R.person.NULL@%>%^VLVainiki,4,,
+asi,,,,,,yiiwa; ahsi; yiiyi; ahsi; yiiyi; ahsi; yiiwa; ahsi,3Sg4SgO; 3Pl4SgO; 3Pl4PlO; 3Sg4PlO,@R.person.NULL@%>%^VLVasi; @R.person.NULL@%>%^VLVasi; @R.person.NULL@%>%^VLVasi; @R.person.NULL@%>%^VLVasi,4,,
+ainnaaniki,,,,,,annaana; ahsinnaani; annaani; ahsinnaani,1Pl3SgO; 1Pl3PlO,@R.person.NULL@%>%^VLVainnaaniki; @R.person.NULL@%>%^VLVainnaaniki,2,,
+ainoainiki,,,,,,awaawa; ahsoaayi,2Pl3SgO,@R.person.NULL@%>%^VLVainoainiki,1,,
+ahki,,,,,,awa; ahsi; ayi; ahsi; awa; ahsi; ayi; ahsi,21Pl3SgO; 21Pl3PlO; Unspec3SgO; Unspec3PlO,@R.person.NULL@%>%^VLVahki; @R.person.NULL@%>%^VLVahki; @R.person.NULL@%>%^VLVahki; @R.person.NULL@%>%^VLVahki,4,,
+ainainiki,,,,,,awaayi; ahsoaayi,2Pl3PlO,@R.person.NULL@%>%^VLVainainiki,1,,
+okiiniki,,,,,,oki; okssi,2Sg1SgO,@R.person.NULL@%>%^INVokiiniki,1,,
+otsiiniki,,,,,,oka; yssi; oka; yssi; oka; yssi; oki; yssinnaani; oki; yssi; oka; yssi,3Sg1SgO; 3Sg2SgO; 4Sg3SgO; 3Pl1SgO; 3Pl2SgO; 4Pl3SgO,@R.person.NULL@%>%^INVotsiiniki; @R.person.NULL@%>%^INVotsiiniki; @R.person.NULL@%>%^INVotsiiniki; @R.person.NULL@%>%^INVotsiiniki; @R.person.NULL@%>%^INVotsiiniki; @R.person.NULL@%>%^INVotsiiniki,6,,
+okiinoainiki,,,,,,okihpoaawa; okssoaayi,2Pl1SgO,@R.person.NULL@%>%^INVokiinoainiki,1,,
+okinnaaniki,,,,,,okihpinnaana; okssinnaani; okihpinnaana; okssinnaani,2Pl1PlO; 2Sg1PlO,@R.person.NULL@%>%^INVokinnaaniki; @R.person.NULL@%>%^INVokinnaaniki,2,,
+otsiinoainiki,,,,,,okoaayi; yssoaayi; okoaayi; yssi; okoaawa; yssoaayi; okoaayi; yssi,3Pl2PlO; 4Pl3PlO; 3Sg2PlO; 4Sg3PlO,@R.person.NULL@%>%^INVotsiinoainiki; @R.person.NULL@%>%^INVotsiinoainiki; @R.person.NULL@%>%^INVotsiinoainiki; @R.person.NULL@%>%^INVotsiinoainiki,4,,
+otsiinnaaniki,,,,,,okinnaani; yssinnaani; okinnaana; yssinnaani,3Pl1PlO; 3Sg1PlO,@R.person.NULL@%>%^INVotsiinnaaniki; @R.person.NULL@%>%^INVotsiinnaaniki,2,,
+okisi,,,,,,okiyi; okssi; okssi,3Pl21PlO; 3Sg21PlO,@R.person.NULL@%>%^INVokisi; @R.person.NULL@%>%^INVokisi,2,,
+okoiniki,,,,,,okoo; okoohsi; okoo; okoohsi,Unspec1SgO; Unspec2SgO,@R.person.NULL@%>%^INVokoiniki; @R.person.NULL@%>%^INVokoiniki,2,,
+okoinnaaniki,,,,,,otsspinnaana; otssinnaani,Unspec1PlO,@R.person.NULL@%>%^INVokoinnaaniki,1,,
+okoinoainiki,,,,,,otsspoaawa; otssoaayi,Unspec2PlO,@R.person.NULL@%>%^INVokoinoainiki,1,,
+otsski,,,,,,otssp; otssi,Unspec21PlO,@R.person.NULL@%>%^INVotsski,1,,
+okit,,,,,,oki; okssi; okiiniki,2Sg1SgO,@R.person.IMP@%>%^INVokit,1,,
+is,,,,,,awa; ahsi; ainiki; ayi; ahsi; ainiki,2Sg3SgO; 2Sg3PlO,@R.person.IMP@%>%^IMPis; @R.person.IMP@%>%^IMPis,2,,
+okik,,,,,,okihpoaawa; okssoaayi; okiinoainiki,2Pl1SgO,@R.person.IMP@%>%^INVokik,1,,
+ok,,,,,,awaawa; ahsoaayi; ainoainiki; awaayi; ahsoaayi; ainainiki,2Pl3SgO; 2Pl3PlO,@R.person.IMP@%>%^IMPok; @R.person.IMP@%>%^IMPok,2,,
+aiksi,,,,,,,PROD3Pl; PROD3Pl; PROD3Pl,%>%^PROaiksi; %>aiksi; %>%^PROaiksi,3,,
+aistsi,,,,,,,PROD%0Pl; PROD%0Pl; PROD%0Pl,%>%^PROaistsi; %>aistsi; %>%^PROaistsi,3,,
+n,,,,,,,Der/Nom2,%>n,1,,
+ihsin,,,,,,,Der/Nom3,%>i2hsin,1,,
+hp,,,,,,,Der/Nom4,%>hp,1,,
+yihpinnaana,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaanopi,1Pl,@R.person.NI@%>yihpinnaana,1,,
+yio'pa,,,,,,o'pa; o'p; hsi; inoainiki; hpoaawopi,21Pl,@R.person.NULL@%>yio'pa,1,,
+yihpoaawa,,,,,,hpoaawa; hsoaayi; o'ki; wahtopiyi; k,2Pl,@R.person.KI@%>yihpoaawa,1,,
+yihsi,,,,,,; hsi; iniki; htopi; yi; ; hsi; iniki; htopi; t; yi; wa; hsi; si; wahtopi; yini; hsi; si; wahtopini; o'pa; o'p; hsi; inoainiki; hpoaawopi; yio'pa; yi; hsi; si; wahtopiyi; yi; hsi; si; wahtopiyini; wa; hsi; si; wahtopi; yi; hsi; si; wahtopiyi,1Sg; 2Sg; 3Sg; 4Sg; 21Pl; 3Pl; 4Pl; %0Sg; %0Pl,@R.person.NI@%>yihsi; @R.person.KI@%>yihsi; @R.person.OT@%>yihsi; @R.person.NULL@%>yihsi; @R.person.NULL@%>yihsi; @R.person.OT@%>yihsi; @R.person.NULL@%>yihsi; @R.person.OT@%>yihsi; @R.person.OT@%>yihsi,9,,
+yihsinnaana,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaanopi; yihpinnaana,1Pl,@R.person.NI@%>yihsinnaana,1,,
+yihsinnaan,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaanopi; yihpinnaana; yihsinnaana,1Pl,@R.person.NI@%>yihsinnaan,1,,
+yihsoaayi,,,,,,hpoaawa; hsoaayi; o'ki; wahtopiyi; k; yihpoaawa,2Pl,@R.person.KI@%>yihsoaayi,1,,
+yiniki,,,,,,; hsi; iniki; htopi; yi; yihsi; ; hsi; iniki; htopi; t; yi; yihsi,1Sg; 2Sg,@R.person.NULL@%>yiniki; @R.person.NULL@%>yiniki,2,,
+yisi,,,,,,wa; hsi; si; wahtopi; yihsi; yini; hsi; si; wahtopini; yihsi; yi; hsi; si; wahtopiyi; yihsi; yi; hsi; si; wahtopiyini; yihsi; wa; hsi; si; wahtopi; yihsi; yi; hsi; si; wahtopiyi; yihsi,3Sg; 4Sg; 3Pl; 4Pl; %0Sg; %0Pl,@R.person.NULL@%>yisi; @R.person.NULL@%>yisi; @R.person.NULL@%>yisi; @R.person.NULL@%>yisi; @R.person.NULL@%>yisi; @R.person.NULL@%>yisi,6,,
+yinnaaniki,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaanopi; yihpinnaana; yihsinnaana; yihsinnaan,1Pl,@R.person.NULL@%>yinnaaniki,1,,
+yinoainiki,,,,,,o'pa; o'p; hsi; inoainiki; hpoaawopi; yio'pa; yihsi,21Pl,@R.person.NULL@%>yinoainiki,1,,
+yio'ki,,,,,,hpoaawa; hsoaayi; o'ki; wahtopiyi; k; yihpoaawa; yihsoaayi,2Pl,@R.person.NULL@%>yio'ki,1,,
+yihtopi,,,,,,; hsi; iniki; htopi; yi; yihsi; yiniki; ; hsi; iniki; htopi; t; yi; yihsi; yiniki,1Sg; 2Sg,@R.person.NI@%>yihtopi; @R.person.KI@%>yihtopi,2,,
+yiwahtopi,,,,,,wa; hsi; si; wahtopi; yihsi; yisi; wa; hsi; si; wahtopi; yihsi; yisi,3Sg; %0Sg,@R.person.NULL@%>yiwahtopi; @R.person.NULL@%>yiwahtopi,2,,
+yiwahtopini,,,,,,yini; hsi; si; wahtopini; yihsi; yisi,4Sg,@R.person.NULL@%>yiwahtopini,1,,
+yihpinnaanopi,,,,,,hpinnaana; hpinnaan; hsinnaana; innaaniki; hpinnaanopi; yihpinnaana; yihsinnaana; yihsinnaan; yinnaaniki,1Pl,@R.person.NI@%>yihpinnaanopi,1,,
+yihpoaawopi,,,,,,o'pa; o'p; hsi; inoainiki; hpoaawopi; yio'pa; yihsi; yinoainiki,21Pl,@R.person.NULL@%>yihpoaawopi,1,,
+yiwahtopiyi,,,,,,hpoaawa; hsoaayi; o'ki; wahtopiyi; k; yihpoaawa; yihsoaayi; yio'ki; yi; hsi; si; wahtopiyi; yihsi; yisi; yi; hsi; si; wahtopiyi; yihsi; yisi,2Pl; 3Pl; %0Pl,@R.person.KI@%>yiwahtopiyi; @R.person.NULL@%>yiwahtopiyi; @R.person.NULL@%>yiwahtopiyi,3,,
+yiwahtopiyini,,,,,,yi; hsi; si; wahtopiyini; yihsi; yisi,4Pl,@R.person.NULL@%>yiwahtopiyini,1,,

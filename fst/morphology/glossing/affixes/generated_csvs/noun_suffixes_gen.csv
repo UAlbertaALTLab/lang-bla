@@ -1,0 +1,10 @@
+morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes
+im,,,,,,,,@D.person.NULL@%>im,1,,
+innaan,,,,,,,Px1Pl,@R.person.NI@%>%^POSSinnaan,1,,
+innoon,,,,,,,Px21Pl,@R.person.KI@%>%^POSSinnoon,1,,
+oaawa,,,,,,,Px2Pl; Px3Pl,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,,
+yi,,,,,,wa,Obv; Obv; Obv; Sg,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,,
+iksi,,,,,,,Pl,%>iksi,1,,
+i,,,,,,,Non; Non,%>i; @D.number.SG@@D.number.PL@%>i,2,,
+wa,,,,,,,Sg,@D.person.OT@%>wa,1,,
+istsi,,,,,,iksi,Pl,@D.number.SG@%>istsi,1,,
