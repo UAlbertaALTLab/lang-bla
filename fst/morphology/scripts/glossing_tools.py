@@ -1,0 +1,87 @@
+import pandas as pd
+from pathlib import Path
+import re
+
+def listToRegex(lst):
+    '''convert list of str into regex pattern r'str1 | str2 | str3' '''
+    lst_re = ""
+    for i,str in enumerate(lst):
+        if i < len(lst)-1:
+            lst_re = lst_re + str + "|"
+        else:
+            lst_re = lst_re + str
+
+    lst_re = lst_re.replace("^", '\\^')
+
+    return lst_re
+
+def extractTriggers(mulitchars_path):
+    '''
+    given a path to multichars.lexc, extract all triggers found in underlying forms
+    (triggers take the form %^XXX) 
+    returns list of str
+    '''
+    with open(mulitchars_path, 'r') as file:
+        text = file.read()
+        trigger_re = r'%\^[A-Z]+'
+        triggers = re.findall(trigger_re, text)
+
+    return triggers
+
+
+def loadLookupTable(csv_path):
+    '''
+    given a path to a morpheme-lookup csv, load the csv to a pandas df
+    returns df 
+    '''
+    if Path(csv_path).exists():
+        try: 
+            lookup_table = pd.read_csv(csv_path)
+        except Exception as e:
+            print(f"WARNING: unable to open lookup csv at {csv_path} - check for unknown characters")
+            return {}
+        
+        lookup_dict = pd.Series(lookup_table['gloss1'].values,index=lookup_table['morpheme']).to_dict()
+
+    else:
+        print(f"WARNING: no lookup csv exists at {csv_path}")
+        return {}
+        
+    return lookup_dict
+
+
+
+def morfsFromLine(line, triggers):
+    '''
+    given a line from a .lexc file, extract the underlying morpheme, 
+    cleaned version of underlying morpheme, and surface-level tag
+    returns: original_morf, clean_morf, clean_tag (strings)
+    '''
+
+    contentful_line_re = r'[^\!].+:\S.+' # line doesn't start with ! and includes :something (no space after colon)
+    flags_re = r'\@\S+\@'
+    triggers_re = listToRegex(triggers)
+    symbols_re=r'[%<^>!=0-9G]' # including mysterious line-ending G here - okay to remove bc no G in Blackfoot
+
+    original_morf=""
+    clean_morf = ""
+    clean_tag = ""
+    
+    # extract underlying morphemes from lexc
+    match = re.match(contentful_line_re, line) 
+    if match:
+        split  = match[0].split(":") 
+        left_side = split[0]
+        right_side = split[1] # grab everything after the colon
+
+        original_morf = right_side.split()[0]  # grab first word after the colon 
+        morf = re.sub(flags_re, r"", original_morf)
+        morf = re.sub(triggers_re, r"", morf)
+        clean_morf = re.sub(symbols_re, r"", morf) # remove flag diacritics and symbols 
+
+        tag = re.sub(flags_re, r"", left_side)
+        clean_tag = tag.replace("+", "")
+
+    return original_morf, clean_morf, clean_tag
+
+
