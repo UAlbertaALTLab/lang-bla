@@ -1,0 +1,400 @@
+LEXICON VERB_PREFIXES
+@P.class.VAI@	BASIC_PREFIXES ;
+@P.class.VII@	BASIC_PREFIXES ;
+@P.class.VTI@	BASIC_PREFIXES ;
+@P.class.VTA@	BASIC_PREFIXES ;
+
+LEXICON BASIC_PREFIXES
+@P.mode.IND@	BASIC_IND_PREFIXES ;
+@P.mode.CON@	BASIC_CNJ_PREFIXES ;
+@P.mode.SUB@	BASIC_SBJ_PREFIXES ;
+@P.mode.IRR@	BASIC_IRR_PREFIXES ;
+@P.mode.IMP@	BASIC_IMP_PREFIXES ;
+
+LEXICON BASIC_IND_PREFIXES
+@P.gloss.nit.1@@P.person.NI@:@P.person.NI@nit%< PERS ;
+@P.gloss.kit.2@@P.person.KI@:@P.person.KI@kit%< PERS ;
+@P.gloss.ot.3@@P.person.OT@:@P.person.OT@ot%< PERS ;
+@P.person.NULL@0 INIT ;
+
+LEXICON BASIC_CNJ_PREFIXES
+@P.gloss.nit.1@@P.person.NI@:@P.person.NI@nit%<    PERS ;
+@P.gloss.kit.2@@P.person.KI@:@P.person.KI@kit%<    PERS ;
+@P.gloss.ot.3@@P.person.OT@:@P.person.OT@ot%<     PERS ;
+@P.person.NULL@0    INIT ;
+
+LEXICON BASIC_SBJ_PREFIXES
+@P.person.NULL@0	INIT ;
+
+LEXICON BASIC_IRR_PREFIXES
+@P.gloss.nit.1@@P.person.NI@:@P.person.NI@nit%<    PERS ;
+@P.gloss.kit.2@@P.person.KI@:@P.person.KI@kit%<    PERS ;
+@P.person.NULL@0    INIT ;
+
+LEXICON BASIC_IMP_PREFIXES
+@P.person.IMP@:@P.person.IMP@%^IMP    INIT ;
+
+LEXICON NOUN_PREFIXES
+NOUN_INDEP_PREFIXES ;
+NOUN_DEP_PREFIXES ;
+
+LEXICON NOUN_INDEP_PREFIXES
+@P.gloss.nit.1@@P.person.NI@:@P.person.NI@nit%<    PERS ;
+@P.gloss.kit.2@@P.person.KI@:@P.person.KI@kit%<    PERS ;
+@P.gloss.ot.3@@P.person.OT@:@P.person.OT@ot%<     PERS ;
+@P.person.NULL@0                    INIT ;
+
+!LEXICON PRE_INDEP_FLAG
+!@R.pos.NOUN@ PRESTEMS ;
+!@R.pos.VERB@ PRESTEMS ;
+
+LEXICON NOUN_DEP_PREFIXES
+@P.gloss.nit.1@@P.person.NI@:@P.person.NI@nit%<    DEP_STEMS ;
+@P.gloss.kit.2@@P.person.KI@:@P.person.KI@kit%<    DEP_STEMS ;
+@P.gloss.ot.3@@P.person.OT@:@P.person.OT@ot%<    DEP_STEMS ;
+
+LEXICON INIT
+INIT_PRESTEMS ;
+INIT_VERB_STEMS ;
+INIT_NOUN_STEMS ;
+
+LEXICON PERS
+PERS_PRESTEMS ;
+PERS_VERB_STEMS ;
+PERS_NOUN_STEMS ;
+
+LEXICON INIT_PRESTEMS
+! polarity prefixes (i.e., negation and similar in initial/first slot after person)
+@P.gloss.maat.neg@@R.mode.IND@@P.neg.NEG@PS/maat+:@R.mode.IND@@P.neg.NEG@maat%< TENSE_PREFIXES ;
+@P.gloss.miin.neg@@R.mode.IMP@@P.neg.NEG@PS/miin+:@R.mode.IMP@@P.neg.NEG@miin%< PRESTEMS ;
+@P.gloss.piin.neg@@R.mode.IMP@@P.neg.NEG@PS/piin+:@R.mode.IMP@@P.neg.NEG@piin%< PRESTEMS ;
+@P.gloss.maataommita'p.possible@@R.mode.IND@@P.neg.NEG@PS/maataommita'p+:@R.mode.IND@@P.neg.NEG@maataommita'p%< TENSE_PREFIXES ; ! consider skipping tense, ALSO is this neg??
+@P.gloss.kata'.neg@@P.neg.NEG@PS/kata'+:@P.neg.NEG@kata'%< TENSE_PREFIXES ;
+@P.gloss.aahk.might@@P.neg.NEG@PS/aahk+:@P.neg.NEG@aahk%< TENSE_PREFIXES ;
+@P.gloss.aahksaw.might-neg@@P.neg.NEG@PS/aahksaw+:@P.neg.NEG@aahksaw%< TENSE_PREFIXES ;
+@P.gloss.aahksikkam.might/might-fast?@@P.neg.NEG@PS/aahksikkam+:@P.neg.NEG@aahksikkam%< TENSE_PREFIXES ;
+@P.gloss.aahksta'.aahksta'@@P.neg.NEG@PS/aahksta'+:@P.neg.NEG@aahksta'%< TENSE_PREFIXES ; ! possibly only cnj
+@P.gloss.aaksta'.fut_interr@@P.neg.NEG@PS/aaksta'+:@P.neg.NEG@aaksta'%< TENSE_PREFIXES ; ! possibly only cnj
+
+!tense
+@P.gloss.ayaak.imfut@@R.pos.VERB@@D.mode.IMP@PS/ayaak+:@R.pos.VERB@@D.mode.IMP@ayaak%< PRESTEMS ; ! imm future
+@P.gloss.aak.fut@@R.pos.VERB@@D.mode.IMP@PS/yaak+:@R.pos.VERB@@D.mode.IMP@aak%< PRESTEMS ; ! future
+@P.gloss.ii.pst@@R.pos.VERB@@D.mode.IMP@PS/ii+:@R.pos.VERB@@D.mode.IMP@ii%^IC%< PRESTEMS ; ! past
+@P.gloss.na.pst@@R.pos.VERB@@D.mode.IMP@PS/na+:@R.pos.VERB@@D.mode.IMP@na%< PRESTEMS ; ! Siksika past
+!@R.pos.VERB@@D.mode.IMP@PS/IC+:@R.pos.VERB@@D.mode.IMP@%^IC PRESTEMS ;
+
+!"aspect-like" prestems
+@P.gloss.a.dur@PS/a+:a	PSBOUND1 ;
+@P.gloss.a'.inch@PS/a'+:a'	PSBOUND1 ;
+@P.gloss.akaa.prf@PS/akaa+:akaa	PSBOUND1 ;
+
+!general prestems
+@P.gloss.yaahs.enjoy@PS/aahs+:yaahs	PSBOUND2 ;
+@P.gloss.niit.mnr@PS/aanist+:niit	PSBOUND2 ; ! manner prefix has variable form niit ~ aanist
+@P.gloss.aapam.across_water@PS/aapam+:aapam	PSBOUND2 ;
+@P.gloss.ahkiaap.homeward@PS/ahkiaap+:ahkiaap	PSBOUND2 ;
+@P.gloss.aiist.to_location@PS/aiist+:aiist	PSBOUND2 ;
+@P.gloss.aisskahs.always@PS/aisskahs+:aisskahs	PSBOUND2 ;
+@P.gloss.aka.many@PS/aka+:aka	PSBOUND2 ;
+@P.gloss.akka.voluminous@PS/akkaw+:akkaG	PSBOUND2 ;
+@P.gloss.akoksska.of_paramount_rank@PS/akoksska+:akoksska	PSBOUND2 ;
+@P.gloss.ama.pitiful@PS/ama+:ama	PSBOUND2 ;
+@P.gloss.ano.ever@PS/anow+:anoG	PSBOUND2 ;
+@P.gloss.a'p.a'p@PS/a'p+:a'p	PSBOUND2 ;
+@P.gloss.apoyi.brown@PS/apoyi+:apoyi	PSBOUND2 ;
+@P.gloss.atso't.from_all_sides@PS/atso't+:atso't	PSBOUND2 ;
+@P.gloss.iik.ints@PS/iik+:iik	PSBOUND2 ;
+@P.gloss.iitsiksist.slow@PS/iitsiksist+:iitsiksist	PSBOUND2 ;
+@P.gloss.kipp.might@PS/ikipp+:%^ICkipp	PSBOUND2 ;
+@P.gloss.ikkam.fast@PS/ikkam+:ikkam	PSBOUND2 ;
+@P.gloss.kam.might@PS/ikkam+:kam	PSBOUND2 ;
+@P.gloss.iksisap.down@PS/iksisap+:iksisap	PSBOUND2 ;
+@P.gloss.ksist.finish@PS/iksist+:ksist	PSBOUND2 ; ! variation in Frantz (2017): iksistt
+@P.gloss.i'nak.small@PS/i'nak+:i'nak	PSBOUND2 ;
+@P.gloss.piihk.in_front@PS/ipiihk+:piihk	PSBOUND2 ;
+@P.gloss.pii.far@PS/ipiiw+:piiG	PSBOUND2 ;
+@P.gloss.istsa'.at_last@PS/istsa'+:istsa'	PSBOUND2 ;
+@P.gloss.stsa'.at_last@PS/istsa'+:stsa'	PSBOUND2 ;
+@P.gloss.isttani.down_below@PS/isttani+:isttani	PSBOUND2 ;
+@P.gloss.isttsikohpo.grimy@PS/isttsikohpo+:isttsikohpo	PSBOUND2 ;
+@P.gloss.it.dct@PS/it+:it	PSBOUND2 ;
+@P.gloss.itam.only.if@PS/itam+:itam	PSBOUND2 ;
+@P.gloss.itap.toward@PS/itap+:itap	PSBOUND2 ;
+@P.gloss.i'tsin.everything@PS/i'tsin+:i'tsin	PSBOUND2 ;
+@P.gloss.kaak.just@PS/kaak+:kaak	PSBOUND2 ;
+@P.gloss.kaat.result@PS/kaat+:kaat	PSBOUND2 ;
+@P.gloss.ksikk.white/clean@PS/ksikk+:ksikk	PSBOUND2 ;
+@P.gloss.maak.forthcoming@PS/maak+:maak	PSBOUND2 ;
+@P.gloss.maohk.red@PS/maohk+:maohk	PSBOUND2 ;
+@P.gloss.matoom.former/first@PS/matoom+:matoom	PSBOUND2 ;
+@P.gloss.matt.again@PS/matt+:matt	PSBOUND2 ;
+@P.gloss.miistap.away@PS/miistap+:miistap	PSBOUND2 ;
+@P.gloss.mi'k.red@PS/mi'k+:mi'k	PSBOUND2 ;
+@P.gloss.misam.long_time@PS/misam+:misam	PSBOUND2 ;
+@P.gloss.niit.mnr@PS/niit+:niit	PSBOUND2 ;
+@P.gloss.noohkatt.also@PS/noohkatt+:noohkatt	PSBOUND2 ;
+@P.gloss.ohkana.all@PS/ohkana+:ohkana	PSBOUND2 ;
+@P.gloss.ohkan.all@PS/ohkan+:ohkan	PSBOUND2 ;
+@P.gloss.ohko.have.for@PS/ohko+:ohko	PSBOUND2 ;
+@P.gloss.ohkott.able@PS/ohkott+:ohkott	PSBOUND2 ;
+@P.gloss.ohpo.with@PS/ohpo+:ohpo	PSBOUND2 ;
+@P.gloss.pok.with@PS/ohpok+:pok	PSBOUND2 ;
+@P.gloss.ohpok.with@PS/ohpok+:ohpok	PSBOUND2 ;
+@P.gloss.ohsohkat.rear_of_group@PS/ohsohkat+:ohsohkat	PSBOUND2 ;
+@P.gloss.iiht.ins@PS/oht+:iiht	PSBOUND2 ;
+@P.gloss.iimaa.yet@PS/omaa+:iimaa	PSBOUND2 ;
+@P.gloss.omahk.big/old@PS/omahk+:omahk	PSBOUND2 ;
+@P.gloss.omia'nist.various@PS/omia'nist+:omia'nist	PSBOUND2 ;
+@P.gloss.oohsi.by_the_wall@PS/oohsi+:oohsi	PSBOUND2 ;
+@P.gloss.oomok.crooked@PS/oomok+:oomok	PSBOUND2 ;
+@P.gloss.o't.near@PS/o't+:o't	PSBOUND2 ;
+@P.gloss.otam.later@PS/otam+:otam	PSBOUND2 ;
+@P.gloss.piitsiyoohk.as_soon_as@PS/piitsiyoohk+:piitsiyoohk	PSBOUND2 ;
+@P.gloss.poohsap.towards@PS/poohsap+:poohsap	PSBOUND2 ;
+@P.gloss.sa.out@PS/sa+:sa	PSBOUND2 ;
+@P.gloss.sik.black@PS/sik+:sik	PSBOUND2 ;
+@P.gloss.sikotahko.brown@PS/sikotahko+:sikotahko	PSBOUND2 ;
+@P.gloss.sistsik.tired@PS/sistsik+:sistsik	PSBOUND2 ;
+@P.gloss.sotam.just@PS/sotam+:sotam	PSBOUND2 ;
+@P.gloss.issk.back@PS/ssk+:issk	PSBOUND2 ;
+@P.gloss.issp.up/high@PS/ssp+:issp	PSBOUND2 ;
+@P.gloss.isstsaap.bright@PS/sstsaap+:isstsaap	PSBOUND2 ;
+@P.gloss.isstsim.reluctant@PS/sstsim+:isstsim	PSBOUND2 ;
+@P.gloss.isstsina'.first_must@PS/sstsina'+:isstsina'	PSBOUND2 ;
+@P.gloss.stam.just@PS/stam+:stam	PSBOUND2 ;
+@P.gloss.yaahs.enjoy@PS/yaahs+:yaahs	PSBOUND2 ;
+
+LEXICON INIT_VERB_STEMS
+@R.class.VAI@	INIT_VAI_STEMS ;
+@R.class.VII@	INIT_VII_STEMS ;
+@R.class.VTI@	INIT_VTI_STEMS ;
+@R.class.VTA@	INIT_VTA_STEMS ;
+@R.pos.NOUN@	INIT_VAI_STEMS ;
+@R.pos.NOUN@	INIT_VII_STEMS ;
+@R.pos.NOUN@	INIT_VTI_STEMS ;
+@R.pos.NOUN@	INIT_VTA_STEMS ;
+
+LEXICON INIT_NOUN_STEMS
+@R.pos.NOUN@ INIT_NA_STEMS ;
+@R.pos.NOUN@ INIT_NI_STEMS ;
+@R.class.VAI@ INIT_NA_STEMS ;
+@R.class.VII@ INIT_NI_STEMS ;
+
+LEXICON PERS_PRESTEMS
+! polarity prefixes (i.e., negation and similar in initial/first slot after person)
+@P.gloss.imaat.neg@@R.mode.IND@@P.neg.NEG@PS/maat+:@R.mode.IND@@P.neg.NEG@%^SPimaat%< TENSE_PREFIXES ;
+@P.gloss.imaataommita'p.possible@@R.mode.IND@@P.neg.NEG@PS/maataommita'p+:@R.mode.IND@@P.neg.NEG@%^SPimaataommita'p%< TENSE_PREFIXES ; ! consider skipping tense
+@P.gloss.ikata'.neg@@P.neg.NEG@PS/kata'+:@P.neg.NEG@%^SPikata'%< TENSE_PREFIXES ;
+@P.gloss.aahk.might@@P.neg.NEG@PS/aahk+:@P.neg.NEG@%^SPaahk%< TENSE_PREFIXES ;
+@P.gloss.aahksaw.might-neg@@P.neg.NEG@PS/aahksaw+:@P.neg.NEG@%^SPaahksaw%< TENSE_PREFIXES ;
+@P.gloss.aahksikkam.might/might-fast?@@P.neg.NEG@PS/aahksikkam+:@P.neg.NEG@%^SPaahksikkam%< TENSE_PREFIXES ;
+@P.gloss.aahksta'.aahksta'@@P.neg.NEG@PS/aahksta'+:@P.neg.NEG@%^SPaahksta'%< TENSE_PREFIXES ; ! possibly only cnj
+@P.gloss.aaksta'.fut_interr@@P.neg.NEG@PS/aaksta'+:@P.neg.NEG@%^SPaaksta'%< TENSE_PREFIXES ; ! possibly only cnj
+
+!tense
+@P.gloss.ayaak.imfut@@R.pos.VERB@@D.mode.IMP@PS/ayaak+:@R.pos.VERB@@D.mode.IMP@ayaak%< PRESTEMS ; ! imm future
+@P.gloss.aak.fut@@R.pos.VERB@@D.mode.IMP@PS/yaak+:@R.pos.VERB@@D.mode.IMP@aak%< PRESTEMS ; ! future
+@P.gloss.ii.pst@@R.pos.VERB@@D.mode.IMP@PS/ii+:@R.pos.VERB@@D.mode.IMP@ii%< PRESTEMS ; ! past
+
+!"aspect-like" prestems
+@P.gloss.a.dur@PS/a+:a	PSBOUND1 ;
+@P.gloss.a'.inch@PS/a'+:a'	PSBOUND1 ;
+@P.gloss.akaa.prf@PS/akaa+:akaa	PSBOUND1 ;
+
+!general prestems
+@P.gloss.yahs.yahs@PS/aahs+:yahs	PSBOUND2 ;
+@P.gloss.aanist.mnr@PS/aanist+:%^SPaanist	PSBOUND2 ;
+@P.gloss.opam.across@PS/aapam+:opam	PSBOUND2 ;
+@P.gloss.ahkiaap.homeward@PS/ahkiaap+:ahkiaap	PSBOUND2 ;
+@P.gloss.aist.to_location  @PS/aiist+:aist	PSBOUND2 ;
+@P.gloss.aisskahs.always@PS/aisskahs+:aisskahs	PSBOUND2 ;
+@P.gloss.ika.many@PS/aka+:%^SPika	PSBOUND2 ;
+@P.gloss.akka.voluminous@PS/akkaw+:akkaG	PSBOUND2 ;
+@P.gloss.akoksska.of_paramount_rank@PS/akoksska+:akoksska	PSBOUND2 ;
+@P.gloss.ama.pitiful@PS/ama+:ama	PSBOUND2 ;
+@P.gloss.ano.ever@PS/anow+:anoG	PSBOUND2 ;
+@P.gloss.a'p.a'p@PS/a'p+:a'p	PSBOUND2 ;
+@P.gloss.apoyi.brown@PS/apoyi+:apoyi	PSBOUND2 ;
+@P.gloss.atso't.from_all_sides@PS/atso't+:atso't	PSBOUND2 ;
+@P.gloss.iik.ints@PS/iik+:iik	PSBOUND2 ;
+@P.gloss.iitsiksist.slow@PS/iitsiksist+:iitsiksist	PSBOUND2 ;
+@P.gloss.ikipp.briefly@PS/ikipp+:%^ICikipp	PSBOUND2 ;
+@P.gloss.ikkam.fast@PS/ikkam+:ikkam	PSBOUND2 ;
+@P.gloss.iksisap.down@PS/iksisap+:iksisap	PSBOUND2 ;
+@P.gloss.iksist.finish@PS/iksist+:iksist	PSBOUND2 ;
+@P.gloss.i'nak.small@PS/i'nak+:i'nak	PSBOUND2 ;
+@P.gloss.ipiihk.in.front@PS/ipiihk+:ipiihk	PSBOUND2 ;
+@P.gloss.ipii.far@PS/ipiiw+:ipiiG	PSBOUND2 ;
+@P.gloss.istsa'.at_last@PS/istsa'+:istsa'	PSBOUND2 ;
+@P.gloss.isttani.down_below@PS/isttani+:isttani	PSBOUND2 ;
+@P.gloss.isttsikohpo.grimy@PS/isttsikohpo+:isttsikohpo	PSBOUND2 ;
+@P.gloss.it.dct@PS/it+:it	PSBOUND2 ;
+@P.gloss.itam.only.if@PS/itam+:itam	PSBOUND2 ;
+@P.gloss.itap.toward@PS/itap+:itap	PSBOUND2 ;
+@P.gloss.i'tsin.everything@PS/i'tsin+:i'tsin	PSBOUND2 ;
+@P.gloss.ikaak.just@PS/kaak+:%^SPi2kaak	PSBOUND2 ; ! does this make sense as an i2?
+@P.gloss.kaat.result@PS/kaat+:kaat	PSBOUND2 ;
+@P.gloss.ksikk.white/clean@PS/ksikk+:ksikk	PSBOUND2 ;
+@P.gloss.maak.forthcoming@PS/maak+:maak	PSBOUND2 ;
+@P.gloss.omaohk.omaohk@PS/maohk+:omaohk	PSBOUND2 ;
+@P.gloss.otoom.former/first@PS/matoom+:otoom	PSBOUND2 ;
+@P.gloss.imatt.again/other@PS/matt+:%^SPimatt	PSBOUND2 ;
+@P.gloss.yiistap.away@PS/miistap+:yiistap	PSBOUND2 ;
+@P.gloss.i'k.red@PS/mi'k+:i'k	PSBOUND2 ;
+@P.gloss.isam.long_time@PS/misam+:isam	PSBOUND2 ;
+@P.gloss.iniit.iniit@PS/niit+:%^SPiniit	PSBOUND2 ;
+@P.gloss.iit.iit@PS/niit+:iit	PSBOUND2 ;
+@P.gloss.noohkatt.also@PS/noohkatt+:noohkatt	PSBOUND2 ;
+@P.gloss.ohkana.all@PS/ohkana+:ohkana	PSBOUND2 ;
+@P.gloss.ohkan.all@PS/ohkan+:ohkan	PSBOUND2 ;
+@P.gloss.ohko.have.for@PS/ohko+:ohko	PSBOUND2 ;
+@P.gloss.ohkott.able@PS/ohkott+:ohkott	PSBOUND2 ;
+@P.gloss.ohpo.with@PS/ohpo+:ohpo	PSBOUND2 ;
+@P.gloss.ohpok.with@PS/ohpok+:ohpok	PSBOUND2 ;
+@P.gloss.ohsohkat.rear_of_group@PS/ohsohkat+:ohsohkat	PSBOUND2 ;
+@P.gloss.omoht.ins@PS/oht+:%^SPomoht	PSBOUND2 ;
+@P.gloss.omaa.yet@PS/omaa+:omaa	PSBOUND2 ;
+@P.gloss.omahk.big/old@PS/omahk+:omahk	PSBOUND2 ;
+@P.gloss.omia'nist.various@PS/omia'nist+:omia'nist	PSBOUND2 ;
+@P.gloss.ohsi.by_the_wall@PS/oohsi+:ohsi	PSBOUND2 ;
+@P.gloss.oomok.crooked@PS/oomok+:oomok	PSBOUND2 ;
+@P.gloss.o't.near@PS/o't+:o't	PSBOUND2 ;
+@P.gloss.otam.later@PS/otam+:otam	PSBOUND2 ;
+@P.gloss.piitsiyoohk.as_soon_as@PS/piitsiyoohk+:piitsiyoohk	PSBOUND2 ;
+@P.gloss.ipoohsap.towards@PS/poohsap+:ipoohsap	PSBOUND2 ;
+@P.gloss.sa.out@PS/sa+:sa	PSBOUND2 ;
+@P.gloss.sik.black@PS/sik+:sik	PSBOUND2 ;
+@P.gloss.sikotahko.brown@PS/sikotahko+:sikotahko	PSBOUND2 ;
+@P.gloss.sistsik.tired@PS/sistsik+:sistsik	PSBOUND2 ;
+@P.gloss.sotam.just@PS/sotam+:sotam	PSBOUND2 ;
+@P.gloss.ssk.back@PS/ssk+:ssk	PSBOUND2 ;
+@P.gloss.ssp.up/high@PS/ssp+:ssp	PSBOUND2 ;
+@P.gloss.sstsaap.bright@PS/sstsaap+:sstsaap	PSBOUND2 ;
+@P.gloss.sstsim.reluctant@PS/sstsim+:sstsim	PSBOUND2 ;
+@P.gloss.sstsina'.first_must@PS/sstsina'+:sstsina'	PSBOUND2 ;
+@P.gloss.stam.just@PS/stam+:stam	PSBOUND2 ;
+@P.gloss.yaahs.enjoy@PS/yaahs+:yaahs	PSBOUND2 ;
+
+LEXICON PERS_VERB_STEMS
+@R.class.VAI@	PERS_VAI_STEMS ;
+@R.class.VII@	PERS_VII_STEMS ;
+@R.class.VTI@	PERS_VTI_STEMS ;
+@R.class.VTA@	PERS_VTA_STEMS ;
+@R.pos.NOUN@	PERS_VAI_STEMS ;
+@R.pos.NOUN@	PERS_VII_STEMS ;
+@R.pos.NOUN@	PERS_VTI_STEMS ;
+@R.pos.NOUN@	PERS_VTA_STEMS ;
+
+LEXICON PERS_NOUN_STEMS
+
+@R.pos.NOUN@ PERS_NA_STEMS ;
+@R.pos.NOUN@ PERS_NI_STEMS ;
+@R.class.VAI@ PERS_NA_STEMS ;
+@R.class.VII@ PERS_NI_STEMS ;
+
+LEXICON TENSE_PREFIXES !elsewhere tense (e.g. after negation)
+0 PRESTEMS ;
+@P.gloss.ayaak.imfut@@R.pos.VERB@@D.mode.IMP@PS/ayaak+:@R.pos.VERB@@D.mode.IMP@ayaak%< PRESTEMS ; ! imm future
+@P.gloss.yaak.fut@@R.pos.VERB@@D.mode.IMP@PS/yaak+:@R.pos.VERB@@D.mode.IMP@yaak%< PRESTEMS ; ! future
+@P.gloss.ii.pst@@R.pos.VERB@@D.mode.IMP@PS/ii+:@R.pos.VERB@@D.mode.IMP@ii%< PRESTEMS ; ! past
+
+LEXICON PRESTEMS
+PSSET1 ;
+
+LEXICON PSSET1 !elsewhere aspect
+VERB_STEMS ;
+NOUN_STEMS ;
+PSGATE1 ;
+@P.gloss.a.dur@PS/a+:a PSBOUND1 ; ! durative
+@P.gloss.a'.inch@PS/a'+:a' PSBOUND1 ; ! inchoative
+@P.gloss.ikaa.prf@PS/ikaa+:%^SPikaa PSBOUND1 ; ! perfective, need to model initial vs non initial forms
+
+LEXICON PSBOUND1
+0:%< PSGATE1 "weight: 10" ;
+	
+LEXICON PSGATE1
+VERB_STEMS ;
+NOUN_STEMS ;
+PSSET2 ;
+	
+LEXICON PSSET2 !elsewhere general prestems
+@P.gloss.yahs.yahs@PS/aahs+:yahs	PSBOUND2 ;
+@P.gloss.anist.mnr@PS/aanist+:anist	PSBOUND2 ;
+@P.gloss.opam.across@PS/aapam+:opam	PSBOUND2 ;
+@P.gloss.ahkiaap.homeward@PS/ahkiaap+:ahkiaap	PSBOUND2 ;
+@P.gloss.aist.to_location  @PS/aiist+:aist	PSBOUND2 ;
+@P.gloss.aisskahs.always@PS/aisskahs+:aisskahs	PSBOUND2 ;
+@P.gloss.ika.many@PS/aka+:i2ka	PSBOUND2 ;
+@P.gloss.akka.voluminous@PS/akkaw+:akkaG	PSBOUND2 ;
+@P.gloss.akoksska.of_paramount_rank@PS/akoksska+:akoksska	PSBOUND2 ;
+@P.gloss.ama.pitiful@PS/ama+:ama	PSBOUND2 ;
+@P.gloss.ano.ever@PS/anow+:anoG	PSBOUND2 ;
+@P.gloss.a'p.a'p@PS/a'p+:a'p	PSBOUND2 ;
+@P.gloss.apoyi.brown@PS/apoyi+:apoyi	PSBOUND2 ;
+@P.gloss.atso't.from_all_sides@PS/atso't+:atso't	PSBOUND2 ;
+@P.gloss.iik.ints@PS/iik+:i2ik	PSBOUND2 ;
+@P.gloss.iitsiksist.slow@PS/iitsiksist+:iitsiksist	PSBOUND2 ;
+@P.gloss.ikipp.briefly@PS/ikipp+:%^ICi2kipp	PSBOUND2 ;
+@P.gloss.ikkam.fast@PS/ikkam+:i2kkam	PSBOUND2 ;
+@P.gloss.iksisap.down@PS/iksisap+:i2ksisap	PSBOUND2 ;
+@P.gloss.iksist.finish@PS/iksist+:i2ksist	PSBOUND2 ;
+@P.gloss.i'nak.small@PS/i'nak+:i2'nak	PSBOUND2 ;
+@P.gloss.ipiihk.in.front@PS/ipiihk+:i2piihk	PSBOUND2 ;
+@P.gloss.ipii.far@PS/ipiiw+:i2piiG	PSBOUND2 ;
+@P.gloss.istsa'.at_last@PS/istsa'+:i2stsa'	PSBOUND2 ;
+@P.gloss.isttani.down_below@PS/isttani+:i2sttani	PSBOUND2 ;
+@P.gloss.isttsikohpo.grimy@PS/isttsikohpo+:i2sttsikohpo	PSBOUND2 ;
+@P.gloss.it.dct@PS/it+:it	PSBOUND2 ;
+@P.gloss.itam.only.if@PS/itam+:itam	PSBOUND2 ;
+@P.gloss.itap.toward@PS/itap+:itap	PSBOUND2 ;
+@P.gloss.i'tsin.everything@PS/i'tsin+:i'tsin	PSBOUND2 ;
+@P.gloss.ikak.just@PS/kaak+:i2kak	PSBOUND2 ;
+@P.gloss.kaat.result@PS/kaat+:kaat	PSBOUND2 ;
+@P.gloss.iksikk.white/clean@PS/ksikk+:i2ksikk	PSBOUND2 ;
+@P.gloss.maak.forthcoming@PS/maak+:maak	PSBOUND2 ;
+@P.gloss.omaohk.omaohk@PS/maohk+:omaohk	PSBOUND2 ;
+@P.gloss.otoom.former/first@PS/matoom+:otoom	PSBOUND2 ;
+@P.gloss.matt.again@PS/matt+:matt	PSBOUND2 ;
+@P.gloss.yiistap.away@PS/miistap+:yiistap	PSBOUND2 ;
+@P.gloss.i'k.red@PS/mi'k+:i2'k	PSBOUND2 ;
+@P.gloss.isam.long_time@PS/misam+:isam	PSBOUND2 ;
+@P.gloss.iit.iit@PS/niit+:i2it	PSBOUND2 ;
+@P.gloss.oohkatt.also@PS/noohkatt+:oohkatt	PSBOUND2 ;
+@P.gloss.ohkana.all@PS/ohkana+:ohkana	PSBOUND2 ;
+@P.gloss.ohkan.all@PS/ohkan+:ohkan	PSBOUND2 ;
+@P.gloss.ohko.have.for@PS/ohko+:ohko	PSBOUND2 ;
+@P.gloss.ohkott.able@PS/ohkott+:ohkott	PSBOUND2 ;
+@P.gloss.ohpo.with@PS/ohpo+:ohpo	PSBOUND2 ;
+@P.gloss.ohpok.with@PS/ohpok+:ohpok	PSBOUND2 ;
+@P.gloss.ohsohkat.rear_of_group@PS/ohsohkat+:ohsohkat	PSBOUND2 ;
+@P.gloss.oht.ins@PS/oht+:oht	PSBOUND2 ;
+@P.gloss.omaa.yet@PS/omaa+:omaa	PSBOUND2 ;
+@P.gloss.omahk.big/old@PS/omahk+:omahk	PSBOUND2 ;
+@P.gloss.omia'nist.various@PS/omia'nist+:omia'nist	PSBOUND2 ;
+@P.gloss.ohsi.by_the_wall@PS/oohsi+:ohsi	PSBOUND2 ;
+@P.gloss.oomok.crooked@PS/oomok+:oomok	PSBOUND2 ;
+@P.gloss.o't.near@PS/o't+:o't	PSBOUND2 ;
+@P.gloss.otam.later@PS/otam+:otam	PSBOUND2 ;
+@P.gloss.ipiitsiyoohk.as_soon_as@PS/piitsiyoohk+:i2piitsiyoohk	PSBOUND2 ;
+@P.gloss.ipoohsap.towards@PS/poohsap+:i2poohsap	PSBOUND2 ;
+@P.gloss.sa.out@PS/sa+:sa	PSBOUND2 ;
+@P.gloss.sik.black@PS/sik+:sik	PSBOUND2 ;
+@P.gloss.sikotahko.brown@PS/sikotahko+:sikotahko	PSBOUND2 ;
+@P.gloss.isistsik.tired@PS/sistsik+:i2sistsik	PSBOUND2 ;
+@P.gloss.sotam.just@PS/sotam+:sotam	PSBOUND2 ;
+@P.gloss.ssk.back@PS/ssk+:ssk	PSBOUND2 ;
+@P.gloss.ssp.up/high@PS/ssp+:ssp	PSBOUND2 ;
+@P.gloss.sstsaap.bright@PS/sstsaap+:sstsaap	PSBOUND2 ;
+@P.gloss.sstsim.reluctant@PS/sstsim+:sstsim	PSBOUND2 ;
+@P.gloss.sstsina'.first_must@PS/sstsina'+:sstsina'	PSBOUND2 ;
+@P.gloss.stam.just@PS/stam+:stam	PSBOUND2 ;
+@P.gloss.yaahs.enjoy@PS/yaahs+:yaahs	PSBOUND2 ;
+
+LEXICON PSBOUND2
+0:%< PSGATE2 "weight: 10" ;
+
+LEXICON PSGATE2
+PSSET1 ;
+PSSET2 ;
+VERB_STEMS ;
+NOUN_STEMS ;
