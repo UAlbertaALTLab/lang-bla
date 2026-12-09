@@ -1,0 +1,756 @@
+!! Verb suffixation
+
+LEXICON VAI
+@R.pos.NOUN@@P.class.NA@+VAI:@R.pos.NOUN@@P.class.NA@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.NOUN@@P.class.NI@+VAI:@R.pos.NOUN@@P.class.NI@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.VERB@  VAI_DERIVATION ;
+
+LEXICON VII
+@R.pos.NOUN@@P.class.NA@+VII:@R.pos.NOUN@@P.class.NA@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.NOUN@@P.class.NI@+VII:@R.pos.NOUN@@P.class.NI@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.VERB@  VII_DERIVATION ;
+
+LEXICON VTI
+@R.pos.NOUN@@P.class.NA@+VTI:@R.pos.NOUN@@P.class.NA@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.NOUN@@P.class.NI@+VTI:@R.pos.NOUN@@P.class.NI@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.VERB@  VTI_DERIVATION ;
+
+LEXICON VTA
+@R.pos.NOUN@@P.class.NA@+VTA:@R.pos.NOUN@@P.class.NA@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.NOUN@@P.class.NI@+VTA:@R.pos.NOUN@@P.class.NI@    VERB_DER_NOM_SUFFIXES ;
+@R.pos.VERB@  VTA_DERIVATION ;
+
+LEXICON VAI_DERIVATION
+@R.pos.VERB@+VAI:@R.pos.VERB@0                                           VAI_SUFFIXES ;
+@P.gloss.attsi.attsi@@R.pos.VERB@+VAI+Der/Caus:@P.gloss.attsi.attsi@@R.pos.VERB@%>attsi                            VTA "weight: 10" ;
+@P.gloss.pi.pi@@R.pos.VERB@+VAI+Der/Caus2:@P.gloss.pi.pi@@R.pos.VERB@%>pi                              VTA "weight: 10" ; ! Rare, give low weight
+@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight: 10" ;
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight: 10" ;
+@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@+VAI+Accomp:@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@%>m	         VAI_SUFFIXES "weight: 10" ; ! -> VTA?
+
+LEXICON VII_DERIVATION
+@R.pos.VERB@+VII:@R.pos.VERB@0		VII_SUFFIXES ;
+
+LEXICON VTI_DERIVATION
+@R.pos.VERB@+VTI:@R.pos.VERB@0                                           VTI_SUFFIXES ;
+@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight: 10" ;
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight: 10" ;
+
+LEXICON VTA_DERIVATION
+@R.pos.VERB@+VTA:@R.pos.VERB@0                        VTA_SUFFIXES ;
+!@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@R.pos.VERB@@P.class.VTA@%>mo         VTA_SUFFIXES "weight: 10" ;
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>%^BNFomo        VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o          VTA_SUFFIXES "weight: 10" ;
+@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rflx+VAI:@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@%>ohsi      VAI_SUFFIXES "weight: 10" ;
+@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rcpr+VAI:@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@%>%^RCPRotsiiyi   VAI_SUFFIXES "weight: 10" ;
+!@R.pos.VERB@@P.class.VAI@+VTA+Der/Rcpr+VAI:@R.pos.VERB@@P.class.VAI@%>tsiiyi    VAI_SUFFIXES ;
+
+! BELOW ARE THE VAI SUFFIXES ;
+
+LEXICON VAI_SUFFIXES
+@R.mode.IND@+Ind:@R.mode.IND@ INDEP_VAI_SUFFIXES ;
+@R.mode.CON@+Cnj:@R.mode.CON@ CONJ_VAI_SUFFIXES ;
+@R.mode.SUB@+Sbj:@R.mode.SUB@ SUBJ_VAI_SUFFIXES ;
+@R.mode.IRR@+Irr:@R.mode.IRR@ UNREAL_VAI_SUFFIXES ;
+@R.mode.IMP@+Imp:@R.mode.IMP@ IMP_VAI_SUFFIXES ;
+
+LEXICON INDEP_VAI_SUFFIXES
+! Third Person Interrogatives
+@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+3Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi ENCLITICS ;
+@P.gloss.waatsiksiwa.waatsiksiwa@@R.person.NULL@+3Sg+Interr:@P.gloss.waatsiksiwa.waatsiksiwa@@R.person.NULL@%>waatsiksiwa ENCLITICS ; ! Sometimes, we end up with a -wa suffix following this interrogative
+@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Pl+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa ENCLITICS ;
+@P.gloss.waiksaawayi.waiksaawayi@@R.person.NULL@+3Pl+Interr:@P.gloss.waiksaawayi.waiksaawayi@@R.person.NULL@%>waiksaawayi ENCLITICS ; ! Sometimes, we end up with a -yi suffix following this interrogative
+! Singular INDEPENDENT
+!@R.person.NULL@:@R.person.NULL@0   	ENCLITICS ;
+@R.person.NI@+1Sg:@R.person.NI@0   	ANIM_INTERR ;	
+@R.person.KI@+2Sg:@R.person.KI@0   		ANIM_INTERR ;
+@P.gloss.wa.wa@@R.person.NULL@+3Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa		ENCLITICS ;
+@P.gloss.yini.yini@@R.person.NULL@+4Sg:@P.gloss.yini.yini@@R.person.NULL@%>yini   	ENCLITICS ;
+! Plural INDEPENDENT
+@P.gloss.hpinnaana.hpinnaana@@R.person.NI@+1Pl:@P.gloss.hpinnaana.hpinnaana@@R.person.NI@%>hpinnaana  ANIM_INTERR ;	
+@P.gloss.hpinnaan.hpinnaan@@R.person.NI@+1Pl:@P.gloss.hpinnaan.hpinnaan@@R.person.NI@%>hpinnaan  ANIM_INTERR ;	! Frantz 2017 p. 25 footnote 6
+@P.gloss.o'pa.o'pa@@R.person.NULL@+21Pl:@P.gloss.o'pa.o'pa@@R.person.NULL@%>o'pa	 ANIM_INTERR ;	
+@P.gloss.o'p.o'p@@R.person.NULL@+21Pl:@P.gloss.o'p.o'p@@R.person.NULL@%>o'p	 ANIM_INTERR ;	! Frantz 2017 p. 25 footnote 6
+@P.gloss.hpoaawa.hpoaawa@@R.person.KI@+2Pl:@P.gloss.hpoaawa.hpoaawa@@R.person.KI@%>hpoaawa	 ANIM_INTERR ;  	
+@P.gloss.yi.yi@@R.person.NULL@+3Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi		ENCLITICS ;
+@P.gloss.yi.yi@@R.person.NULL@+4Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi   	ENCLITICS ;
+
+LEXICON CONJ_VAI_SUFFIXES
+! Singular CONJUNCTIVE
+@P.gloss.hsi.hsi@@R.person.NI@+1Sg:@P.gloss.hsi.hsi@@R.person.NI@%>hsi   	ENCLITICS ; 
+@P.gloss.hsi.hsi@@R.person.KI@+2Sg:@P.gloss.hsi.hsi@@R.person.KI@%>hsi  	ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.OT@+3Sg:@P.gloss.hsi.hsi@@R.person.OT@%>hsi 		ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+4Sg:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi   	ENCLITICS ;
+! Plural CONJUNCTIVE
+@P.gloss.hsinnaana.hsinnaana@@R.person.NI@+1Pl:@P.gloss.hsinnaana.hsinnaana@@R.person.NI@%>hsinnaana  ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+21Pl:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi 	 ENCLITICS ;
+@P.gloss.hsoaayi.hsoaayi@@R.person.KI@+2Pl:@P.gloss.hsoaayi.hsoaayi@@R.person.KI@%>hsoaayi	 ENCLITICS ;  
+@P.gloss.hsi.hsi@@R.person.OT@+3Pl:@P.gloss.hsi.hsi@@R.person.OT@%>hsi	ENCLITICS ;	
+@P.gloss.hsi.hsi@@R.person.NULL@+4Pl:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi	ENCLITICS ;
+
+LEXICON SUBJ_VAI_SUFFIXES
+! Singular SUBJUNCTIVE
+@P.gloss.iniki.iniki@@R.person.NULL@+1Sg:@P.gloss.iniki.iniki@@R.person.NULL@%>iniki   	ENCLITICS ;
+@P.gloss.iniki.iniki@@R.person.NULL@+2Sg:@P.gloss.iniki.iniki@@R.person.NULL@%>iniki   	ENCLITICS ;
+@P.gloss.si.si@@R.person.NULL@+3Sg:@P.gloss.si.si@@R.person.NULL@%>si   	ENCLITICS ;
+@P.gloss.si.si@@R.person.NULL@+4Sg:@P.gloss.si.si@@R.person.NULL@%>si   	ENCLITICS ;
+! Plural SUBJUNCTIVE
+@P.gloss.innaaniki.innaaniki@@R.person.NULL@+1Pl:@P.gloss.innaaniki.innaaniki@@R.person.NULL@%>innaaniki  ENCLITICS ;
+@P.gloss.inoainiki.inoainiki@@R.person.NULL@+21Pl:@P.gloss.inoainiki.inoainiki@@R.person.NULL@%>inoainiki ENCLITICS ;	
+@P.gloss.o'ki.o'ki@@R.person.NULL@+2Pl:@P.gloss.o'ki.o'ki@@R.person.NULL@%>o'ki 		ENCLITICS ;
+@P.gloss.si.si@@R.person.NULL@+3Pl:@P.gloss.si.si@@R.person.NULL@%>si			ENCLITICS ;
+@P.gloss.si.si@@R.person.NULL@+4Pl:@P.gloss.si.si@@R.person.NULL@%>si			ENCLITICS ;
+
+LEXICON UNREAL_VAI_SUFFIXES
+! Singular UNREAL
+@P.gloss.htopi.htopi@@R.person.NI@+1Sg:@P.gloss.htopi.htopi@@R.person.NI@%>htopi   	ENCLITICS ;
+@P.gloss.htopi.htopi@@R.person.KI@+2Sg:@P.gloss.htopi.htopi@@R.person.KI@%>htopi   	ENCLITICS ;
+@P.gloss.wahtopi.wahtopi@@R.person.NULL@+3Sg:@P.gloss.wahtopi.wahtopi@@R.person.NULL@%>wahtopi	ENCLITICS ;
+@P.gloss.wahtopini.wahtopini@@R.person.NULL@+4Sg:@P.gloss.wahtopini.wahtopini@@R.person.NULL@%>wahtopini   ENCLITICS ;	
+! Plural UNREAL
+@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@+1Pl:@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@%>hpinnaanopi  ENCLITICS ;
+@P.gloss.hpoaawopi.hpoaawopi@@R.person.NULL@+21Pl:@P.gloss.hpoaawopi.hpoaawopi@@R.person.NULL@%>hpoaawopi 	ENCLITICS ;	
+@P.gloss.wahtopiyi.wahtopiyi@@R.person.KI@+2Pl:@P.gloss.wahtopiyi.wahtopiyi@@R.person.KI@%>wahtopiyi	ENCLITICS ;   
+@P.gloss.wahtopiyi.wahtopiyi@@R.person.NULL@+3Pl:@P.gloss.wahtopiyi.wahtopiyi@@R.person.NULL@%>wahtopiyi	ENCLITICS ;
+@P.gloss.wahtopiyini.wahtopiyini@@R.person.NULL@+4Pl:@P.gloss.wahtopiyini.wahtopiyini@@R.person.NULL@%>wahtopiyini    ENCLITICS ;
+
+LEXICON IMP_VAI_SUFFIXES
+! Singular IMPERATIVE
+@P.gloss.t.t@@R.person.IMP@+2Sg:@P.gloss.t.t@@R.person.IMP@%>t	ENCLITICS ;
+! Plural IMPERATIVE
+@P.gloss.k.k@@R.person.IMP@+2Pl:@P.gloss.k.k@@R.person.IMP@%>k	ENCLITICS ;
+
+! BELOW ARE THE VII SUFFIXES
+
+LEXICON VII_SUFFIXES
+@R.mode.IND@+Ind:@R.mode.IND@ INDEP_VII_SUFFIXES ;
+@R.mode.CON@+Cnj:@R.mode.CON@ CONJ_VII_SUFFIXES ;
+@R.mode.SUB@+Sbj:@R.mode.SUB@ SUBJ_VII_SUFFIXES ;
+@R.mode.IRR@+Irr:@R.mode.IRR@ UNREAL_VII_SUFFIXES ;
+
+LEXICON INDEP_VII_SUFFIXES
+! Inanimate Interrogatives
+@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+%0Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi ENCLITICS ;
+@P.gloss.waistsaawa.waistsaawa@@R.person.NULL@+%0Pl+Interr:@P.gloss.waistsaawa.waistsaawa@@R.person.NULL@%>waistsaawa ENCLITICS ;
+!@R.person.NULL@ ENCLITICS ; ! removed
+! Singular INDEPENDENT
+@P.gloss.wa.wa@@R.person.NULL@+%0Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa		ENCLITICS ;
+! Plural INDEPENDENT
+@P.gloss.yi.yi@@R.person.NULL@+%0Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi		ENCLITICS ;
+
+LEXICON CONJ_VII_SUFFIXES
+! Singular CONJUNCTIVE
+@P.gloss.hsi.hsi@@R.person.OT@+%0Sg:@P.gloss.hsi.hsi@@R.person.OT@%>hsi 		ENCLITICS ;
+! Plural CONJUNCTIVE
+@P.gloss.hsi.hsi@@R.person.OT@+%0Pl:@P.gloss.hsi.hsi@@R.person.OT@%>hsi	ENCLITICS ;	
+
+LEXICON SUBJ_VII_SUFFIXES
+! Singular SUBJUNCTIVE
+@P.gloss.si.si@@R.person.NULL@+%0Sg:@P.gloss.si.si@@R.person.NULL@%>si   	ENCLITICS ;
+! Plural SUBJUNCTIVE
+@P.gloss.si.si@@R.person.NULL@+%0Pl:@P.gloss.si.si@@R.person.NULL@%>si			ENCLITICS ;
+
+LEXICON UNREAL_VII_SUFFIXES
+! Singular UNREAL
+@P.gloss.wahtopi.wahtopi@@R.person.NULL@+%0Sg:@P.gloss.wahtopi.wahtopi@@R.person.NULL@%>wahtopi	ENCLITICS ;
+! Plural UNREAL  
+@P.gloss.wahtopiyi.wahtopiyi@@R.person.NULL@+%0Pl:@P.gloss.wahtopiyi.wahtopiyi@@R.person.NULL@%>wahtopiyi	ENCLITICS ;
+
+! BELOW ARE THE VTI SUFFIXES 
+
+LEXICON VTI_SUFFIXES
+@R.mode.IND@+Ind:@R.mode.IND@	INDEP_VTI_SUFFIXES ;
+@R.mode.CON@+Cnj:@R.mode.CON@	CONJ_VTI_SUFFIXES ;
+@R.mode.SUB@+Sbj:@R.mode.SUB@	SUBJ_VTI_SUFFIXES ;
+@R.mode.IRR@+Irr:@R.mode.IRR@	UNREAL_VTI_SUFFIXES ;
+@R.mode.IMP@+Imp:@R.mode.IMP@	IMP_VTI_SUFFIXES ;
+
+! Objects are included because Frantz says that -wa and -yi suffixes are only added to 1 and 2 forms in the independent.
+! Just a warning about interrogatives. According to Frantz, there seems to be a lot of variability as to how speakers form
+! questions. Some use the interrogrative endings seens here, others don't, and speakers may choose to use them or not.
+
+LEXICON INDEP_VTI_SUFFIXES
+! Inanimate interrogatives Singular Object
+@P.gloss.hpaatsiksi.hpaatsiksi@@R.person.NI@+1Sg+%0SgO+Interr:@P.gloss.hpaatsiksi.hpaatsiksi@@R.person.NI@%>hpaatsiksi ENCLITICS ;
+@P.gloss.hpaatsiksi.hpaatsiksi@@R.person.KI@+2Sg+%0SgO+Interr:@P.gloss.hpaatsiksi.hpaatsiksi@@R.person.KI@%>hpaatsiksi ENCLITICS ;
+@P.gloss.maatsiksi.maatsiksi@@R.person.NULL@+3Sg+%0SgO+Interr:@P.gloss.maatsiksi.maatsiksi@@R.person.NULL@%>maatsiksi ENCLITICS ;
+@P.gloss.minaatsiksi.minaatsiksi@@R.person.NULL@+4Sg+%0SgO+Interr:@P.gloss.minaatsiksi.minaatsiksi@@R.person.NULL@%>minaatsiksi ENCLITICS ; ! This is unattested
+@P.gloss.hpinnanaatsiksi.hpinnanaatsiksi@@R.person.NI@+1Pl+%0SgO+Interr:@P.gloss.hpinnanaatsiksi.hpinnanaatsiksi@@R.person.NI@%>hpinnanaatsiksi ENCLITICS ;
+@P.gloss.hpoaawaatsiksi.hpoaawaatsiksi@@R.person.KI@+2Pl+%0SgO+Interr:@P.gloss.hpoaawaatsiksi.hpoaawaatsiksi@@R.person.KI@%>hpoaawaatsiksi ENCLITICS ;
+@P.gloss.'paatsiksi.'paatsiksi@@R.person.NULL@+21Pl+%0SgO+Interr:@P.gloss.'paatsiksi.'paatsiksi@@R.person.NULL@%>'paatsiksi ENCLITICS ;
+@P.gloss.miaatsiksi.miaatsiksi@@R.person.NULL@+4Pl+%0SgO+Interr:@P.gloss.miaatsiksi.miaatsiksi@@R.person.NULL@%>miaatsiksi ENCLITICS ; ! This is unattested
+@P.gloss.miaatsiksi.miaatsiksi@@R.person.NULL@+4Pl+%0SgO+Interr:@P.gloss.miaatsiksi.miaatsiksi@@R.person.NULL@%>miaatsiksi ENCLITICS ; ! This is unattested
+! Inanimate interrogatives Plural Object
+@P.gloss.hpaistsaawa.hpaistsaawa@@R.person.NI@+1Sg+%0PlO+Interr:@P.gloss.hpaistsaawa.hpaistsaawa@@R.person.NI@%>hpaistsaawa ENCLITICS ;
+@P.gloss.hpaistsaawa.hpaistsaawa@@R.person.KI@+2Sg+%0PlO+Interr:@P.gloss.hpaistsaawa.hpaistsaawa@@R.person.KI@%>hpaistsaawa ENCLITICS ;
+@P.gloss.maistsaawa.maistsaawa@@R.person.NULL@+3Sg+%0PlO+Interr:@P.gloss.maistsaawa.maistsaawa@@R.person.NULL@%>maistsaawa ENCLITICS ;
+@P.gloss.minaistsaawa.minaistsaawa@@R.person.NULL@+4Sg+%0PlO+Interr:@P.gloss.minaistsaawa.minaistsaawa@@R.person.NULL@%>minaistsaawa ENCLITICS ; ! This is unattested
+@P.gloss.hpinnanaistsaawa.hpinnanaistsaawa@@R.person.NI@+1Pl+%0PlO+Interr:@P.gloss.hpinnanaistsaawa.hpinnanaistsaawa@@R.person.NI@%>hpinnanaistsaawa ENCLITICS ;
+@P.gloss.hpoaawaistsaawa.hpoaawaistsaawa@@R.person.KI@+2Pl+%0PlO+Interr:@P.gloss.hpoaawaistsaawa.hpoaawaistsaawa@@R.person.KI@%>hpoaawaistsaawa ENCLITICS ;
+@P.gloss.'paistsaawa.'paistsaawa@@R.person.NULL@+21Pl+%0PlO+Interr:@P.gloss.'paistsaawa.'paistsaawa@@R.person.NULL@%>'paistsaawa ENCLITICS ;
+@P.gloss.miaistsaawa.miaistsaawa@@R.person.NULL@+4Pl+%0PlO+Interr:@P.gloss.miaistsaawa.miaistsaawa@@R.person.NULL@%>miaistsaawa ENCLITICS ; ! This is unattested
+@P.gloss.miaistsaawa.miaistsaawa@@R.person.NULL@+4Pl+%0PlO+Interr:@P.gloss.miaistsaawa.miaistsaawa@@R.person.NULL@%>miaistsaawa ENCLITICS ; ! This is unattested
+! Singular INDEPENDENT
+@P.gloss.hpa.hpa@@R.person.NI@+1Sg+%0SgO:@P.gloss.hpa.hpa@@R.person.NI@%>hpa   		ENCLITICS ;	
+@P.gloss.hpa.hpa@@R.person.KI@+2Sg+%0SgO:@P.gloss.hpa.hpa@@R.person.KI@%>hpa   		ENCLITICS ;
+@P.gloss.hpi.hpi@@R.person.NI@+1Sg+%0PlO:@P.gloss.hpi.hpi@@R.person.NI@%>hpi   		ENCLITICS ;	
+@P.gloss.hpi.hpi@@R.person.KI@+2Sg+%0PlO:@P.gloss.hpi.hpi@@R.person.KI@%>hpi   		ENCLITICS ;
+@P.gloss.ma.ma@@R.person.NULL@+3Sg+%0SgO:@P.gloss.ma.ma@@R.person.NULL@%>ma		ENCLITICS ;
+@P.gloss.mini.mini@@R.person.NULL@+4Sg+%0SgO:@P.gloss.mini.mini@@R.person.NULL@%>mini   	ENCLITICS ;
+! Plural INDEPENDENT
+@P.gloss.hpinnaana.hpinnaana@@R.person.NI@+1Pl+%0SgO:@P.gloss.hpinnaana.hpinnaana@@R.person.NI@%>hpinnaana  ENCLITICS ;	
+@P.gloss.'pa.'pa@@R.person.NULL@+21Pl+%0SgO:@P.gloss.'pa.'pa@@R.person.NULL@%>'pa	 ENCLITICS ;
+@P.gloss.hpinnaani.hpinnaani@@R.person.NI@+1Pl+%0PlO:@P.gloss.hpinnaani.hpinnaani@@R.person.NI@%>hpinnaani  ENCLITICS ;	
+@P.gloss.'pi.'pi@@R.person.NULL@+21Pl+%0PlO:@P.gloss.'pi.'pi@@R.person.NULL@%>'pi	 ENCLITICS ;
+@P.gloss.hpoaawa.hpoaawa@@R.person.KI@+2Pl+%0SgO:@P.gloss.hpoaawa.hpoaawa@@R.person.KI@%>hpoaawa	 ENCLITICS ;
+@P.gloss.hpoaayi.hpoaayi@@R.person.KI@+2Pl+%0PlO:@P.gloss.hpoaayi.hpoaayi@@R.person.KI@%>hpoaayi	 ENCLITICS ; 
+@P.gloss.mi.mi@@R.person.NULL@+3Pl+%0PlO:@P.gloss.mi.mi@@R.person.NULL@%>mi		ENCLITICS ;
+@P.gloss.mi.mi@@R.person.NULL@+4Pl+%0PlO:@P.gloss.mi.mi@@R.person.NULL@%>mi   	ENCLITICS ;
+
+LEXICON CONJ_VTI_SUFFIXES
+! Singular CONJUNCTIVE
+@P.gloss.hsi.hsi@@R.person.NI@+1Sg+%0SgO:@P.gloss.hsi.hsi@@R.person.NI@%>hsi   	ENCLITICS ; 
+@P.gloss.hsi.hsi@@R.person.KI@+2Sg+%0SgO:@P.gloss.hsi.hsi@@R.person.KI@%>hsi  	ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.OT@+3Sg+%0SgO:@P.gloss.hsi.hsi@@R.person.OT@%>hsi 		ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+4Sg+%0SgO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi   	ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NI@+1Sg+%0PlO:@P.gloss.hsi.hsi@@R.person.NI@%>hsi   	ENCLITICS ; 
+@P.gloss.hsi.hsi@@R.person.KI@+2Sg+%0PlO:@P.gloss.hsi.hsi@@R.person.KI@%>hsi  	ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.OT@+3Sg+%0PlO:@P.gloss.hsi.hsi@@R.person.OT@%>hsi 		ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+4Sg+%0PlO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi   	ENCLITICS ;
+! Plural CONJUNCTIVE
+@P.gloss.hsinnaani.hsinnaani@@R.person.NI@+1Pl+%0SgO:@P.gloss.hsinnaani.hsinnaani@@R.person.NI@%>hsinnaani  ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+21Pl+%0SgO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi 	 ENCLITICS ;
+@P.gloss.hsoaayi.hsoaayi@@R.person.KI@+2Pl+%0SgO:@P.gloss.hsoaayi.hsoaayi@@R.person.KI@%>hsoaayi	 ENCLITICS ;  
+@P.gloss.hsi.hsi@@R.person.OT@+3Pl+%0SgO:@P.gloss.hsi.hsi@@R.person.OT@%>hsi	ENCLITICS ;	
+@P.gloss.hsi.hsi@@R.person.NULL@+4Pl+%0SgO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi	ENCLITICS ;
+@P.gloss.hsinnaani.hsinnaani@@R.person.NI@+1Pl+%0PlO:@P.gloss.hsinnaani.hsinnaani@@R.person.NI@%>hsinnaani  ENCLITICS ;
+@P.gloss.hsi.hsi@@R.person.NULL@+21Pl+%0PlO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi 	 ENCLITICS ;
+@P.gloss.hsoaayi.hsoaayi@@R.person.KI@+2Pl+%0PlO:@P.gloss.hsoaayi.hsoaayi@@R.person.KI@%>hsoaayi	 ENCLITICS ;  
+@P.gloss.hsi.hsi@@R.person.OT@+3Pl+%0PlO:@P.gloss.hsi.hsi@@R.person.OT@%>hsi	ENCLITICS ;	
+@P.gloss.hsi.hsi@@R.person.NULL@+4Pl+%0PlO:@P.gloss.hsi.hsi@@R.person.NULL@%>hsi	ENCLITICS ;
+
+LEXICON SUBJ_VTI_SUFFIXES
+! Singular SUBJUNCTIVE
+@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@+1Sg+%0SgO:@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@%>mmiiniki   	ENCLITICS ;
+@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@+2Sg+%0SgO:@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@%>mmiiniki   	ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+3Sg+%0SgO:@P.gloss.isi.isi@@R.person.NULL@%>isi   	ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+4Sg+%0SgO:@P.gloss.isi.isi@@R.person.NULL@%>isi   	ENCLITICS ;
+@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@+1Sg+%0PlO:@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@%>mmiiniki   	ENCLITICS ;
+@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@+2Sg+%0PlO:@P.gloss.mmiiniki.mmiiniki@@R.person.NULL@%>mmiiniki   	ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+3Sg+%0PlO:@P.gloss.isi.isi@@R.person.NULL@%>isi   	ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+4Sg+%0PlO:@P.gloss.isi.isi@@R.person.NULL@%>isi   	ENCLITICS ;
+! Plural SUBJUNCTIVE
+@P.gloss.mmiinnainiki.mmiinnainiki@@R.person.NULL@+1Pl+%0SgO:@P.gloss.mmiinnainiki.mmiinnainiki@@R.person.NULL@%>mmiinnainiki  ENCLITICS ;
+@P.gloss.mmiinoainiki.mmiinoainiki@@R.person.NULL@+21Pl+%0SgO:@P.gloss.mmiinoainiki.mmiinoainiki@@R.person.NULL@%>mmiinoainiki ENCLITICS ;	
+@P.gloss.i'ki.i'ki@@R.person.NULL@+2Pl+%0SgO:@P.gloss.i'ki.i'ki@@R.person.NULL@%>i'ki 		ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+3Pl+%0SgO:@P.gloss.isi.isi@@R.person.NULL@%>isi			ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+4Pl+%0SgO:@P.gloss.isi.isi@@R.person.NULL@%>isi			ENCLITICS ;
+@P.gloss.mmiinnainiki.mmiinnainiki@@R.person.NULL@+1Pl+%0PlO:@P.gloss.mmiinnainiki.mmiinnainiki@@R.person.NULL@%>mmiinnainiki  ENCLITICS ;
+@P.gloss.mmiinoainiki.mmiinoainiki@@R.person.NULL@+21Pl+%0PlO:@P.gloss.mmiinoainiki.mmiinoainiki@@R.person.NULL@%>mmiinoainiki ENCLITICS ;	
+@P.gloss.i'ki.i'ki@@R.person.NULL@+2Pl+%0PlO:@P.gloss.i'ki.i'ki@@R.person.NULL@%>i'ki 		ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+3Pl+%0PlO:@P.gloss.isi.isi@@R.person.NULL@%>isi			ENCLITICS ;
+@P.gloss.isi.isi@@R.person.NULL@+4Pl+%0PlO:@P.gloss.isi.isi@@R.person.NULL@%>isi			ENCLITICS ;
+
+LEXICON UNREAL_VTI_SUFFIXES
+! Singular UNREAL
+@P.gloss.htopi.htopi@@R.person.NI@+1Sg+%0SgO:@P.gloss.htopi.htopi@@R.person.NI@%>htopi   	ENCLITICS ;
+@P.gloss.htopi.htopi@@R.person.KI@+2Sg+%0SgO:@P.gloss.htopi.htopi@@R.person.KI@%>htopi   	ENCLITICS ;
+@P.gloss.mahtopi.mahtopi@@R.person.NULL@+3Sg+%0SgO:@P.gloss.mahtopi.mahtopi@@R.person.NULL@%>mahtopi	ENCLITICS ;
+@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@+4Sg+%0SgO:@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@%>mahtopiyini   ENCLITICS ;
+@P.gloss.htopi.htopi@@R.person.NI@+1Sg+%0PlO:@P.gloss.htopi.htopi@@R.person.NI@%>htopi   	ENCLITICS ;
+@P.gloss.htopi.htopi@@R.person.KI@+2Sg+%0PlO:@P.gloss.htopi.htopi@@R.person.KI@%>htopi   	ENCLITICS ;
+@P.gloss.mahtopi.mahtopi@@R.person.NULL@+3Sg+%0PlO:@P.gloss.mahtopi.mahtopi@@R.person.NULL@%>mahtopi	ENCLITICS ;
+@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@+4Sg+%0PlO:@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@%>mahtopiyini   ENCLITICS ;	
+! Plural UNREAL
+@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@+1Pl+%0SgO:@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@%>hpinnaanopi  ENCLITICS ;
+@P.gloss.'pohtopi.'pohtopi@@R.person.NULL@+21Pl+%0SgO:@P.gloss.'pohtopi.'pohtopi@@R.person.NULL@%>'pohtopi 	ENCLITICS ;	
+@P.gloss.mahtopiyi.mahtopiyi@@R.person.KI@+2Pl+%0SgO:@P.gloss.mahtopiyi.mahtopiyi@@R.person.KI@%>mahtopiyi	ENCLITICS ;   
+@P.gloss.mahtopiyi.mahtopiyi@@R.person.NULL@+3Pl+%0SgO:@P.gloss.mahtopiyi.mahtopiyi@@R.person.NULL@%>mahtopiyi	ENCLITICS ;
+@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@+4Pl+%0SgO:@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@%>mahtopiyini    ENCLITICS ;
+@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@+1Pl+%0PlO:@P.gloss.hpinnaanopi.hpinnaanopi@@R.person.NI@%>hpinnaanopi  ENCLITICS ;
+@P.gloss.'pohtopi.'pohtopi@@R.person.NULL@+21Pl+%0PlO:@P.gloss.'pohtopi.'pohtopi@@R.person.NULL@%>'pohtopi 	ENCLITICS ;	
+@P.gloss.mahtopiyi.mahtopiyi@@R.person.KI@+2Pl+%0PlO:@P.gloss.mahtopiyi.mahtopiyi@@R.person.KI@%>mahtopiyi	ENCLITICS ;   
+@P.gloss.mahtopiyi.mahtopiyi@@R.person.NULL@+3Pl+%0PlO:@P.gloss.mahtopiyi.mahtopiyi@@R.person.NULL@%>mahtopiyi	ENCLITICS ;
+@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@+4Pl+%0PlO:@P.gloss.mahtopiyini.mahtopiyini@@R.person.NULL@%>mahtopiyini    ENCLITICS ;
+
+LEXICON IMP_VTI_SUFFIXES
+! Singular IMPERATIVE
+@P.gloss.ta.ta@@R.person.IMP@+2Sg+%0SgO:@P.gloss.ta.ta@@R.person.IMP@%>ta	ENCLITICS ;
+@P.gloss.tsi.tsi@@R.person.IMP@+2Sg+%0PlO:@P.gloss.tsi.tsi@@R.person.IMP@%>tsi	ENCLITICS ;
+! Plural IMPERATIVE
+@P.gloss.ka.ka@@R.person.IMP@+2Pl+%0SgO:@P.gloss.ka.ka@@R.person.IMP@%>ka	ENCLITICS ;
+@P.gloss.ki.ki@@R.person.IMP@+2Pl+%0PlO:@P.gloss.ki.ki@@R.person.IMP@%>ki	ENCLITICS ;
+
+! BELOW ARE THE VTA VERBS
+
+LEXICON VTA_SUFFIXES
+@R.mode.IND@+Ind:@R.mode.IND@	INDEP_VTA_SUFFIXES ;
+@R.mode.CON@+Cnj:@R.mode.CON@	CONJ_VTA_SUFFIXES ;
+@R.mode.SUB@+Sbj:@R.mode.SUB@	SUBJ_VTA_SUFFIXES ;
+@R.mode.IMP@+Imp:@R.mode.IMP@	IMP_VTA_SUFFIXES ;
+
+! I will first list the DIRECT paradigms
+
+LEXICON INDEP_VTA_SUFFIXES
+! Interrogatives DIRECT Singular Object
+@P.gloss.aawaatsiksi.aawaatsiksi@@R.person.NI@+1Sg+3SgO+Interr:@P.gloss.aawaatsiksi.aawaatsiksi@@R.person.NI@%>aawaatsiksi # ;
+@P.gloss.aawaatsiksi.aawaatsiksi@@R.person.KI@+2Sg+3SgO+Interr:@P.gloss.aawaatsiksi.aawaatsiksi@@R.person.KI@%>aawaatsiksi # ;
+@P.gloss.ayiniwaatsiksi.ayiniwaatsiksi@@R.person.NI@+1Sg+4SgO+Interr:@P.gloss.ayiniwaatsiksi.ayiniwaatsiksi@@R.person.NI@%>ayiniwaatsiksi # ;
+@P.gloss.ayiniwaatsiksi.ayiniwaatsiksi@@R.person.KI@+2Sg+4SgO+Interr:@P.gloss.ayiniwaatsiksi.ayiniwaatsiksi@@R.person.KI@%>ayiniwaatsiksi # ;
+@P.gloss.yiiwaatsiksi.yiiwaatsiksi@@R.person.NULL@+3Sg+4SgO+Interr:@P.gloss.yiiwaatsiksi.yiiwaatsiksi@@R.person.NULL@%>yiiwaatsiksi # ;
+@P.gloss.annaanawaatsiksi.annaanawaatsiksi@@R.person.NI@+1Pl+3SgO+Interr:@P.gloss.annaanawaatsiksi.annaanawaatsiksi@@R.person.NI@%>annaanawaatsiksi # ;
+@P.gloss.awaawaatsiksi.awaawaatsiksi@@R.person.KI@+2Pl+3SgO+Interr:@P.gloss.awaawaatsiksi.awaawaatsiksi@@R.person.KI@%>awaawaatsiksi # ;
+@P.gloss.aawa.aawa@@R.person.NULL@+21Pl+3SgO+Interr:@P.gloss.aawa.aawa@@R.person.NULL@%>aawa # ;
+@P.gloss.annaaniwa.annaaniwa@@R.person.NI@+1Pl+4SgO+Interr:@P.gloss.annaaniwa.annaaniwa@@R.person.NI@%>annaaniwa # ;
+@P.gloss.awaayiniwa.awaayiniwa@@R.person.KI@+2Pl+4SgO+Interr:@P.gloss.awaayiniwa.awaayiniwa@@R.person.KI@%>awaayiniwa # ;
+@P.gloss.aawa.aawa@@R.person.KI@+21Pl+4SgO+Interr:@P.gloss.aawa.aawa@@R.person.KI@%>aawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Pl+4SgO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa # ;
+! Interrogatives DIRECT Plural Object
+@P.gloss.waiksaawa.waiksaawa@@R.person.NI@+1Sg+3PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NI@%>waiksaawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.KI@+2Sg+3PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.KI@%>waiksaawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.NI@+1Sg+4PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NI@%>waiksaawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.KI@+2Sg+4PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.KI@%>waiksaawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Sg+4PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Sg+4PlO+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa # ;
+@P.gloss.ohpinnaanawa.ohpinnaanawa@@R.person.KI@+1Pl+2PlO+Interr:@P.gloss.ohpinnaanawa.ohpinnaanawa@@R.person.KI@%>ohpinnaanawa # ;	
+@P.gloss.annaaniwa.annaaniwa@@R.person.NI@+1Pl+3PlO+Interr:@P.gloss.annaaniwa.annaaniwa@@R.person.NI@%>annaaniwa # ;	
+@P.gloss.annaaniwa.annaaniwa@@R.person.NI@+1Pl+4PlO+Interr:@P.gloss.annaaniwa.annaaniwa@@R.person.NI@%>annaaniwa # ;	
+@P.gloss.awaayiwa.awaayiwa@@R.person.KI@+2Pl+3PlO+Interr:@P.gloss.awaayiwa.awaayiwa@@R.person.KI@%>awaayiwa # ;
+@P.gloss.awaayiwa.awaayiwa@@R.person.KI@+2Pl+4PlO+Interr:@P.gloss.awaayiwa.awaayiwa@@R.person.KI@%>awaayiwa # ;
+@P.gloss.aayiwa.aayiwa@@R.person.NULL@+21Pl+3PlO+Interr:@P.gloss.aayiwa.aayiwa@@R.person.NULL@%>aayiwa # ;
+! Interrogatives INVERSE Singular Object
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.NI@+3Sg+1SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.NI@%>%^INVokaatsiksi # ;
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.KI@+3Sg+2SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.KI@%>%^INVokaatsiksi # ;
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.NI@+3Sg+1SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.NI@%>%^INVokaatsiksi # ;
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.KI@+3Sg+2SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.KI@%>%^INVokaatsiksi # ;
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.NULL@+4Sg+3SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.NULL@%>%^INVokaatsiksi # ;
+@P.gloss.okaatsiksi.okaatsiksi@@R.person.NULL@+4Sg+3SgO+Interr:@P.gloss.okaatsiksi.okaatsiksi@@R.person.NULL@%>%^INVokaatsiksi # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NI@+3Pl+1SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NI@%>%^INVokaiksaawa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.KI@+3Pl+2SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.KI@%>%^INVokaiksaawa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NI@+4Pl+1SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NI@%>%^INVokaiksaawa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.KI@+4Pl+2SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.KI@%>%^INVokaiksaawa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@+4Sg+3PlO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@%>%^INVokaiksaawa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@+4Pl+3PlO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@%>%^INVokaiksaawa # ;
+! Interrogatives INVERSE Plural Object
+@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@+2Sg+1PlO+Interr:@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@%>%^INVokihpinnaana # ;
+@P.gloss.okinnaanawa.okinnaanawa@@R.person.NI@+3Sg+1PlO+Interr:@P.gloss.okinnaanawa.okinnaanawa@@R.person.NI@%>%^INVokinnaanawa # ;
+@P.gloss.okoaawa.okoaawa@@R.person.KI@+3Sg+2PlO+Interr:@P.gloss.okoaawa.okoaawa@@R.person.KI@%>%^INVokoaawa # ;
+@P.gloss.okaawa.okaawa@@R.person.KI@+3Sg+21PlO+Interr:@P.gloss.okaawa.okaawa@@R.person.KI@%>%^INVokaawa # ;
+@P.gloss.okinnaaniniwa.okinnaaniniwa@@R.person.NI@+4Sg+1PlO+Interr:@P.gloss.okinnaaniniwa.okinnaaniniwa@@R.person.NI@%>%^INVokinnaaniniwa # ;
+@P.gloss.okoaayiniwa.okoaayiniwa@@R.person.KI@+4Sg+2PlO+Interr:@P.gloss.okoaayiniwa.okoaayiniwa@@R.person.KI@%>%^INVokoaayiniwa # ;
+@P.gloss.okawaayiniwa.okawaayiniwa@@R.person.KI@+4Sg+3PlO+Interr:@P.gloss.okawaayiniwa.okawaayiniwa@@R.person.KI@%>%^INVokawaayiniwa # ;
+@P.gloss.okiyiniwa.okiyiniwa@@R.person.KI@+4Sg+21PlO+Interr:@P.gloss.okiyiniwa.okiyiniwa@@R.person.KI@%>%^INVokiyiniwa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@+4Sg+3SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@%>%^INVokaiksaawa # ;
+@P.gloss.okinnaaniwa.okinnaaniwa@@R.person.NI@+3Pl+1PlO+Interr:@P.gloss.okinnaaniwa.okinnaaniwa@@R.person.NI@%>%^INVokinnaaniwa # ;
+@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@+3Pl+2PlO+Interr:@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@%>%^INVokoaayiwa # ;
+@P.gloss.okiyiwa.okiyiwa@@R.person.KI@+3Pl+21PlO+Interr:@P.gloss.okiyiwa.okiyiwa@@R.person.KI@%>%^INVokiyiwa # ;
+@P.gloss.okinnaaniwa.okinnaaniwa@@R.person.NI@+4Pl+1PlO+Interr:@P.gloss.okinnaaniwa.okinnaaniwa@@R.person.NI@%>%^INVokinnaaniwa # ;
+@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@+4Pl+2PlO+Interr:@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@%>%^INVokoaayiwa # ;
+@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@+4Pl+3PlO+Interr:@P.gloss.okoaayiwa.okoaayiwa@@R.person.KI@%>%^INVokoaayiwa # ;
+@P.gloss.okiyiwa.okiyiwa@@R.person.KI@+4Pl+21PlO+Interr:@P.gloss.okiyiwa.okiyiwa@@R.person.KI@%>%^INVokiyiwa # ;
+@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@+4Pl+3SgO+Interr:@P.gloss.okaiksaawa.okaiksaawa@@R.person.NULL@%>%^INVokaiksaawa # ;
+
+! Direct, Singular Subject and Object, INDEPENDENT
+@P.gloss.o.o@@R.person.KI@+1Sg+2SgO:@P.gloss.o.o@@R.person.KI@%>%^VLVo   		ANIM_INTERR ;	
+@P.gloss.awa.awa@@R.person.NI@+1Sg+3SgO:@P.gloss.awa.awa@@R.person.NI@%>%^VLVawa   	ENCLITICS ;
+@P.gloss.ayini.ayini@@R.person.NI@+1Sg+4SgO:@P.gloss.ayini.ayini@@R.person.NI@%>%^VLVayini   		ENCLITICS ;
+@P.gloss.awa.awa@@R.person.KI@+2Sg+3SgO:@P.gloss.awa.awa@@R.person.KI@%>%^VLVawa   		ENCLITICS ;
+@P.gloss.ayini.ayini@@R.person.KI@+2Sg+4SgO:@P.gloss.ayini.ayini@@R.person.KI@%>%^VLVayini		ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.KI@+2Sg+4PlO:@P.gloss.ayi.ayi@@R.person.KI@%>%^VLVayi		ENCLITICS ;
+@P.gloss.yiiwa.yiiwa@@R.person.NULL@+3Sg+4SgO:@P.gloss.yiiwa.yiiwa@@R.person.NULL@%>yiiwa   	ENCLITICS ;
+@P.gloss.yiiyini.yiiyini@@R.person.NULL@+4Sg+5Sg/PlO:@P.gloss.yiiyini.yiiyini@@R.person.NULL@%>yiiyini   	ENCLITICS ;
+
+! Direct, Plural Subject, Singular Object, INDEPENDENT
+@P.gloss.ohpinnaana.ohpinnaana@@R.person.KI@+1Pl+2SgO:@P.gloss.ohpinnaana.ohpinnaana@@R.person.KI@%>%^VLVohpinnaana  		ANIM_INTERR ;	
+@P.gloss.annaana.annaana@@R.person.NI@+1Pl+3SgO:@P.gloss.annaana.annaana@@R.person.NI@%>%^VLVannaana   	ENCLITICS ;
+@P.gloss.annaanini.annaanini@@R.person.NI@+1Pl+4SgO:@P.gloss.annaanini.annaanini@@R.person.NI@%>%^VLVannaanini   		ENCLITICS ;	
+@P.gloss.awaawa.awaawa@@R.person.KI@+2Pl+3SgO:@P.gloss.awaawa.awaawa@@R.person.KI@%>%^VLVawaawa   		ENCLITICS ;
+@P.gloss.awaayini.awaayini@@R.person.KI@+2Pl+4SgO:@P.gloss.awaayini.awaayini@@R.person.KI@%>%^VLVawaayini		ENCLITICS ;
+@P.gloss.awa.awa@@R.person.NULL@+21Pl+3SgO:@P.gloss.awa.awa@@R.person.NULL@%>%^VLVawa   	ENCLITICS ;
+@P.gloss.ayini.ayini@@R.person.NULL@+21Pl+4SgO:@P.gloss.ayini.ayini@@R.person.NULL@%>%^VLVayini   	ENCLITICS ;
+@P.gloss.yiiyi.yiiyi@@R.person.NULL@+3Pl+4SgO:@P.gloss.yiiyi.yiiyi@@R.person.NULL@%>yiiyi   	ENCLITICS ;
+
+! Direct, Plural Subject and Object, INDEPENDENT
+@P.gloss.ohpinnaana.ohpinnaana@@R.person.KI@+1Pl+2PlO:@P.gloss.ohpinnaana.ohpinnaana@@R.person.KI@%>%^VLVohpinnaana  		ANIM_INTERR ;	
+@P.gloss.annaani.annaani@@R.person.NI@+1Pl+3PlO:@P.gloss.annaani.annaani@@R.person.NI@%>%^VLVannaani  ENCLITICS ;	
+@P.gloss.annaani.annaani@@R.person.NI@+1Pl+4PlO:@P.gloss.annaani.annaani@@R.person.NI@%>%^VLVannaani  ENCLITICS ;	
+@P.gloss.awaayi.awaayi@@R.person.KI@+2Pl+3PlO:@P.gloss.awaayi.awaayi@@R.person.KI@%>%^VLVawaayi	 ENCLITICS ;
+@P.gloss.awaayi.awaayi@@R.person.KI@+2Pl+4PlO:@P.gloss.awaayi.awaayi@@R.person.KI@%>%^VLVawaayi	 ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.NULL@+21Pl+3PlO:@P.gloss.ayi.ayi@@R.person.NULL@%>%^VLVayi  ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.NULL@+21Pl+4PlO:@P.gloss.ayi.ayi@@R.person.NULL@%>%^VLVayi  ENCLITICS ;
+@P.gloss.yiiyi.yiiyi@@R.person.NULL@+3Pl+4PlO:@P.gloss.yiiyi.yiiyi@@R.person.NULL@%>yiiyi   	ENCLITICS ;
+@P.gloss.yiiyi.yiiyi@@R.person.NULL@+4Pl+5Sg/PlO:@P.gloss.yiiyi.yiiyi@@R.person.NULL@%>yiiyi   	ENCLITICS ;
+
+! Direct, Plural Object, Singular Subject
+@P.gloss.ohpoaawa.ohpoaawa@@R.person.KI@+1Sg+2PlO:@P.gloss.ohpoaawa.ohpoaawa@@R.person.KI@%>%^VLVohpoaawa  		ANIM_INTERR ;	
+@P.gloss.ayi.ayi@@R.person.NI@+1Sg+3PlO:@P.gloss.ayi.ayi@@R.person.NI@%>%^VLVayi   	ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.NI@+1Sg+4PlO:@P.gloss.ayi.ayi@@R.person.NI@%>%^VLVayi   	ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.KI@+2Sg+3PlO:@P.gloss.ayi.ayi@@R.person.KI@%>%^VLVayi   		ENCLITICS ;
+@P.gloss.yiiwa.yiiwa@@R.person.NULL@+3Sg+4PlO:@P.gloss.yiiwa.yiiwa@@R.person.NULL@%>yiiwa   	ENCLITICS ;
+!@R.person.NULL@+4Sg+5Sg/PlO:@R.person.NULL@%>yiiyini   	ENCLITICS ; ! repeat line
+
+! Inverse, Singular Subject and Object, INDEPENDENT
+@P.gloss.oki.oki@@R.person.KI@+2Sg+1SgO:@P.gloss.oki.oki@@R.person.KI@%>%^INVoki   		ANIM_INTERR ;	
+@P.gloss.oka.oka@@R.person.KI@+3Sg+2SgO:@P.gloss.oka.oka@@R.person.KI@%>%^INVoka   	ENCLITICS ;
+@P.gloss.oka.oka@@R.person.NI@+3Sg+1SgO:@P.gloss.oka.oka@@R.person.NI@%>%^INVoka  		ENCLITICS ;	
+@P.gloss.oka.oka@@R.person.OT@+4Sg+3SgO:@P.gloss.oka.oka@@R.person.OT@%>%^INVoka   		ENCLITICS ;
+@P.gloss.okini.okini@@R.person.KI@+4Sg+2SgO:@P.gloss.okini.okini@@R.person.KI@%>%^INVokini   	ENCLITICS ;
+@P.gloss.okini.okini@@R.person.NI@+4Sg+1SgO:@P.gloss.okini.okini@@R.person.NI@%>%^INVokini   	ENCLITICS ;
+!@R.person.OT@+4Sg+3SgO:@R.person.OT@%>%^INVoka   		ENCLITICS ; ! repeat line
+@P.gloss.okini.okini@@R.person.OT@+5Sg/Pl+4SgO:@P.gloss.okini.okini@@R.person.OT@%>%^INVokini   	ENCLITICS ;
+
+! Inverse, Plural Subject, Singular Object, INDEPENDENT
+@P.gloss.okihpoaawa.okihpoaawa@@R.person.KI@+2Pl+1SgO:@P.gloss.okihpoaawa.okihpoaawa@@R.person.KI@%>%^INVokihpoaawa  		ANIM_INTERR ;
+@P.gloss.oki.oki@@R.person.NI@+3Pl+1SgO:@P.gloss.oki.oki@@R.person.NI@%>%^INVoki   	ENCLITICS ;
+@P.gloss.oki.oki@@R.person.KI@+3Pl+2SgO:@P.gloss.oki.oki@@R.person.KI@%>%^INVoki   	ENCLITICS ;
+@P.gloss.oki.oki@@R.person.NI@+4Pl+1SgO:@P.gloss.oki.oki@@R.person.NI@%>%^INVoki   	ENCLITICS ;
+@P.gloss.oki.oki@@R.person.KI@+4Pl+2SgO:@P.gloss.oki.oki@@R.person.KI@%>%^INVoki   	ENCLITICS ;
+@P.gloss.oka.oka@@R.person.OT@+4Pl+3SgO:@P.gloss.oka.oka@@R.person.OT@%>%^INVoka   		ENCLITICS ;
+!@R.person.NULL@+4Pl+5Sg/PlO:@R.person.NULL@%>yiiyi   		ENCLITICS ; ! repeat line
+
+! Inverse, Plural Subject and Object, INDEPENDENT
+@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@+2Pl+1PlO:@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@%>%^INVokihpinnaana  ANIM_INTERR ;
+@P.gloss.okiyi.okiyi@@R.person.NULL@+3Pl+21PlO:@P.gloss.okiyi.okiyi@@R.person.NULL@%>%^INVokiyi	 ENCLITICS ;
+@P.gloss.okinnaani.okinnaani@@R.person.NI@+3Pl+1PlO:@P.gloss.okinnaani.okinnaani@@R.person.NI@%>%^INVokinnaani  ENCLITICS ;
+@P.gloss.okoaayi.okoaayi@@R.person.KI@+3Pl+2PlO:@P.gloss.okoaayi.okoaayi@@R.person.KI@%>%^INVokoaayi  ENCLITICS ;
+@P.gloss.okoaayi.okoaayi@@R.person.OT@+4Pl+3PlO:@P.gloss.okoaayi.okoaayi@@R.person.OT@%>%^INVokoaayi  ENCLITICS ;
+@P.gloss.okoaayi.okoaayi@@R.person.KI@+4Pl+2PlO:@P.gloss.okoaayi.okoaayi@@R.person.KI@%>%^INVokoaayi  ENCLITICS ;
+@P.gloss.okiyi.okiyi@@R.person.NULL@+4Pl+21PlO:@P.gloss.okiyi.okiyi@@R.person.NULL@%>%^INVokiyi  ENCLITICS ;
+@P.gloss.okinnaani.okinnaani@@R.person.NI@+4Pl+1PlO:@P.gloss.okinnaani.okinnaani@@R.person.NI@%>%^INVokinnaani  ENCLITICS ;
+@P.gloss.okoaayini.okoaayini@@R.person.OT@+5Sg/Pl+4PlO:@P.gloss.okoaayini.okoaayini@@R.person.OT@%>%^INVokoaayini  ENCLITICS ;
+
+! Inverse, Plural Object, Singular Subject, INDEPENDENT
+@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@+2Sg+1PlO:@P.gloss.okihpinnaana.okihpinnaana@@R.person.KI@%>%^INVokihpinnaana  ANIM_INTERR ; 
+@P.gloss.okoaawa.okoaawa@@R.person.KI@+3Sg+2PlO:@P.gloss.okoaawa.okoaawa@@R.person.KI@%>%^INVokoaawa   	ENCLITICS ;
+@P.gloss.okinnaana.okinnaana@@R.person.NI@+3Sg+1PlO:@P.gloss.okinnaana.okinnaana@@R.person.NI@%>%^INVokinnaana 		ENCLITICS ;	
+!@R.person.NI@+3Sg+1PlO:@R.person.NI@%>%^INVokinnaan 		ENCLITICS ;	KS removed re discussion with IG, suffix is meaningful
+@P.gloss.okoaayi.okoaayi@@R.person.OT@+4Sg+3PlO:@P.gloss.okoaayi.okoaayi@@R.person.OT@%>%^INVokoaayi   	ENCLITICS ;
+@P.gloss.okoaayini.okoaayini@@R.person.KI@+4Sg+2PlO:@P.gloss.okoaayini.okoaayini@@R.person.KI@%>%^INVokoaayini   	ENCLITICS ;
+@P.gloss.okiyini.okiyini@@R.person.NULL@+4Sg+21PlO:@P.gloss.okiyini.okiyini@@R.person.NULL@%>%^INVokiyini   	ANIM_INTERR ;
+@P.gloss.okinnaanini.okinnaanini@@R.person.NI@+4Sg+1PlO:@P.gloss.okinnaanini.okinnaanini@@R.person.NI@%>%^INVokinnaanini   	ANIM_INTERR ;
+
+! Unspecified INDEPENDENT
+@P.gloss.okoo.okoo@@R.person.NI@+Unspec+1SgO:@P.gloss.okoo.okoo@@R.person.NI@%>%^INVokoo   	ANIM_INTERR ;
+@P.gloss.otsspinnaana.otsspinnaana@@R.person.NI@+Unspec+1PlO:@P.gloss.otsspinnaana.otsspinnaana@@R.person.NI@%>%^INVotsspinnaana   	ANIM_INTERR ;
+@P.gloss.okoo.okoo@@R.person.KI@+Unspec+2SgO:@P.gloss.okoo.okoo@@R.person.KI@%>%^INVokoo   	ANIM_INTERR ;
+@P.gloss.otsspoaawa.otsspoaawa@@R.person.KI@+Unspec+2PlO:@P.gloss.otsspoaawa.otsspoaawa@@R.person.KI@%>%^INVotsspoaawa   	ANIM_INTERR ;
+@P.gloss.otssp.otssp@@R.person.NULL@+Unspec+21PlO:@P.gloss.otssp.otssp@@R.person.NULL@%>%^INVotssp  	ANIM_INTERR ;
+@P.gloss.awa.awa@@R.person.NULL@+Unspec+3SgO:@P.gloss.awa.awa@@R.person.NULL@%>%^VLVawa   	ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.NULL@+Unspec+3PlO:@P.gloss.ayi.ayi@@R.person.NULL@%>%^VLVayi   	ENCLITICS ;
+@P.gloss.ayini.ayini@@R.person.NULL@+Unspec+4SgO:@P.gloss.ayini.ayini@@R.person.NULL@%>%^VLVayini   	ENCLITICS ;
+@P.gloss.ayi.ayi@@R.person.NULL@+Unspec+4PlO:@P.gloss.ayi.ayi@@R.person.NULL@%>%^VLVayi   	ENCLITICS ;
+
+LEXICON CONJ_VTA_SUFFIXES
+! Direct, Singular Subject and Object, CONJUNCTIVE
+@P.gloss.ohsi.ohsi@@R.person.KI@+1Sg+2SgO:@P.gloss.ohsi.ohsi@@R.person.KI@%>%^VLVohsi   	ENCLITICS ;	
+@P.gloss.ahsi.ahsi@@R.person.NI@+1Sg+3SgO:@P.gloss.ahsi.ahsi@@R.person.NI@%>%^VLVahsi   	ENCLITICS ;
+@P.gloss.ahsini.ahsini@@R.person.NI@+1Sg+4SgO:@P.gloss.ahsini.ahsini@@R.person.NI@%>%^VLVahsini   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.KI@+2Sg+3SgO:@P.gloss.ahsi.ahsi@@R.person.KI@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsini.ahsini@@R.person.KI@+2Sg+4SgO:@P.gloss.ahsini.ahsini@@R.person.KI@%>%^VLVahsini   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.OT@+3Sg+4SgO:@P.gloss.ahsi.ahsi@@R.person.OT@%>%^VLVahsi   		ENCLITICS ;
+
+! Direct, Plural Subject, Singular Object, CONJUNCTIVE
+@P.gloss.ohsinnaani.ohsinnaani@@R.person.KI@+1Pl+2SgO:@P.gloss.ohsinnaani.ohsinnaani@@R.person.KI@%>%^VLVohsinnaani   		ENCLITICS ;
+@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@+1Pl+3SgO:@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@%>%^VLVahsinnaani   		ENCLITICS ;
+@P.gloss.ahsinnaanini.ahsinnaanini@@R.person.NI@+1Pl+4SgO:@P.gloss.ahsinnaanini.ahsinnaanini@@R.person.NI@%>%^VLVahsinnaanini   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+21Pl+3SgO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsini.ahsini@@R.person.NULL@+21Pl+4SgO:@P.gloss.ahsini.ahsini@@R.person.NULL@%>%^VLVahsini   		ENCLITICS ;
+@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@+2Pl+3SgO:@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@%>%^VLVahsoaayi   		ENCLITICS ;
+@P.gloss.ahsoaayini.ahsoaayini@@R.person.KI@+2Pl+4SgO:@P.gloss.ahsoaayini.ahsoaayini@@R.person.KI@%>%^VLVahsoaayini   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.OT@+3Pl+4SgO:@P.gloss.ahsi.ahsi@@R.person.OT@%>%^VLVahsi   		ENCLITICS ;
+
+! Direct, Plural Subject and Object, CONJUNCTIVE
+@P.gloss.ohsinnaani.ohsinnaani@@R.person.KI@+1Pl+2PlO:@P.gloss.ohsinnaani.ohsinnaani@@R.person.KI@%>%^VLVohsinnaani   		ENCLITICS ;
+@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@+1Pl+3PlO:@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@%>%^VLVahsinnaani   		ENCLITICS ;
+@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@+1Pl+4PlO:@P.gloss.ahsinnaani.ahsinnaani@@R.person.NI@%>%^VLVahsinnaani   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+21Pl+3PlO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+21Pl+4PlO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@+2Pl+3PlO:@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@%>%^VLVahsoaayi   		ENCLITICS ;
+@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@+2Pl+4PlO:@P.gloss.ahsoaayi.ahsoaayi@@R.person.KI@%>%^VLVahsoaayi   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.OT@+3Pl+4PlO:@P.gloss.ahsi.ahsi@@R.person.OT@%>%^VLVahsi   		ENCLITICS ;
+
+! Direct, Singular Subject, Plural Object, CONJUNCTIVE
+@P.gloss.ohsoaayi.ohsoaayi@@R.person.KI@+1Sg+2PlO:@P.gloss.ohsoaayi.ohsoaayi@@R.person.KI@%>%^VLVohsoaayi   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NI@+1Sg+3PlO:@P.gloss.ahsi.ahsi@@R.person.NI@%>%^VLVahsi   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NI@+1Sg+4PlO:@P.gloss.ahsi.ahsi@@R.person.NI@%>%^VLVahsi   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.KI@+2Sg+3PlO:@P.gloss.ahsi.ahsi@@R.person.KI@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.KI@+2Sg+4PlO:@P.gloss.ahsi.ahsi@@R.person.KI@%>%^VLVahsi   		ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.OT@+3Sg+4PlO:@P.gloss.ahsi.ahsi@@R.person.OT@%>%^VLVahsi   		ENCLITICS ;
+
+! Inverse, Singular Subject and Object, CONJUNCTIVE
+@P.gloss.okssi.okssi@@R.person.KI@+2Sg+1SgO:@P.gloss.okssi.okssi@@R.person.KI@%>%^INVokssi   	ENCLITICS ;	
+@P.gloss.yssi.yssi@@R.person.KI@+3Sg+2SgO:@P.gloss.yssi.yssi@@R.person.KI@%>yssi   	ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.NI@+3Sg+1SgO:@P.gloss.yssi.yssi@@R.person.NI@%>yssi   		ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.OT@+4Sg+3SgO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   		ENCLITICS ;
+
+! Inverse, Plural Subject and Singular Object, CONJUNCTIVE
+@P.gloss.okssoaayi.okssoaayi@@R.person.KI@+2Pl+1SgO:@P.gloss.okssoaayi.okssoaayi@@R.person.KI@%>%^INVokssoaayi   	ENCLITICS ;	
+@P.gloss.yssinnaani.yssinnaani@@R.person.NI@+3Pl+1SgO:@P.gloss.yssinnaani.yssinnaani@@R.person.NI@%>yssinnaani   		ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.KI@+3Pl+2SgO:@P.gloss.yssi.yssi@@R.person.KI@%>yssi   	ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.OT@+4Pl+3SgO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   		ENCLITICS ;
+
+! Inverse, Plural Subject and Object, CONJUNCTIVE
+@P.gloss.okssinnaani.okssinnaani@@R.person.KI@+2Pl+1PlO:@P.gloss.okssinnaani.okssinnaani@@R.person.KI@%>%^INVokssinnaani   	ENCLITICS ;	
+@P.gloss.yssoaayi.yssoaayi@@R.person.KI@+3Pl+2PlO:@P.gloss.yssoaayi.yssoaayi@@R.person.KI@%>yssoaayi   	ENCLITICS ;
+@P.gloss.okssi.okssi@@R.person.NI@+3Pl+21PlO:@P.gloss.okssi.okssi@@R.person.NI@%>%^INVokssi   		ENCLITICS ;
+@P.gloss.yssinnaani.yssinnaani@@R.person.NI@+3Pl+1PlO:@P.gloss.yssinnaani.yssinnaani@@R.person.NI@%>yssinnaani   		ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.OT@+4Pl+3PlO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   		ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.OT@+4Pl+4PlO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   		ENCLITICS ;
+
+! Inverse, Singular Subject and Plural Object, CONJUNCTIVE
+@P.gloss.okssinnaani.okssinnaani@@R.person.KI@+2Sg+1PlO:@P.gloss.okssinnaani.okssinnaani@@R.person.KI@%>%^INVokssinnaani   	ENCLITICS ;
+@P.gloss.yssinnaani.yssinnaani@@R.person.NI@+3Sg+1PlO:@P.gloss.yssinnaani.yssinnaani@@R.person.NI@%>yssinnaani   	ENCLITICS ;
+@P.gloss.yssoaayi.yssoaayi@@R.person.KI@+3Sg+2PlO:@P.gloss.yssoaayi.yssoaayi@@R.person.KI@%>yssoaayi   	ENCLITICS ;
+@P.gloss.okssi.okssi@@R.person.OT@+3Sg+21PlO:@P.gloss.okssi.okssi@@R.person.OT@%>%^INVokssi      	ENCLITICS ; ! KS changed to 21
+@P.gloss.yssi.yssi@@R.person.OT@+4Sg+3PlO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   	ENCLITICS ;
+@P.gloss.yssi.yssi@@R.person.OT@+4Sg+4PlO:@P.gloss.yssi.yssi@@R.person.OT@%>yssi   	ENCLITICS ;
+
+! Unspecified Subject, Conjunctive
+@P.gloss.okoohsi.okoohsi@@R.person.NI@+Unspec+1SgO:@P.gloss.okoohsi.okoohsi@@R.person.NI@%>%^INVokoohsi   	ENCLITICS ;	
+@P.gloss.otssinnaani.otssinnaani@@R.person.NI@+Unspec+1PlO:@P.gloss.otssinnaani.otssinnaani@@R.person.NI@%>%^INVotssinnaani   	ENCLITICS ;
+@P.gloss.okoohsi.okoohsi@@R.person.KI@+Unspec+2SgO:@P.gloss.okoohsi.okoohsi@@R.person.KI@%>%^INVokoohsi   	ENCLITICS ;
+@P.gloss.otssoaayi.otssoaayi@@R.person.KI@+Unspec+2PlO:@P.gloss.otssoaayi.otssoaayi@@R.person.KI@%>%^INVotssoaayi   	ENCLITICS ;
+@P.gloss.otssi.otssi@@R.person.NULL@+Unspec+21PlO:@P.gloss.otssi.otssi@@R.person.NULL@%>%^INVotssi   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+Unspec+3SgO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+Unspec+3PlO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   	ENCLITICS ;
+@P.gloss.ahsini.ahsini@@R.person.NULL@+Unspec+4SgO:@P.gloss.ahsini.ahsini@@R.person.NULL@%>%^VLVahsini   	ENCLITICS ;
+@P.gloss.ahsi.ahsi@@R.person.NULL@+Unspec+4PlO:@P.gloss.ahsi.ahsi@@R.person.NULL@%>%^VLVahsi   	ENCLITICS ;
+
+LEXICON SUBJ_VTA_SUFFIXES
+! Direct, Singular Subject and Object, SUBJUNCTIVE
+@P.gloss.iniki.iniki@@R.person.NULL@+1Sg+2SgO:@P.gloss.iniki.iniki@@R.person.NULL@%>iniki   	ENCLITICS ;	
+@P.gloss.ainiki.ainiki@@R.person.NULL@+1Sg+3SgO:@P.gloss.ainiki.ainiki@@R.person.NULL@%>%^VLVainiki   	ENCLITICS ;
+@P.gloss.ainiki.ainiki@@R.person.NULL@+2Sg+3SgO:@P.gloss.ainiki.ainiki@@R.person.NULL@%>%^VLVainiki   	ENCLITICS ;
+@P.gloss.asi.asi@@R.person.NULL@+3Sg+4SgO:@P.gloss.asi.asi@@R.person.NULL@%>%^VLVasi   	ENCLITICS ;	
+
+! Direct, Plural Subject, Singular Object, SUBJUNCTIVE
+@P.gloss.innaaniki.innaaniki@@R.person.NULL@+1Pl+2SgO:@P.gloss.innaaniki.innaaniki@@R.person.NULL@%>innaaniki   	ENCLITICS ;
+@P.gloss.ainnaaniki.ainnaaniki@@R.person.NULL@+1Pl+3SgO:@P.gloss.ainnaaniki.ainnaaniki@@R.person.NULL@%>%^VLVainnaaniki   	ENCLITICS ;
+@P.gloss.ainoainiki.ainoainiki@@R.person.NULL@+2Pl+3SgO:@P.gloss.ainoainiki.ainoainiki@@R.person.NULL@%>%^VLVainoainiki   	ENCLITICS ;
+@P.gloss.ahki.ahki@@R.person.NULL@+21Pl+3SgO:@P.gloss.ahki.ahki@@R.person.NULL@%>%^VLVahki   	ENCLITICS ;
+@P.gloss.asi.asi@@R.person.NULL@+3Pl+4SgO:@P.gloss.asi.asi@@R.person.NULL@%>%^VLVasi   	ENCLITICS ;	
+
+! Direct, Plural Subject and Object, SUBJUNCTIVE
+@P.gloss.innaaniki.innaaniki@@R.person.NULL@+1Pl+2PlO:@P.gloss.innaaniki.innaaniki@@R.person.NULL@%>innaaniki   	ENCLITICS ;
+@P.gloss.ainnaaniki.ainnaaniki@@R.person.NULL@+1Pl+3PlO:@P.gloss.ainnaaniki.ainnaaniki@@R.person.NULL@%>%^VLVainnaaniki   	ENCLITICS ;
+@P.gloss.ainainiki.ainainiki@@R.person.NULL@+2Pl+3PlO:@P.gloss.ainainiki.ainainiki@@R.person.NULL@%>%^VLVainainiki   	ENCLITICS ;
+@P.gloss.ahki.ahki@@R.person.NULL@+21Pl+3PlO:@P.gloss.ahki.ahki@@R.person.NULL@%>%^VLVahki   	ENCLITICS ;
+@P.gloss.asi.asi@@R.person.NULL@+3Pl+4PlO:@P.gloss.asi.asi@@R.person.NULL@%>%^VLVasi   	ENCLITICS ;	
+
+! Direct, Singular Subject, Plural Object, SUBJUNCTIVE
+@P.gloss.inoainiki.inoainiki@@R.person.NULL@+1Sg+2PlO:@P.gloss.inoainiki.inoainiki@@R.person.NULL@%>inoainiki   	ENCLITICS ;
+@P.gloss.ainiki.ainiki@@R.person.NULL@+1Sg+3PlO:@P.gloss.ainiki.ainiki@@R.person.NULL@%>%^VLVainiki   	ENCLITICS ;
+@P.gloss.ainiki.ainiki@@R.person.NULL@+2Sg+3PlO:@P.gloss.ainiki.ainiki@@R.person.NULL@%>%^VLVainiki   	ENCLITICS ;
+@P.gloss.asi.asi@@R.person.NULL@+3Sg+4PlO:@P.gloss.asi.asi@@R.person.NULL@%>%^VLVasi 	ENCLITICS ;	
+
+! Inverse, Singular Subject and Object, SUBJUNCTIVE
+@P.gloss.okiiniki.okiiniki@@R.person.NULL@+2Sg+1SgO:@P.gloss.okiiniki.okiiniki@@R.person.NULL@%>%^INVokiiniki   	ENCLITICS ;	
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+3Sg+1SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+3Sg+2SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+4Sg+3SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+
+! Inverse, Plural Subject and Singular Object, SUBJUNCTIVE
+@P.gloss.okiinoainiki.okiinoainiki@@R.person.NULL@+2Pl+1SgO:@P.gloss.okiinoainiki.okiinoainiki@@R.person.NULL@%>%^INVokiinoainiki   	ENCLITICS ;
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+3Pl+1SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+3Pl+2SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@+4Pl+3SgO:@P.gloss.otsiiniki.otsiiniki@@R.person.NULL@%>%^INVotsiiniki   	ENCLITICS ;
+
+! Inverse, Plural Subject and Object, SUBJUNCTIVE
+@P.gloss.okinnaaniki.okinnaaniki@@R.person.NULL@+2Pl+1PlO:@P.gloss.okinnaaniki.okinnaaniki@@R.person.NULL@%>%^INVokinnaaniki   	ENCLITICS ;	
+@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@+3Pl+2PlO:@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@%>%^INVotsiinoainiki   	ENCLITICS ;
+!@R.person.NULL@+3Pl+2PlO:@R.person.NULL@%>%^INVotsiinoainiki   	ENCLITICS ; ! repeat line
+@P.gloss.otsiinnaaniki.otsiinnaaniki@@R.person.NULL@+3Pl+1PlO:@P.gloss.otsiinnaaniki.otsiinnaaniki@@R.person.NULL@%>%^INVotsiinnaaniki   	ENCLITICS ;
+@P.gloss.okisi.okisi@@R.person.NULL@+3Pl+21PlO:@P.gloss.okisi.okisi@@R.person.NULL@%>%^INVokisi   	ENCLITICS ;
+@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@+4Pl+3PlO:@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@%>%^INVotsiinoainiki   	ENCLITICS ;
+
+! Inverse, Singular Subject and Plural Object, CONJUNCTIVE
+@P.gloss.okinnaaniki.okinnaaniki@@R.person.NULL@+2Sg+1PlO:@P.gloss.okinnaaniki.okinnaaniki@@R.person.NULL@%>%^INVokinnaaniki   	ENCLITICS ;
+@P.gloss.otsiinnaaniki.otsiinnaaniki@@R.person.NULL@+3Sg+1PlO:@P.gloss.otsiinnaaniki.otsiinnaaniki@@R.person.NULL@%>%^INVotsiinnaaniki   	ENCLITICS ;	
+@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@+3Sg+2PlO:@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@%>%^INVotsiinoainiki  	ENCLITICS ;
+@P.gloss.okisi.okisi@@R.person.NULL@+3Sg+21PlO:@P.gloss.okisi.okisi@@R.person.NULL@%>%^INVokisi   	ENCLITICS ;
+@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@+4Sg+3PlO:@P.gloss.otsiinoainiki.otsiinoainiki@@R.person.NULL@%>%^INVotsiinoainiki   	ENCLITICS ;
+
+! Unspecified Subject, SUBJUNCTIVE
+@P.gloss.okoiniki.okoiniki@@R.person.NULL@+Unspec+1SgO:@P.gloss.okoiniki.okoiniki@@R.person.NULL@%>%^INVokoiniki   	ENCLITICS ;	
+@P.gloss.okoinnaaniki.okoinnaaniki@@R.person.NULL@+Unspec+1PlO:@P.gloss.okoinnaaniki.okoinnaaniki@@R.person.NULL@%>%^INVokoinnaaniki   	ENCLITICS ;
+@P.gloss.okoiniki.okoiniki@@R.person.NULL@+Unspec+2SgO:@P.gloss.okoiniki.okoiniki@@R.person.NULL@%>%^INVokoiniki   	ENCLITICS ;	
+@P.gloss.okoinoainiki.okoinoainiki@@R.person.NULL@+Unspec+2PlO:@P.gloss.okoinoainiki.okoinoainiki@@R.person.NULL@%>%^INVokoinoainiki		ENCLITICS ;
+@P.gloss.otsski.otsski@@R.person.NULL@+Unspec+21PlO:@P.gloss.otsski.otsski@@R.person.NULL@%>%^INVotsski   	ENCLITICS ;
+@P.gloss.ahki.ahki@@R.person.NULL@+Unspec+3SgO:@P.gloss.ahki.ahki@@R.person.NULL@%>%^VLVahki   	ENCLITICS ;
+@P.gloss.ahki.ahki@@R.person.NULL@+Unspec+3PlO:@P.gloss.ahki.ahki@@R.person.NULL@%>%^VLVahki   	ENCLITICS ;
+
+LEXICON IMP_VTA_SUFFIXES
+! Singular IMPERATIVE
+@P.gloss.okit.okit@@R.person.IMP@+2Sg+1SgO:@P.gloss.okit.okit@@R.person.IMP@%>%^INVokit         ENCLITICS ;
+@P.gloss.okinnaana.okinnaana@@R.person.IMP@+2Sg+1PlO:@P.gloss.okinnaana.okinnaana@@R.person.IMP@%>%^INVokinnaana ENCLITICS ;
+@P.gloss.is.is@@R.person.IMP@+2Sg+3SgO:@P.gloss.is.is@@R.person.IMP@%>%^IMPis        ENCLITICS ;
+@P.gloss.is.is@@R.person.IMP@+2Sg+3PlO:@P.gloss.is.is@@R.person.IMP@%>%^IMPis        ENCLITICS ;
+! Plural IMPERATIVE
+@P.gloss.okik.okik@@R.person.IMP@+2Pl+1SgO:@P.gloss.okik.okik@@R.person.IMP@%>%^INVokik      ENCLITICS ;
+@P.gloss.okinnaana.okinnaana@@R.person.IMP@+2Pl+1PlO:@P.gloss.okinnaana.okinnaana@@R.person.IMP@%>%^INVokinnaana ENCLITICS ;
+@P.gloss.ok.ok@@R.person.IMP@+2Pl+3SgO:@P.gloss.ok.ok@@R.person.IMP@%>%^IMPok        ENCLITICS ;
+@P.gloss.ok.ok@@R.person.IMP@+2Pl+3PlO:@P.gloss.ok.ok@@R.person.IMP@%>%^IMPok        ENCLITICS ;
+
+! The following lexicons contain the suffixes used to formulate questions. Otherwise called interrogatives.
+! For more information, see Frantz 2017 Chapter 21.
+
+LEXICON ANIM_INTERR
+0 # ;
+@P.gloss.hpa.hpa@+Interr:@P.gloss.hpa.hpa@%>hpa # ;
+
+! The following lexicon contains the enclitic pronouns or attached pronouns from Frantz 2017 Chapter 9
+! Using the term D3Sg follows Frantz in distinguishing between the 3rd person pronoun used when there
+! is only one argument (Distinct third person singular), and just the regular 3rd person pronoun.
+! They are not marked as subject or object because they can be either.
+! This lexicon goes to a bound lexicon which does not count the number of enclitics, but allows the model to add 1-2 
+! cliticized pronouns.
+
+LEXICON ENCLITICS
+0 # ;
+@P.gloss.aawa.aawa@+PRO+3/%0Pl:@P.gloss.aawa.aawa@%>aawa ENCLITICS_BOUND ;
+@P.gloss.aiksi.aiksi@+PRO+D3Pl:@P.gloss.aiksi.aiksi@%>%^PROaiksi ENCLITICS_BOUND ;
+@P.gloss.ayi.ayi@+PRO+D3Sg:@P.gloss.ayi.ayi@%>%^PROayi ENCLITICS_BOUND ;
+@P.gloss.aistsi.aistsi@+PRO+D%0Pl:@P.gloss.aistsi.aistsi@%>%^PROaistsi ENCLITICS_BOUND ;
+
+LEXICON ENCLITICS_BOUND
+0 # ;
+@P.gloss.aawa.aawa@+PRO+3/%0Pl:@P.gloss.aawa.aawa@%>aawa # ;
+@P.gloss.aiksi.aiksi@+PRO+D3Pl:@P.gloss.aiksi.aiksi@%>aiksi # ;
+@P.gloss.ayi.ayi@+PRO+D3Sg:@P.gloss.ayi.ayi@%>ayi # ;
+@P.gloss.aistsi.aistsi@+PRO+D%0Pl:@P.gloss.aistsi.aistsi@%>aistsi # ;
+
+LEXICON VERB_DER_NOM_SUFFIXES
++Der/Nom:0                     NOUN_SUFFIXES "weight: 10" ; ! consider making this cost more bc it's zero-marked?
+@P.gloss.n.n@+Der/Nom2:@P.gloss.n.n@%>n                  NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.ihsin.ihsin@+Der/Nom3:@P.gloss.ihsin.ihsin@%>i2hsin             NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.hp.hp@+Der/Nom4:@P.gloss.hp.hp@%>hp                 NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.o'p.o'p@+Der/Nom5:@P.gloss.o'p.o'p@%>o'p                NOUN_SUFFIXES "weight: 10" ;
+
+! Below is the set of verb suffixes that occur when a noun undergoes the verbalization process. (aakiiyiwa 'she is a woman').
+! They are only instransitive verbs. Some things to note. I have only included the person suffixes, not the derivational suffixes.
+! This verb paradigm does not include dependent nouns.
+
+LEXICON N_VAI_SUFFIXES !! [OLD: VAI_SUFFIXES]
+@R.mode.IND@+Ind:@R.mode.IND@ N_INDEP_VAI_SUFFIXES ; !! [OLD: INDEP_VAI_SUFFIXES]
+@R.mode.CON@+Cnj:@R.mode.CON@ N_CONJ_VAI_SUFFIXES ; !! [OLD: CONJ_VAI_SUFFIXES]
+@R.mode.SUB@+Sbj:@R.mode.SUB@ N_SUBJ_VAI_SUFFIXES ; !! [OLD: SUBJ_VAI_SUFFIXES]
+@R.mode.IRR@+Irr:@R.mode.IRR@ N_UNREAL_VAI_SUFFIXES ; !! [OLD: UNREAL_VAI_SUFFIXES]
+@R.mode.IMP@+Imp:@R.mode.IMP@ N_IMP_VAI_SUFFIXES ; !! [OLD: IMP_VAI_SUFFIXES]
+
+LEXICON N_INDEP_VAI_SUFFIXES !! [OLD: INDEP_VAI_SUFFIXES]
+! Third Person Interrogatives
+@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+3Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi # ;
+@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Pl+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa # ;
+! Singular INDEPENDENT
+@P.gloss.yi.yi@@R.person.NI@+1Sg:@P.gloss.yi.yi@@R.person.NI@%>yi N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yi.yi@@R.person.KI@+2Sg:@P.gloss.yi.yi@@R.person.KI@%>yi N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.wa.wa@@R.person.NULL@+3Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yini.yini@@R.person.NULL@+4Sg:@P.gloss.yini.yini@@R.person.NULL@%>yini N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural INDEPENDENT
+@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@+1Pl:@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@%>yihpinnaana N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yio'pa.yio'pa@@R.person.NULL@+21Pl:@P.gloss.yio'pa.yio'pa@@R.person.NULL@%>yio'pa N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@+2Pl:@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@%>yihpoaawa N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yi.yi@@R.person.NULL@+3Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yi.yi@@R.person.NULL@+4Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_CONJ_VAI_SUFFIXES !! [OLD: CONJ_VAI_SUFFIXES]
+! Singular CONJUNCTIVE
+@P.gloss.yihsi.yihsi@@R.person.NI@+1Sg:@P.gloss.yihsi.yihsi@@R.person.NI@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.KI@+2Sg:@P.gloss.yihsi.yihsi@@R.person.KI@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.OT@+3Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+4Sg:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural CONJUNCTIVE
+@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@+1Pl:@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@%>yihsinnaana N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@+1Pl:@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@%>yihsinnaan N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+21Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@+2Pl:@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@%>yihsoaayi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.OT@+3Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+4Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_SUBJ_VAI_SUFFIXES !! [OLD: SUBJ_VAI_SUFFIXES]
+! Singular SUBJUNCTIVE
+@P.gloss.yiniki.yiniki@@R.person.NULL@+1Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiniki.yiniki@@R.person.NULL@+2Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+3Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+4Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural SUBJUNCTIVE
+@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@+1Pl:@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@%>yinnaaniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@+21Pl:@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@%>yinoainiki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yio'ki.yio'ki@@R.person.NULL@+2Pl:@P.gloss.yio'ki.yio'ki@@R.person.NULL@%>yio'ki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+3Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+4Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_UNREAL_VAI_SUFFIXES !! [OLD: UNREAL_VAI_SUFFIXES]
+! Singular UNREAL
+@P.gloss.yihtopi.yihtopi@@R.person.NI@+1Sg:@P.gloss.yihtopi.yihtopi@@R.person.NI@%>yihtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihtopi.yihtopi@@R.person.KI@+2Sg:@P.gloss.yihtopi.yihtopi@@R.person.KI@%>yihtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+3Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@+4Sg:@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@%>yiwahtopini N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural UNREAL
+@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@+1Pl:@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@%>yihpinnaanopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@+21Pl:@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@%>yihpoaawopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@+2Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+3Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@+4Pl:@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@%>yiwahtopiyini N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_IMP_VAI_SUFFIXES !! [OLD: IMP_VAI_SUFFIXES]
+! Singular IMPERATIVE
+@P.gloss.t.t@@R.person.IMP@+2Sg:@P.gloss.t.t@@R.person.IMP@%>t N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural IMPERATIVE
+@P.gloss.k.k@@R.person.IMP@+2Pl:@P.gloss.k.k@@R.person.IMP@%>k N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+! BELOW ARE THE VII SUFFIXES
+
+LEXICON N_VII_SUFFIXES !! [OLD: VII_SUFFIXES]
+@R.mode.IND@+Ind:@R.mode.IND@ N_INDEP_VII_SUFFIXES ; !! [OLD: INDEP_VII_SUFFIXES]
+@R.mode.CON@+Cnj:@R.mode.CON@ N_CONJ_VII_SUFFIXES ; !! [OLD: CONJ_VII_SUFFIXES]
+@R.mode.SUB@+Sbj:@R.mode.SUB@ N_SUBJ_VII_SUFFIXES ; !! [OLD: SUBJ_VII_SUFFIXES]
+@R.mode.IRR@+Irr:@R.mode.IRR@ N_UNREAL_VII_SUFFIXES ; !! [OLD: UNREAL_VII_SUFFIXES]
+
+LEXICON N_INDEP_VII_SUFFIXES !! [OLD: INDEP_VII_SUFFIXES]
+! Inanimate Interrogatives
+@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+%0Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi # ;
+@P.gloss.waistsaawa.waistsaawa@@R.person.NULL@+%0Pl+Interr:@P.gloss.waistsaawa.waistsaawa@@R.person.NULL@%>waistsaawa # ;
+! Singular INDEPENDENT
+@P.gloss.wa.wa@@R.person.NULL@+%0Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural INDEPENDENT
+@P.gloss.yi.yi@@R.person.NULL@+%0Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_CONJ_VII_SUFFIXES !! [OLD: CONJ_VII_SUFFIXES]
+! Singular CONJUNCTIVE
+@P.gloss.yihsi.yihsi@@R.person.OT@+%0Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural CONJUNCTIVE
+@P.gloss.yihsi.yihsi@@R.person.OT@+%0Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_SUBJ_VII_SUFFIXES !! [OLD: SUBJ_VII_SUFFIXES]
+! Singular SUBJUNCTIVE
+@P.gloss.yisi.yisi@@R.person.NULL@+%0Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural SUBJUNCTIVE
+@P.gloss.yisi.yisi@@R.person.NULL@+%0Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_UNREAL_VII_SUFFIXES !! [OLD: UNREAL_VII_SUFFIXES]
+! Singular UNREAL
+@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+%0Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+! Plural UNREAL  
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+%0Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
+
+LEXICON N_ANIM_INTERR !! [OLD: ANIM_INTERR]
+0 # ;
+@P.gloss.hpa.hpa@+Interr:@P.gloss.hpa.hpa@%>hpa # ;
+
+! The following lexicon contains the enclitic pronouns or attached pronouns from Frantz 2017 Chapter 9
+! Using the term D3Sg follows Frantz in distinguishing between the 3rd person pronoun used when there
+! is only one argument (Distinct third person singular), and just the regular 3rd person pronoun.
+! They are not marked as subject or object because they can be either.
+
+LEXICON N_ENCLITICS !! [OLD: ENCLITICS]
+0 # ;
+@P.gloss.aawa.aawa@+PRO+3/%0Pl:@P.gloss.aawa.aawa@%>aawa # ;
+@P.gloss.aiksi.aiksi@+PRO+D3Pl:@P.gloss.aiksi.aiksi@%>%^PROaiksi # ;
+@P.gloss.ayi.ayi@+PRO+D3Sg:@P.gloss.ayi.ayi@%>%^PROayi # ;
+@P.gloss.aistsi.aistsi@+PRO+D%0Pl:@P.gloss.aistsi.aistsi@%>%^PROaistsi # ;
+
+!! END OF VERBINESS
+

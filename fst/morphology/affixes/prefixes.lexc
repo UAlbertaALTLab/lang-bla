@@ -68,7 +68,7 @@ LEXICON INIT_PRESTEMS
 @R.mode.IND@@P.neg.NEG@PS/maat+:@R.mode.IND@@P.neg.NEG@maat%< TENSE_PREFIXES ;
 @R.mode.IMP@@P.neg.NEG@PS/miin+:@R.mode.IMP@@P.neg.NEG@miin%< PRESTEMS ;
 @R.mode.IMP@@P.neg.NEG@PS/piin+:@R.mode.IMP@@P.neg.NEG@piin%< PRESTEMS ;
-@R.mode.IND@@P.neg.NEG@PS/maataommita'p+:@R.mode.IND@@P.neg.NEG@maataommita'p%< TENSE_PREFIXES ; ! consider skipping tense
+@R.mode.IND@@P.neg.NEG@PS/maataommita'p+:@R.mode.IND@@P.neg.NEG@maataommita'p%< TENSE_PREFIXES ; ! consider skipping tense, ALSO is this neg??
 @P.neg.NEG@PS/kata'+:@P.neg.NEG@kata'%< TENSE_PREFIXES ;
 @P.neg.NEG@PS/aahk+:@P.neg.NEG@aahk%< TENSE_PREFIXES ;
 @P.neg.NEG@PS/aahksaw+:@P.neg.NEG@aahksaw%< TENSE_PREFIXES ;
@@ -90,7 +90,7 @@ PS/akaa+:akaa	PSBOUND1 ;
 
 !general prestems
 PS/aahs+:yaahs	PSBOUND2 ;
-PS/aanist+:niit	PSBOUND2 ;
+PS/aanist+:niit	PSBOUND2 ; ! manner prefix has variable form niit ~ aanist
 PS/aapam+:aapam	PSBOUND2 ;
 PS/ahkiaap+:ahkiaap	PSBOUND2 ;
 PS/aiist+:aiist	PSBOUND2 ;
@@ -109,7 +109,7 @@ PS/ikipp+:%^ICkipp	PSBOUND2 ;
 PS/ikkam+:ikkam	PSBOUND2 ;
 PS/ikkam+:kam	PSBOUND2 ;
 PS/iksisap+:iksisap	PSBOUND2 ;
-PS/iksist+:ksist	PSBOUND2 ;
+PS/iksist+:ksist	PSBOUND2 ; ! variation in Frantz (2017): iksistt
 PS/i'nak+:i'nak	PSBOUND2 ;
 PS/ipiihk+:piihk	PSBOUND2 ;
 PS/ipiiw+:piiG	PSBOUND2 ;
@@ -232,7 +232,7 @@ PS/it+:it	PSBOUND2 ;
 PS/itam+:itam	PSBOUND2 ;
 PS/itap+:itap	PSBOUND2 ;
 PS/i'tsin+:i'tsin	PSBOUND2 ;
-PS/kaak+:%^SPi2kaak	PSBOUND2 ;
+PS/kaak+:%^SPi2kaak	PSBOUND2 ; ! does this make sense as an i2?
 PS/kaat+:kaat	PSBOUND2 ;
 PS/ksikk+:ksikk	PSBOUND2 ;
 PS/maak+:maak	PSBOUND2 ;
@@ -307,7 +307,7 @@ NOUN_STEMS ;
 PSGATE1 ;
 PS/a+:a PSBOUND1 ; ! durative
 PS/a'+:a' PSBOUND1 ; ! inchoative
-PS/ikaa+:^SPikaa PSBOUND1 ; ! perfective, need to model initial vs non initial forms
+PS/ikaa+:%^SPikaa PSBOUND1 ; ! perfective, need to model initial vs non initial forms
 
 LEXICON PSBOUND1
 0:%< PSGATE1 "weight: 10" ;
