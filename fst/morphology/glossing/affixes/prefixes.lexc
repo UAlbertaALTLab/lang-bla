@@ -109,7 +109,7 @@ LEXICON INIT_PRESTEMS
 @P.gloss.ikkam.fast@PS/ikkam+:@P.gloss.ikkam.fast@ikkam	PSBOUND2 ;
 @P.gloss.kam.might@PS/ikkam+:@P.gloss.kam.might@kam	PSBOUND2 ;
 @P.gloss.iksisap.down@PS/iksisap+:@P.gloss.iksisap.down@iksisap	PSBOUND2 ;
-@P.gloss.ksist.finish@PS/iksist+:@P.gloss.ksist.finish@ksist	PSBOUND2 ; ! variation in Frantz (2017)
+@P.gloss.ksist.finish@PS/iksist+:@P.gloss.ksist.finish@ksist	PSBOUND2 ; ! variation in Frantz (2017): iksistt
 @P.gloss.i'nak.small@PS/i'nak+:@P.gloss.i'nak.small@i'nak	PSBOUND2 ;
 @P.gloss.piihk.in_front@PS/ipiihk+:@P.gloss.piihk.in_front@piihk	PSBOUND2 ;
 @P.gloss.pii.far@PS/ipiiw+:@P.gloss.pii.far@piiG	PSBOUND2 ;

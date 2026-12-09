@@ -22,29 +22,29 @@ LEXICON VTA
 
 LEXICON VAI_DERIVATION
 @R.pos.VERB@+VAI:@R.pos.VERB@0                                           VAI_SUFFIXES ;
-@P.gloss.attsi.attsi@@R.pos.VERB@+VAI+Der/Caus:@P.gloss.attsi.attsi@@R.pos.VERB@%>attsi                            VTA "weight
-@P.gloss.pi.pi@@R.pos.VERB@+VAI+Der/Caus2:@P.gloss.pi.pi@@R.pos.VERB@%>pi                              VTA "weight
-@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight
-@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight
-@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight
-@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@+VAI+Accomp:@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@%>m	         VAI_SUFFIXES "weight
+@P.gloss.attsi.attsi@@R.pos.VERB@+VAI+Der/Caus:@P.gloss.attsi.attsi@@R.pos.VERB@%>attsi                            VTA "weight: 10" ;
+@P.gloss.pi.pi@@R.pos.VERB@+VAI+Der/Caus2:@P.gloss.pi.pi@@R.pos.VERB@%>pi                              VTA "weight: 10" ; ! Rare, give low weight
+@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight: 10" ;
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VAI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight: 10" ;
+@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@+VAI+Accomp:@P.gloss.m.m@@R.pos.VERB@@R.accomp.A@%>m	         VAI_SUFFIXES "weight: 10" ; ! -> VTA?
 
 LEXICON VII_DERIVATION
 @R.pos.VERB@+VII:@R.pos.VERB@0		VII_SUFFIXES ;
 
 LEXICON VTI_DERIVATION
 @R.pos.VERB@+VTI:@R.pos.VERB@0                                           VTI_SUFFIXES ;
-@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight
-@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight
-@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight
+@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.mo.mo@@R.pos.VERB@@P.class.VTA@%>mo  VTA_SUFFIXES "weight: 10" ;
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>omo VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTI+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o   VTA_SUFFIXES "weight: 10" ;
 
 LEXICON VTA_DERIVATION
 @R.pos.VERB@+VTA:@R.pos.VERB@0                        VTA_SUFFIXES ;
 !@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@R.pos.VERB@@P.class.VTA@%>mo         VTA_SUFFIXES "weight: 10" ;
-@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>%^BNFomo        VTA_SUFFIXES "weight
-@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o          VTA_SUFFIXES "weight
-@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rflx+VAI:@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@%>ohsi      VAI_SUFFIXES "weight
-@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rcpr+VAI:@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@%>%^RCPRotsiiyi   VAI_SUFFIXES "weight
+@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.omo.omo@@R.pos.VERB@@P.class.VTA@%>%^BNFomo        VTA_SUFFIXES "weight: 10" ;
+@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@+VTA+Der/Bnf+VTA:@P.gloss.o.o@@R.pos.VERB@@P.class.VTA@%>o          VTA_SUFFIXES "weight: 10" ;
+@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rflx+VAI:@P.gloss.ohsi.ohsi@@R.pos.VERB@@P.class.VAI@%>ohsi      VAI_SUFFIXES "weight: 10" ;
+@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@+VTA+Der/Rcpr+VAI:@P.gloss.otsiiyi.otsiiyi@@R.pos.VERB@@P.class.VAI@%>%^RCPRotsiiyi   VAI_SUFFIXES "weight: 10" ;
 !@R.pos.VERB@@P.class.VAI@+VTA+Der/Rcpr+VAI:@R.pos.VERB@@P.class.VAI@%>tsiiyi    VAI_SUFFIXES ;
 
 ! BELOW ARE THE VAI SUFFIXES ;
@@ -623,10 +623,10 @@ LEXICON ENCLITICS_BOUND
 
 LEXICON VERB_DER_NOM_SUFFIXES
 +Der/Nom:0                     NOUN_SUFFIXES "weight: 10" ; ! consider making this cost more bc it's zero-marked?
-@P.gloss.n.n@+Der/Nom2:@P.gloss.n.n@%>n                  NOUN_SUFFIXES "weight
-@P.gloss.ihsin.ihsin@+Der/Nom3:@P.gloss.ihsin.ihsin@%>i2hsin             NOUN_SUFFIXES "weight
-@P.gloss.hp.hp@+Der/Nom4:@P.gloss.hp.hp@%>hp                 NOUN_SUFFIXES "weight
-@P.gloss.o'p.o'p@+Der/Nom5:@P.gloss.o'p.o'p@%>o'p                NOUN_SUFFIXES "weight
+@P.gloss.n.n@+Der/Nom2:@P.gloss.n.n@%>n                  NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.ihsin.ihsin@+Der/Nom3:@P.gloss.ihsin.ihsin@%>i2hsin             NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.hp.hp@+Der/Nom4:@P.gloss.hp.hp@%>hp                 NOUN_SUFFIXES "weight: 10" ;
+@P.gloss.o'p.o'p@+Der/Nom5:@P.gloss.o'p.o'p@%>o'p                NOUN_SUFFIXES "weight: 10" ;
 
 ! Below is the set of verb suffixes that occur when a noun undergoes the verbalization process. (aakiiyiwa 'she is a woman').
 ! They are only instransitive verbs. Some things to note. I have only included the person suffixes, not the derivational suffixes.
@@ -644,62 +644,62 @@ LEXICON N_INDEP_VAI_SUFFIXES !! [OLD: INDEP_VAI_SUFFIXES]
 @P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+3Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi # ;
 @P.gloss.waiksaawa.waiksaawa@@R.person.NULL@+3Pl+Interr:@P.gloss.waiksaawa.waiksaawa@@R.person.NULL@%>waiksaawa # ;
 ! Singular INDEPENDENT
-@P.gloss.yi.yi@@R.person.NI@+1Sg:@P.gloss.yi.yi@@R.person.NI@%>yi N_ANIM_INTERR ; !! [OLD
-@P.gloss.yi.yi@@R.person.KI@+2Sg:@P.gloss.yi.yi@@R.person.KI@%>yi N_ANIM_INTERR ; !! [OLD
-@P.gloss.wa.wa@@R.person.NULL@+3Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD
-@P.gloss.yini.yini@@R.person.NULL@+4Sg:@P.gloss.yini.yini@@R.person.NULL@%>yini N_ENCLITICS ; !! [OLD
+@P.gloss.yi.yi@@R.person.NI@+1Sg:@P.gloss.yi.yi@@R.person.NI@%>yi N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yi.yi@@R.person.KI@+2Sg:@P.gloss.yi.yi@@R.person.KI@%>yi N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.wa.wa@@R.person.NULL@+3Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yini.yini@@R.person.NULL@+4Sg:@P.gloss.yini.yini@@R.person.NULL@%>yini N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural INDEPENDENT
-@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@+1Pl:@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@%>yihpinnaana N_ANIM_INTERR ; !! [OLD
-@P.gloss.yio'pa.yio'pa@@R.person.NULL@+21Pl:@P.gloss.yio'pa.yio'pa@@R.person.NULL@%>yio'pa N_ANIM_INTERR ; !! [OLD
-@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@+2Pl:@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@%>yihpoaawa N_ANIM_INTERR ; !! [OLD
-@P.gloss.yi.yi@@R.person.NULL@+3Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD
-@P.gloss.yi.yi@@R.person.NULL@+4Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD
+@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@+1Pl:@P.gloss.yihpinnaana.yihpinnaana@@R.person.NI@%>yihpinnaana N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yio'pa.yio'pa@@R.person.NULL@+21Pl:@P.gloss.yio'pa.yio'pa@@R.person.NULL@%>yio'pa N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@+2Pl:@P.gloss.yihpoaawa.yihpoaawa@@R.person.KI@%>yihpoaawa N_ANIM_INTERR ; !! [OLD: ANIM_INTERR]
+@P.gloss.yi.yi@@R.person.NULL@+3Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yi.yi@@R.person.NULL@+4Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_CONJ_VAI_SUFFIXES !! [OLD: CONJ_VAI_SUFFIXES]
 ! Singular CONJUNCTIVE
-@P.gloss.yihsi.yihsi@@R.person.NI@+1Sg:@P.gloss.yihsi.yihsi@@R.person.NI@%>yihsi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.KI@+2Sg:@P.gloss.yihsi.yihsi@@R.person.KI@%>yihsi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.OT@+3Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.NULL@+4Sg:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD
+@P.gloss.yihsi.yihsi@@R.person.NI@+1Sg:@P.gloss.yihsi.yihsi@@R.person.NI@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.KI@+2Sg:@P.gloss.yihsi.yihsi@@R.person.KI@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.OT@+3Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+4Sg:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural CONJUNCTIVE
-@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@+1Pl:@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@%>yihsinnaana N_ENCLITICS ; !! [OLD
-@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@+1Pl:@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@%>yihsinnaan N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.NULL@+21Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@+2Pl:@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@%>yihsoaayi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.OT@+3Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD
-@P.gloss.yihsi.yihsi@@R.person.NULL@+4Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD
+@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@+1Pl:@P.gloss.yihsinnaana.yihsinnaana@@R.person.NI@%>yihsinnaana N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@+1Pl:@P.gloss.yihsinnaan.yihsinnaan@@R.person.NI@%>yihsinnaan N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+21Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@+2Pl:@P.gloss.yihsoaayi.yihsoaayi@@R.person.KI@%>yihsoaayi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.OT@+3Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihsi.yihsi@@R.person.NULL@+4Pl:@P.gloss.yihsi.yihsi@@R.person.NULL@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_SUBJ_VAI_SUFFIXES !! [OLD: SUBJ_VAI_SUFFIXES]
 ! Singular SUBJUNCTIVE
-@P.gloss.yiniki.yiniki@@R.person.NULL@+1Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD
-@P.gloss.yiniki.yiniki@@R.person.NULL@+2Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD
-@P.gloss.yisi.yisi@@R.person.NULL@+3Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
-@P.gloss.yisi.yisi@@R.person.NULL@+4Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
+@P.gloss.yiniki.yiniki@@R.person.NULL@+1Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiniki.yiniki@@R.person.NULL@+2Sg:@P.gloss.yiniki.yiniki@@R.person.NULL@%>yiniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+3Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+4Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural SUBJUNCTIVE
-@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@+1Pl:@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@%>yinnaaniki N_ENCLITICS ; !! [OLD
-@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@+21Pl:@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@%>yinoainiki N_ENCLITICS ; !! [OLD
-@P.gloss.yio'ki.yio'ki@@R.person.NULL@+2Pl:@P.gloss.yio'ki.yio'ki@@R.person.NULL@%>yio'ki N_ENCLITICS ; !! [OLD
-@P.gloss.yisi.yisi@@R.person.NULL@+3Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
-@P.gloss.yisi.yisi@@R.person.NULL@+4Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
+@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@+1Pl:@P.gloss.yinnaaniki.yinnaaniki@@R.person.NULL@%>yinnaaniki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@+21Pl:@P.gloss.yinoainiki.yinoainiki@@R.person.NULL@%>yinoainiki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yio'ki.yio'ki@@R.person.NULL@+2Pl:@P.gloss.yio'ki.yio'ki@@R.person.NULL@%>yio'ki N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+3Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yisi.yisi@@R.person.NULL@+4Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_UNREAL_VAI_SUFFIXES !! [OLD: UNREAL_VAI_SUFFIXES]
 ! Singular UNREAL
-@P.gloss.yihtopi.yihtopi@@R.person.NI@+1Sg:@P.gloss.yihtopi.yihtopi@@R.person.NI@%>yihtopi N_ENCLITICS ; !! [OLD
-@P.gloss.yihtopi.yihtopi@@R.person.KI@+2Sg:@P.gloss.yihtopi.yihtopi@@R.person.KI@%>yihtopi N_ENCLITICS ; !! [OLD
-@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+3Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD
-@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@+4Sg:@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@%>yiwahtopini N_ENCLITICS ; !! [OLD
+@P.gloss.yihtopi.yihtopi@@R.person.NI@+1Sg:@P.gloss.yihtopi.yihtopi@@R.person.NI@%>yihtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihtopi.yihtopi@@R.person.KI@+2Sg:@P.gloss.yihtopi.yihtopi@@R.person.KI@%>yihtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+3Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@+4Sg:@P.gloss.yiwahtopini.yiwahtopini@@R.person.NULL@%>yiwahtopini N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural UNREAL
-@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@+1Pl:@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@%>yihpinnaanopi N_ENCLITICS ; !! [OLD
-@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@+21Pl:@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@%>yihpoaawopi N_ENCLITICS ; !! [OLD
-@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@+2Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@%>yiwahtopiyi N_ENCLITICS ; !! [OLD
-@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+3Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD
-@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@+4Pl:@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@%>yiwahtopiyini N_ENCLITICS ; !! [OLD
+@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@+1Pl:@P.gloss.yihpinnaanopi.yihpinnaanopi@@R.person.NI@%>yihpinnaanopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@+21Pl:@P.gloss.yihpoaawopi.yihpoaawopi@@R.person.NULL@%>yihpoaawopi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@+2Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.KI@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+3Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
+@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@+4Pl:@P.gloss.yiwahtopiyini.yiwahtopiyini@@R.person.NULL@%>yiwahtopiyini N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_IMP_VAI_SUFFIXES !! [OLD: IMP_VAI_SUFFIXES]
 ! Singular IMPERATIVE
-@P.gloss.t.t@@R.person.IMP@+2Sg:@P.gloss.t.t@@R.person.IMP@%>t N_ENCLITICS ; !! [OLD
+@P.gloss.t.t@@R.person.IMP@+2Sg:@P.gloss.t.t@@R.person.IMP@%>t N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural IMPERATIVE
-@P.gloss.k.k@@R.person.IMP@+2Pl:@P.gloss.k.k@@R.person.IMP@%>k N_ENCLITICS ; !! [OLD
+@P.gloss.k.k@@R.person.IMP@+2Pl:@P.gloss.k.k@@R.person.IMP@%>k N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 ! BELOW ARE THE VII SUFFIXES
 
@@ -714,27 +714,27 @@ LEXICON N_INDEP_VII_SUFFIXES !! [OLD: INDEP_VII_SUFFIXES]
 @P.gloss.waatsiksi.waatsiksi@@R.person.NULL@+%0Sg+Interr:@P.gloss.waatsiksi.waatsiksi@@R.person.NULL@%>waatsiksi # ;
 @P.gloss.waistsaawa.waistsaawa@@R.person.NULL@+%0Pl+Interr:@P.gloss.waistsaawa.waistsaawa@@R.person.NULL@%>waistsaawa # ;
 ! Singular INDEPENDENT
-@P.gloss.wa.wa@@R.person.NULL@+%0Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD
+@P.gloss.wa.wa@@R.person.NULL@+%0Sg:@P.gloss.wa.wa@@R.person.NULL@%>wa N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural INDEPENDENT
-@P.gloss.yi.yi@@R.person.NULL@+%0Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD
+@P.gloss.yi.yi@@R.person.NULL@+%0Pl:@P.gloss.yi.yi@@R.person.NULL@%>yi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_CONJ_VII_SUFFIXES !! [OLD: CONJ_VII_SUFFIXES]
 ! Singular CONJUNCTIVE
-@P.gloss.yihsi.yihsi@@R.person.OT@+%0Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD
+@P.gloss.yihsi.yihsi@@R.person.OT@+%0Sg:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural CONJUNCTIVE
-@P.gloss.yihsi.yihsi@@R.person.OT@+%0Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD
+@P.gloss.yihsi.yihsi@@R.person.OT@+%0Pl:@P.gloss.yihsi.yihsi@@R.person.OT@%>yihsi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_SUBJ_VII_SUFFIXES !! [OLD: SUBJ_VII_SUFFIXES]
 ! Singular SUBJUNCTIVE
-@P.gloss.yisi.yisi@@R.person.NULL@+%0Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
+@P.gloss.yisi.yisi@@R.person.NULL@+%0Sg:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural SUBJUNCTIVE
-@P.gloss.yisi.yisi@@R.person.NULL@+%0Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD
+@P.gloss.yisi.yisi@@R.person.NULL@+%0Pl:@P.gloss.yisi.yisi@@R.person.NULL@%>yisi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_UNREAL_VII_SUFFIXES !! [OLD: UNREAL_VII_SUFFIXES]
 ! Singular UNREAL
-@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+%0Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD
+@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@+%0Sg:@P.gloss.yiwahtopi.yiwahtopi@@R.person.NULL@%>yiwahtopi N_ENCLITICS ; !! [OLD: ENCLITICS]
 ! Plural UNREAL  
-@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+%0Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD
+@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@+%0Pl:@P.gloss.yiwahtopiyi.yiwahtopiyi@@R.person.NULL@%>yiwahtopiyi N_ENCLITICS ; !! [OLD: ENCLITICS]
 
 LEXICON N_ANIM_INTERR !! [OLD: ANIM_INTERR]
 0 # ;

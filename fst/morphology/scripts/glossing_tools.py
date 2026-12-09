@@ -71,7 +71,7 @@ def morfsFromLine(line, triggers):
     contentful_line_re = r'[^\!].+:\S.+' # line doesn't start with ! and includes :something (no space after colon)
     flags_re = r'\@\S+\@'
     triggers_re = listToRegex(triggers)
-    symbols_re=r'[%<^>!=0-9G]' # including mysterious line-ending G here - okay to remove bc no G in Blackfoot
+    symbols_re=r'[%<^>!=0-9G:]' # including mysterious line-ending G here - okay to remove bc no G in Blackfoot
 
     original_morf=""
     clean_morf = ""
@@ -82,7 +82,7 @@ def morfsFromLine(line, triggers):
     # extract underlying morphemes from lexc
     match = re.match(contentful_line_re, line) 
     if match:
-        split  = match[0].split(":") 
+        split  = match[0].split(":", 1) 
         left_side = split[0]
         right_side = split[1] # grab everything after the colon
 
