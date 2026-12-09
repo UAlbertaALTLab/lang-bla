@@ -27,7 +27,7 @@ def extractMorfs(lexc_path, triggers, out_path):
          i = 0
          for line in in_file:
         
-            original_morf, clean_morf, tag = morfsFromLine(line, triggers)
+            original_morf, clean_morf, tag, __, __ = morfsFromLine(line, triggers)
 
             if clean_morf != "":
 

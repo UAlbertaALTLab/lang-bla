@@ -9,6 +9,7 @@ import re
 from glossing_tools import *
 
 MORPH_PATH = Path(__file__).resolve().parents[1]
+DECLARE_FLAGS = False
 
 def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
     '''
@@ -19,6 +20,7 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
     flag will contain 1) underlying form of the morpheme and 2) its glossing tag
     '''
     glosses_unavail = {}
+    flags = {}
 
     with open(lexc_path, 'r') as in_file: 
 
@@ -28,7 +30,7 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
 
             for line in in_file:
 
-                __, clean_morf, __ = morfsFromLine(line, triggers)
+                __, clean_morf, __, left_side, right_side = morfsFromLine(line, triggers)
 
                 if clean_morf != "":
                     # now look up the gloss for this underlying form in the lookup table
@@ -47,8 +49,9 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
 
                     
                     flag = f"@P.gloss.{clean_morf}.{gloss}@"
+                    flags[flag] = 0
                     #print(f"morf: {clean_morf}")
-                    new_line = flag + line
+                    new_line = flag + left_side + ":" + flag + right_side + "\n"
      
                     out_file.write(new_line)
 
@@ -57,7 +60,7 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
 
     if glosses_unavail: 
         message = f"\n\n {glosses_unavail.keys()}" if len(glosses_unavail) < 50 else f"{len(glosses_unavail)} forms >> see glossing/{folder}/errors for details"
-        print(f"\nNOTE: in {lexc_file}, glosses are not available for: {message}")
+        print(f"\nNOTE: in {lexc_file}, glosses are not available for: {message}\n")
 
         errors_dir = os.path.join(MORPH_PATH, "glossing", folder, "errors")
         errors_path = os.path.join(errors_dir, f"{lexc_file.replace(".lexc","_errors.csv")}")
@@ -68,12 +71,17 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
         with open(errors_path, 'w') as file:
             file.write("morpheme\n")
             for elem in glosses_unavail.keys(): file.write(elem + "\n")
+    else:
+        print(f"Glosses found for all morphemes in {lexc_file}!")
+
+    return flags
 
 
 def main():
     folder = sys.argv[1] #e.g. affixes
     path = os.path.join(MORPH_PATH, folder)
     trig_path = os.path.join(MORPH_PATH, "defs/multichars.lexc")
+    multichar_path = os.path.join(MORPH_PATH, "defs", "glossing_multichars.lexc")
 
     triggers = extractTriggers(trig_path)
     listToRegex(triggers)
@@ -89,6 +97,14 @@ def main():
 
         lookup_dict=loadLookupTable(csv_path)
 
-        insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers)
+        flags = insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers)
+
+        if DECLARE_FLAGS:
+            print(f"Adding flags from {lexc_file} to {multichar_path}")
+            addFlagsToMultichars(flags, multichar_path, filename)
+
+    if DECLARE_FLAGS:
+        print("\n" + "-"*30) 
+        print(f"\n NOTE: Make sure to remove any previous iterations of glossing flag diacritics from {multichar_path}")
     
 main()

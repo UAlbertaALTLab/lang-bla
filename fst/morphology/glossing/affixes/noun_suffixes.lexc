@@ -26,7 +26,7 @@ LEXICON NOUN_SUFFIXES
 
 LEXICON IM
 !0 POSS_NUM ;
-@P.gloss.im.poss@@D.person.NULL@:@D.person.NULL@%>im POSS_NUM ;
+@P.gloss.im.poss@@D.person.NULL@:@P.gloss.im.poss@@D.person.NULL@%>im POSS_NUM ;
 @D.person.NULL@@D.im.IM@ POSS_NUM ;
 @R.person.NULL@ POSS_NUM ;
 
@@ -37,10 +37,10 @@ LEXICON POSS_NUM
 @R.person.OT@+Px3Sg:@R.person.OT@0   NOUN_FINALS ;
 @R.person.NULL@:@R.person.NULL@0      NOUN_FINALS ;
 ! Plural possessors
-@P.gloss.innaan.1pl@@R.person.NI@+Px1Pl:@R.person.NI@%>%^POSSinnaan  NOUN_FINALS ;
-@P.gloss.innoon.21.poss@@R.person.KI@+Px21Pl:@R.person.KI@%>%^POSSinnoon NOUN_FINALS ;
-@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.KI@+Px2Pl:@R.person.KI@%>oaawa   NOUN_FINALS ;
-@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.OT@+Px3Pl:@R.person.OT@%>oaawa   NOUN_FINALS ;
+@P.gloss.innaan.1pl@@R.person.NI@+Px1Pl:@P.gloss.innaan.1pl@@R.person.NI@%>%^POSSinnaan  NOUN_FINALS ;
+@P.gloss.innoon.21.poss@@R.person.KI@+Px21Pl:@P.gloss.innoon.21.poss@@R.person.KI@%>%^POSSinnoon NOUN_FINALS ;
+@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.KI@+Px2Pl:@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.KI@%>oaawa   NOUN_FINALS ;
+@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.OT@+Px3Pl:@P.gloss.oaawa.2pl.poss, 3pl.poss@@R.person.OT@%>oaawa   NOUN_FINALS ;
 
 
 LEXICON NOUN_FINALS
@@ -50,20 +50,20 @@ LEXICON NOUN_FINALS
 
 LEXICON NA_SUFFIXES
 ! Obviative
-@P.gloss.yi.in.sg, 4sg@@R.person.NULL@+Obv:@R.person.NULL@%>yi # ; ! Optional obviative with non-possessed form
-@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@R.person.OT@+Obv:@D.person.NULL@@R.person.OT@%>yi # ; ! Obligatory obviative with 3rd person possessor
-@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@D.person.OT@+Obv:@D.person.NULL@@D.person.OT@%>yi # ; ! Optional obviative with non-3rd possessor
+@P.gloss.yi.in.sg, 4sg@@R.person.NULL@+Obv:@P.gloss.yi.in.sg, 4sg@@R.person.NULL@%>yi # ; ! Optional obviative with non-possessed form
+@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@R.person.OT@+Obv:@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@R.person.OT@%>yi # ; ! Obligatory obviative with 3rd person possessor
+@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@D.person.OT@+Obv:@P.gloss.yi.in.sg, 4sg@@D.person.NULL@@D.person.OT@%>yi # ; ! Optional obviative with non-3rd possessor
 ! Plural
-@P.gloss.iksi.an.pl@+Pl:%>iksi # ; ! Optional plural NO CONDITIONS (other than non-singular)
+@P.gloss.iksi.an.pl@+Pl:@P.gloss.iksi.an.pl@%>iksi # ; ! Optional plural NO CONDITIONS (other than non-singular)
 ! Non-Referring
-@P.gloss.i.nref@+Non:%>i # ; ! Optional non-referring suffix, number unrestricted
-@P.gloss.wa.an.sg@@D.person.OT@+Sg:@D.person.OT@%>wa # ; ! Optional singular for non-3rd person possessed, non-plural only
+@P.gloss.i.nref@+Non:@P.gloss.i.nref@%>i # ; ! Optional non-referring suffix, number unrestricted
+@P.gloss.wa.an.sg@@D.person.OT@+Sg:@P.gloss.wa.an.sg@@D.person.OT@%>wa # ; ! Optional singular for non-3rd person possessed, non-plural only
 
 
 LEXICON NI_SUFFIXES
-@P.gloss.yi.in.sg, 4sg@@D.number.PL@+Sg:@D.number.PL@%>yi # ; 
-@P.gloss.istsi.in.pl@@D.number.SG@+Pl:@D.number.SG@%>istsi # ;
-@P.gloss.i.nref@@D.number.SG@@D.number.PL@+Non:@D.number.SG@@D.number.PL@%>i # ;
+@P.gloss.yi.in.sg, 4sg@@D.number.PL@+Sg:@P.gloss.yi.in.sg, 4sg@@D.number.PL@%>yi # ; 
+@P.gloss.istsi.in.pl@@D.number.SG@+Pl:@P.gloss.istsi.in.pl@@D.number.SG@%>istsi # ;
+@P.gloss.i.nref@@D.number.SG@@D.number.PL@+Non:@P.gloss.i.nref@@D.number.SG@@D.number.PL@%>i # ;
 
 !LEXICON NI_SUFFIXES
 !@D.number.SG@+Sg:@D.number.SG@%>yi # ; 

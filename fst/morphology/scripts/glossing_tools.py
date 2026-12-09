@@ -29,6 +29,16 @@ def extractTriggers(mulitchars_path):
     return triggers
 
 
+def addFlagsToMultichars(flags, multichar_path, filename):
+    '''
+    given a list of flag diacritics, add them to the multichar_symbols
+    '''
+    with open(multichar_path, 'a') as out_file:
+        out_file.write(f"\n\n ! Flag diacritics for glossing {filename}")
+        for flag in flags:
+            out_file.write(f"\n{flag}")
+
+
 def loadLookupTable(csv_path):
     '''
     given a path to a morpheme-lookup csv, load the csv to a pandas df
@@ -66,6 +76,8 @@ def morfsFromLine(line, triggers):
     original_morf=""
     clean_morf = ""
     clean_tag = ""
+    left_side = ""
+    right_side = ""
     
     # extract underlying morphemes from lexc
     match = re.match(contentful_line_re, line) 
@@ -82,6 +94,6 @@ def morfsFromLine(line, triggers):
         tag = re.sub(flags_re, r"", left_side)
         clean_tag = tag.replace("+", "")
 
-    return original_morf, clean_morf, clean_tag
+    return original_morf, clean_morf, clean_tag, left_side, right_side
 
 
