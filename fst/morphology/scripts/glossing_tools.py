@@ -78,6 +78,7 @@ def morfsFromLine(line, triggers):
     clean_tag = ""
     left_side = ""
     right_side = ""
+    continuation = ""
     
     # extract underlying morphemes from lexc
     match = re.match(contentful_line_re, line) 
@@ -87,6 +88,7 @@ def morfsFromLine(line, triggers):
         right_side = split[1] # grab everything after the colon
 
         original_morf = right_side.split()[0]  # grab first word after the colon 
+        continuation = right_side.split()[1]
         morf = re.sub(flags_re, r"", original_morf)
         morf = re.sub(triggers_re, r"", morf)
         clean_morf = re.sub(symbols_re, r"", morf) # remove flag diacritics and symbols 
@@ -94,6 +96,6 @@ def morfsFromLine(line, triggers):
         tag = re.sub(flags_re, r"", left_side)
         clean_tag = tag.replace("+", "")
 
-    return original_morf, clean_morf, clean_tag, left_side, right_side
+    return original_morf, clean_morf, clean_tag, left_side, right_side, continuation
 
 

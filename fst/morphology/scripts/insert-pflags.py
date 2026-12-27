@@ -30,7 +30,7 @@ def insertFlags(lexc_path, lookup_dict, folder, lexc_file, triggers):
 
             for line in in_file:
 
-                __, clean_morf, __, left_side, right_side = morfsFromLine(line, triggers)
+                __, clean_morf, __, left_side, right_side, __ = morfsFromLine(line, triggers)
 
                 if clean_morf != "":
                     # now look up the gloss for this underlying form in the lookup table

@@ -1,4 +1,5 @@
-# from fst/morphology RUN: python3 scripts/extract-by-col.py affixes gloss2
+# from fst/morphology RUN: python3 scripts/extract-by-col.py affixes gloss2 
+# or python3 scripts/extract-by-col.py affixes allomorphs
 # or python3 scripts//extract-by-col.py stems allomorphs
 # used to create a csv that includes only the forms with 2 glosses, or only the forms with allomorphs (column is customizeable)
 import sys, os
@@ -25,7 +26,7 @@ def extractByCol(csv_dir, csv_file, col):
 
     col_dir = os.path.join(csv_dir, f"has_{col}")
     if not os.path.exists(col_dir): os.mkdir(col_dir)
-    
+
     out_filename = csv_file.replace(".csv", f"_{col}.csv")
     out_path = os.path.join(col_dir, out_filename)
     df.to_csv(out_path)
