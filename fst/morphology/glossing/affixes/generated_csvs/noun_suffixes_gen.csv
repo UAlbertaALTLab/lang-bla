@@ -1,10 +1,13 @@
-morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes
-im,,,,,,,,@D.person.NULL@%>im,1,,
-innaan,,,,,,,Px1Pl,@R.person.NI@%>%^POSSinnaan,1,,
-innoon,,,,,,,Px21Pl,@R.person.KI@%>%^POSSinnoon,1,,
-oaawa,,,,,,,Px2Pl; Px3Pl,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,,
-yi,,,,,,wa,Obv; Obv; Obv; Sg,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,,
-iksi,,,,,,,Pl,%>iksi,1,,
-i,,,,,,,Non; Non,%>i; @D.number.SG@@D.number.PL@%>i,2,,
-wa,,,,,,,Sg,@D.person.OT@%>wa,1,,
-istsi,,,,,,iksi,Pl,@D.number.SG@%>istsi,1,,
+morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,lexicon+tag+continuation
+im,im,,poss_num,,,,,,,,,,@D.person.NULL@%>im,1,im +  + poss_num
+innaan,poss_num,Px1Pl,noun_finals,,,,,,,,,,@R.person.NI@%>%^POSSinnaan,1,poss_num + Px1Pl + noun_finals
+innoon,poss_num,Px21Pl,noun_finals,,,,,,,,,,@R.person.KI@%>%^POSSinnoon,1,poss_num + Px21Pl + noun_finals
+oaawa,poss_num,Px2Pl,noun_finals,,,,,,,,,,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,poss_num + Px2Pl + noun_finals
+oaawa,poss_num,Px3Pl,noun_finals,,,,,,,,,,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,poss_num + Px3Pl + noun_finals
+yi,na_suffixes,Obv,#,,,,,,,,,wa,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,na_suffixes + Obv + #
+yi,ni_suffixes,Sg,#,,,,,,,,,wa,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,ni_suffixes + Sg + #
+iksi,na_suffixes,Pl,#,,,,,,,,,,%>iksi,1,na_suffixes + Pl + #
+i,na_suffixes,Non,#,,,,,,,,,,%>i; @D.number.SG@@D.number.PL@%>i,2,na_suffixes + Non + #
+i,ni_suffixes,Non,#,,,,,,,,,,%>i; @D.number.SG@@D.number.PL@%>i,2,ni_suffixes + Non + #
+wa,na_suffixes,Sg,#,,,,,,,,,,@D.person.OT@%>wa,1,na_suffixes + Sg + #
+istsi,ni_suffixes,Pl,#,,,,,,,,,iksi,@D.number.SG@%>istsi,1,ni_suffixes + Pl + #
