@@ -1,135 +1,132 @@
-morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes
-nit,1,,,,,,; ; ; ; ,@P.person.NI@nit%<; @P.person.NI@nit%<; @P.person.NI@nit%<; @P.person.NI@nit%<; @P.person.NI@nit%<,5,BNTC on Korp,
-kit,2,,,,,,; ; ; ; ,@P.person.KI@kit%<; @P.person.KI@kit%<; @P.person.KI@kit%<; @P.person.KI@kit%<; @P.person.KI@kit%<,5,BNTC on Korp,
-ot,3,collective,,,,,; ; ; ,@P.person.OT@ot%<; @P.person.OT@ot%<; @P.person.OT@ot%<; @P.person.OT@ot%<,4,"BNTC on Korp; for ""collective"" see Olden Days ",ambiguous; add 4?
-maat,neg,,,imaat,,,PS/maat,@R.mode.IND@@P.neg.NEG@maat%<,1,BNTC on Korp,
-miin,neg,,,piin,,,PS/miin,@R.mode.IMP@@P.neg.NEG@miin%<,1,BNTC on Korp,"ambiguous with ""berry""; only used in imperatives"
-piin,neg,,,miin,,,PS/piin,@R.mode.IMP@@P.neg.NEG@piin%<,1,"Frantz (2017), Genee (2021-)",only used in imperatives
-maataommita'p,possible,,,imaataommita'p,,,PS/maataommita'p,@R.mode.IND@@P.neg.NEG@maataommita'p%<,1,Genee (2021-),"ask alex/inge (""not out of the question"" or ""possible""); note that fst uses neg flag diacritic"
-kata',neg,,,ikata',,,PS/kata',@P.neg.NEG@kata'%<,1,"Frantz (2017), Genee (2021-)",ask alex/inge about dictionary def - interr??
-aahk,might,,,,,,PS/aahk; PS/aahk,@P.neg.NEG@aahk%<; @P.neg.NEG@%^SPaahk%<,2,"BNTC on Korp, Frantz (2017)","ask alex/inge - ""might, non-factive"""
-aahksaw,might-neg,,,,,,PS/aahksaw; PS/aahksaw,@P.neg.NEG@aahksaw%<; @P.neg.NEG@%^SPaahksaw%<,2,"BNTC on Korp, Frantz (2017)",NOTE: chunked
-aahksikkam,might/might-fast?,,,,,,PS/aahksikkam; PS/aahksikkam,@P.neg.NEG@aahksikkam%<; @P.neg.NEG@%^SPaahksikkam%<,2,"Genee (2021-), BNTC on Korp","ask alex/inge - bntc says might-fast, online dict says might"
-aahksta',,,,,,,PS/aahksta'; PS/aahksta',@P.neg.NEG@aahksta'%<; @P.neg.NEG@%^SPaahksta'%<,2,,?
-aaksta',fut_interr,,,,,,PS/aaksta'; PS/aaksta',@P.neg.NEG@aaksta'%<; @P.neg.NEG@%^SPaaksta'%<,2,Genee (2021-),"ask alex/inge  - should I chunk segmentation & gloss into yaak-sta'? Also not sure on glossing standard - ""interrogative prefix (future)"""
-ayaak,imfut,,,,,,PS/ayaak; PS/ayaak; PS/ayaak,@R.pos.VERB@@D.mode.IMP@ayaak%<; @R.pos.VERB@@D.mode.IMP@ayaak%<; @R.pos.VERB@@D.mode.IMP@ayaak%<,3,"BNTC on Korp, Frantz (2017), Smith (2025) Appendix A",
-aak,fut,,yaak,yaak,,,PS/yaak; PS/yaak,@R.pos.VERB@@D.mode.IMP@aak%<; @R.pos.VERB@@D.mode.IMP@aak%<,2,Smith (2025),
-ii,pst,,,,,,PS/ii; PS/ii; PS/ii,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<; @R.pos.VERB@@D.mode.IMP@ii%<,3,Smith (2025),
-na,pst,,,,,,PS/na,@R.pos.VERB@@D.mode.IMP@na%<,1,Frantz (2017),Siksika only
-a,dur,,,,,,PS/a; PS/a; PS/a,a; a; a,3,"BNTC on Korp, Frantz (2017)",
-a',inch,,,,,,PS/a'; PS/a'; PS/a',a'; a'; a',3,"Smith (2025), BNTC on Korp, Frantz (2017)",
-akaa,prf,,,ikaa,,,PS/akaa; PS/akaa,akaa; akaa,2,"BNTC on Korp, Smith (2025)","~ Ikaa- cf. Smith Appendix A; note that this is glossed once as ""many"" in BNTC, resembling ""aka"""
-yaahs,enjoy,,,,,,PS/aahs; PS/yaahs; PS/yaahs; PS/yaahs,yaahs; yaahs; yaahs; yaahs,4,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge; Variety of glosses including ""pleasing, enjoy, kind"" Frantz 2017: like/enjoy/be pleased by Online dict: good, pleasing, to one's advantage"
-niit,mnr,original,,"aanist,iniit",,,PS/aanist; PS/niit,niit; niit,2,"BNTC on Korp, Frantz (2017), Smith (2025)","ambiguous; meaning 2 = original, genuine; also glossed as ""real"" in Olden Days on Korp"
-aapam,across_water,,,opam?,,,PS/aapam,aapam,1,"BNTC on Korp, Genee (2021-)","not labelled as affix; only see  gen.rt ""across water"""
-ahkiaap,homeward,,,,,,PS/ahkiaap; PS/ahkiaap; PS/ahkiaap,ahkiaap; ahkiaap; ahkiaap,3,"BNTC on Korp, Frantz (2017)","not labelled as affix; only see  gen.rt ""homeward"""
-aiist,to_location,,,aist,,,PS/aiist,aiist,1,Genee (2021-),
-aisskahs,always,,,,,,PS/aisskahs; PS/aisskahs; PS/aisskahs,aisskahs; aisskahs; aisskahs,3,"BNTC on Korp, Genee (2021-)",
-aka,many,old,,ika,,,PS/aka,aka,1,"BNTC on Korp, Frantz (2017)",ambiguous
-akka,voluminous,,,,,,PS/akkaw; PS/akkaw; PS/akkaw,akkaG; akkaG; akkaG,3,Genee(2021-),akka(w/y)
-akoksska,of_paramount_rank,,,,,,PS/akoksska; PS/akoksska; PS/akoksska,akoksska; akoksska; akoksska,3,Genee (2021-),
-ama,pitiful,,,,,,PS/ama; PS/ama; PS/ama,ama; ama; ama,3,"BNTC on Korp, Genee (2021-)","pitiful, pathetic (Frantz&Russel); iima-  = dialect variant"
-ano,ever,,,,,,PS/anow; PS/anow; PS/anow,anoG; anoG; anoG,3,Genee (2021-),ano(w/y); speaker variant:   ono(?)
-a'p,,,,,,,PS/a'p; PS/a'p; PS/a'p,a'p; a'p; a'p,3,,"ask alex/inge. glossed just as ""pref"" or ""pre"" in Frantz, but sometimes also ""about/around""; but then BNTC has ""PRF"" - is this a mistake from ""PREF""?"
-apoyi,brown,,,,,,PS/apoyi; PS/apoyi; PS/apoyi,apoyi; apoyi; apoyi,3,Genee (2021-),"not labelled as affix; Only see gen.rt ""brown"""
-atso't,from_all_sides,,,,,,PS/atso't; PS/atso't; PS/atso't,atso't; atso't; atso't,3,Genee (2021-),gen.rt
-iik,ints,,,,,,PS/iik; PS/iik; PS/iik,iik; iik; i2ik,3,"Smith (2025), BNTC on Korp","Frantz uses ""very"""
-iitsiksist,slow,,,,,,PS/iitsiksist; PS/iitsiksist; PS/iitsiksist,iitsiksist; iitsiksist; iitsiksist,3,"Frantz (2017), Genee (2021-)",
-kipp,might,,,,,,PS/ikipp,%^ICkipp,1,Genee (2021-),"ask alex/inge. Glossed as ""please""? In Frantz Cf. Frantz (2017) p. 122"
-ikkam,fast,if,,,,kam; kam,PS/ikkam; PS/ikkam; PS/ikkam,ikkam; ikkam; i2kkam,3,"BNTC on Korp, Frantz (2017), Genee (2021-)",ambiguous
-kam,might,,,,,ikkam,PS/ikkam,kam,1,Genee (2021-),
-iksisap,down,,,,,,PS/iksisap; PS/iksisap; PS/iksisap,iksisap; iksisap; i2ksisap,3,"BNTC on Korp, Genee (2021-)",
-ksist,finish,,iksist,"iksist,iksistt",,,PS/iksist,ksist,1,"BNTC on Korp, Frantz (2017), Genee (2021-)",variant in Frantz: iksistt
-i'nak,small,,,,,,PS/i'nak; PS/i'nak; PS/i'nak,i'nak; i'nak; i2'nak,3,"BNTC on Korp, Genee (2021-)",gen.rt
-piihk,in_front,,ipiihk,,,,PS/ipiihk,piihk,1,Genee (2021-),"""in front of, converging upon the path of someone or something moving"""
-pii,far,,ipii(w/y),,,,PS/ipiiw,piiG,1,"BNTC on Korp, Frantz (2017), Genee (2021-)","NOTE ambiguous with a vai form; not labelled as affix; only see vai ""enter"" and gen.rt ipii(y/w) ""far""; var. for ""enter"": IpiiM (Frantz)"
-istsa',at_last,,stsa',,,stsa'; stsa',PS/istsa'; PS/istsa'; PS/istsa',istsa'; istsa'; i2stsa',3,"BNTC on Korp, Genee (2021-)","ask alex/inge; dictionary: ""last or final time"""
-stsa',at_last,,istsa',,,istsa',PS/istsa',stsa',1,"BNTC on Korp, Genee (2021-)","ask alex/inge; dictionary: ""last or final time"""
-isttani,down_below,,,,,,PS/isttani; PS/isttani; PS/isttani,isttani; isttani; i2sttani,3,Genee (2021-),
-isttsikohpo,grimy,,,,,,PS/isttsikohpo; PS/isttsikohpo; PS/isttsikohpo,isttsikohpo; isttsikohpo; i2sttsikohpo,3,Genee (2021-),
-it,dct,,,,,,PS/it; PS/it; PS/it,it; it; it,3,"Smith (2025), BNTC on Korp",note Frantz uses then/there
-itam,only.if,then,,,,,PS/itam; PS/itam; PS/itam,itam; itam; itam,3,"Frantz (2017), Genee (2021-)","""only if"" in dictionary; ""then"" in Frantz - should this be ""iitam""?"
-itap,toward,,,,,,PS/itap; PS/itap; PS/itap,itap; itap; itap,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","or ""to"""
-i'tsin,everything,,,itsini,,,PS/i'tsin; PS/i'tsin; PS/i'tsin,i'tsin; i'tsin; i'tsin,3,"BNTC on Korp (for i'tsini), Genee (2021-)",todo: add i'tsini?
-kaak,just,,,ikak,,,PS/kaak,kaak,1,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance"""
-kaat,result,,,,,,PS/kaat; PS/kaat; PS/kaat,kaat; kaat; kaat,3,Genee (2021-),
-ksikk,white/clean,carefully?,,iksikk,,,PS/ksikk; PS/ksikk,ksikk; ksikk,2,"BNTC on Korp, Genee (2021-)","ask alex/inge: do all the definitions for iksikk also go for ksikk? If so, how to glossalso see ""iksikk"""
-maak,forthcoming,,,,,,PS/maak; PS/maak; PS/maak,maak; maak; maak,3,Genee (2021-),"""forthcoming, planned"""
-maohk,red,,,,,,PS/maohk,maohk,1,Genee (2021-),"not labelled as affix; Only see gen.rt ""red"""
-matoom,former/first,,,"otoom,iitoom",,,PS/matoom,matoom,1,Genee (2021-),
-matt,again,other,,"att,imatt",,imatt,PS/matt; PS/matt,matt; matt,2,BNTC on Korp; Genee (2021-),"in BNTC also glossed as 'other', 'also' Todo: does att need to be added to fst?"
-miistap,away,,,yiistap,,,PS/miistap,miistap,1,"Frantz (2017), Genee (2021-)",
-mi'k,red,,mi'ki,"mi'ki,i'k",,,PS/mi'k,mi'k,1,Genee (2021-),"mi'k(i): should ""mi'ki"" be added to fst"
-misam,long_time,,,isam,,,PS/misam,misam,1,"BNTC on Korp, Genee (2021-)",
-noohkatt,also,,,oohkatt,,,PS/noohkatt; PS/noohkatt,noohkatt; noohkatt,2,"BNTC on Korp, Genee (2021-)",
-ohkana,all,,,ohkan,,,PS/ohkana; PS/ohkana; PS/ohkana,ohkana; ohkana; ohkana,3,"BNTC on Korp, Frantz (2017), Genee (2021-)",
-ohkan,all,,,ohkana,,,PS/ohkan; PS/ohkan; PS/ohkan,ohkan; ohkan; ohkan,3,"BNTC on Korp, Frantz (2017), Genee (2021-)",
-ohko,have.for,,,,,,PS/ohko; PS/ohko; PS/ohko,ohko; ohko; ohko,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge - what does ""have for"" mean ? BNTC glosses include ""contrary"", ""hand.for"", ""have.for""; dictionary says ""have the wherewithal for"""
-ohkott,able,,,,,,PS/ohkott; PS/ohkott; PS/ohkott,ohkott; ohkott; ohkott,3,"BNTC on Korp, Frantz (2017), Genee (2021-)",
-ohpo,with,,ohpok,,,,PS/ohpo; PS/ohpo,ohpo; ohpo,2,,ask alex/inge. variant of ohpok?
-pok,with,,ohpok,,,,PS/ohpok,pok,1,,assuming variant of ohpok
-ohpok,with,small,,,,pok; pok,PS/ohpok; PS/ohpok,ohpok; ohpok,2,"BNTC on Korp, Frantz (2017), Genee (2021-)",note that accompinament suffix -m requires ohpok (cf. Frantz p.113)
-ohsohkat,rear_of_group,,,,,,PS/ohsohkat; PS/ohsohkat; PS/ohsohkat,ohsohkat; ohsohkat; ohsohkat,3,Genee (2021-),
-iiht,ins,,,"omoht, oht",,,PS/oht,iiht,1,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp; frantz uses 'means/source'
-iimaa,yet,,,,,,PS/omaa,iimaa,1,Genee (2021-),
-omahk,big/old,,,,,,PS/omahk; PS/omahk; PS/omahk,omahk; omahk; omahk,3,"BNTC on Korp, Frantz (2017), Genee (2021-)",can combine glosses if hard to disambiguate
-omia'nist,various,,,,,,PS/omia'nist; PS/omia'nist; PS/omia'nist,omia'nist; omia'nist; omia'nist,3,"BNTC on Korp, Genee (2021-)","""various, different, miscellaneous"""
-oohsi,by_the_wall,,,ohsi,,,PS/oohsi,oohsi,1,Genee (2021-),"not labelled as a prefix: gen.rt ""by the wall""; note similarity to -ohsi suffix"
-oomok,crooked,turn,,,,,PS/oomok; PS/oomok; PS/oomok,oomok; oomok; oomok,3,Genee (2021-),"""crooked, twisted, turn"""
-o't,near,,,,,,PS/o't; PS/o't; PS/o't,o't; o't; o't,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","""near, by speaker's location"""
-otam,later,important,,,,,PS/otam; PS/otam; PS/otam,otam; otam; otam,3,Genee (2021-),"note ""later"" categorized as affix, ""important"" as stem todo: should important be removed here?"
-piitsiyoohk,as_soon_as,,,ipiitsiyoohk,,,PS/piitsiyoohk; PS/piitsiyoohk,piitsiyoohk; piitsiyoohk,2,Genee (2021-),"""when, as soon as"""
-poohsap,towards,,,ipoohsap,,,PS/poohsap,poohsap,1,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge: gloss as ""toward"" as in bntc? Dict: ""toward speaker"""
-sa,out,,,,,,PS/sa; PS/sa; PS/sa,sa; sa; sa,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","""outside"" in Frantz; ""out,away"" in dictionary; note once in bntc ""sa(w/y)""- NEG is segmented as ""sa"""
-sik,black,,,,,,PS/sik; PS/sik; PS/sik,sik; sik; sik,3,"BNTC on Korp, Genee (2021-)","not labelled as affix; only see gen.rt ""black, dark"""
-sikotahko,brown,,,,,,PS/sikotahko; PS/sikotahko; PS/sikotahko,sikotahko; sikotahko; sikotahko,3,Genee (2021-),"not labelled as affix; Only see gen.rt ""brown"""
-sistsik,tired,,,isistsik,,,PS/sistsik; PS/sistsik,sistsik; sistsik,2,Genee (2021-),"gen.rt ""tired, exhausted""; note also can take various verb forms"
-sotam,just,,,"stam,sootam",,,PS/sotam; PS/sotam; PS/sotam,sotam; sotam; sotam,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","sootam missing !! Note: hard to gloss; also ""unqualifiedly, genuinely, so, next"""
-issk,back,,,ssk,,,PS/ssk,issk,1,"BNTC on Korp, Genee (2021-)","""back, behind"""
-issp,up/high,,,ssp,,,PS/ssp,issp,1,"BNTC on Korp, Genee (2021-)","note sometimes glossed in BNTC as upward, high; also note ""spooht - up"" in Frantz"
-isstsaap,bright,,,sstsaap,,,PS/sstsaap,isstsaap,1,Genee (2021-),gen.rt
-isstsim,reluctant,,,sstsim,,,PS/sstsim,isstsim,1,Genee (2021-),"gen.rt; note ambiguous with vta sstsim ""throw"""
-isstsina',first_must,,,sstsina',,,PS/sstsina',isstsina',1,"BNTC on Korp, Genee (2021-)",
-stam,just,,,sotam,,,PS/stam; PS/stam; PS/stam,stam; stam; stam,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","Note: hard to gloss; also ""unqualifiedly, genuinely, so, next"""
-imaat,neg,,,maat,,maat,PS/maat,@R.mode.IND@@P.neg.NEG@%^SPimaat%<,1,"Smith (2025), Genee (2021-)",
-imaataommita'p,possible,,,maataommita'p,,maataommita'p,PS/maataommita'p,@R.mode.IND@@P.neg.NEG@%^SPimaataommita'p%<,1,Genee (2021-),assuming allomorph of maataommita'p
-ikata',neg,,,kata',,kata',PS/kata',@P.neg.NEG@%^SPikata'%<,1,"Frantz (2017), Genee (2021-)",assuming allomorph of kata'
-yahs,,,,,,yaahs; yaahs,PS/aahs; PS/aahs,yahs; yahs,2,,?
-aanist,mnr,,,"niit,anist",,niit,PS/aanist,%^SPaanist,1,"BNTC on Korp, Frantz (2017), Smith (2025), Genee (2021-)",
-opam,across,,,aapam?,,aapam; aapam,PS/aapam; PS/aapam,opam; opam,2,Genee (2021-),"ask alex/inge if allomorph of aapam. Dict: ""across from one side to the opposite side, over, or through, usually a body of water"""
-aist,to_location  ,,,aiist,,aiist; aiist,PS/aiist; PS/aiist,aist; aist,2,"BNTC on Korp, Genee (2021-)","ask alex/inge: ""here"" or ""to_location""? note BNTC glosses once as ""here""; dictionary has ""to location""; note alt form in BNTC ""waist"" glossed as ""near"""
-ika,many,old,,aka,,aka; aka,PS/aka; PS/aka,%^SPika; i2ka,2,"BNTC on Korp, Frantz (2017)",missing aaka !! (unless in other lexc); allomorphy assumed from lexc structure
-ikipp,briefly,,,,,kipp; kipp,PS/ikipp; PS/ikipp,%^ICikipp; %^ICi2kipp,2,Genee (2021-),
-iksist,finish,,,"ksist,iksistt",,ksist; ksist,PS/iksist; PS/iksist,iksist; i2ksist,2,"BNTC on Korp, Frantz (2017), Genee (2021-)",varant in Frantz: iksistt
-ipiihk,in.front,,,piihk,,piihk; piihk,PS/ipiihk; PS/ipiihk,ipiihk; i2piihk,2,Genee (2021-),"""in front of, converging upon the path of someone or something moving""; gen.rt"
-ipii,far,,ipii(w/y),pii,,pii; pii,PS/ipiiw; PS/ipiiw,ipiiG; i2piiG,2,"BNTC on Korp, Frantz (2017), Genee (2021-)","NOTE ambiguous with a vai form; not labelled as affix; only see vai ""enter"" and gen.rt ipii(y/w) ""far""; var. for ""enter"": IpiiM (Frantz)"
-ikaak,just,,kaak,,,kaak,PS/kaak,%^SPi2kaak,1,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance""; underlying assumed from lexc"
-omaohk,,,maohk,,,maohk; maohk,PS/maohk; PS/maohk,omaohk; omaohk,2,,?
-otoom,former/first,,,"matoom,iitoom",,matoom; matoom,PS/matoom; PS/matoom,otoom; otoom,2,Genee (2021-),todo: iitoom missing from fst
-imatt,again/other,,,"matt,att",,matt,PS/matt,%^SPimatt,1,BNTC on Korp; Genee (2021-),"in BNTC also glossed as 'other', 'also' Todo: does att need to be added to fst?; todo: can glosses be unified?"
-yiistap,away,,,miistap,,miistap; miistap,PS/miistap; PS/miistap,yiistap; yiistap,2,"BNTC on Korp, Frantz (2017), Genee (2021-)",
-i'k,red,,mi'ki,"mi'ki,mi'k",,mi'k; mi'k,PS/mi'k; PS/mi'k,i'k; i2'k,2,,assumed underlying from lexc
-isam,long_time,,,misam,,misam; misam,PS/misam; PS/misam,isam; isam,2,"BNTC on Korp, Genee (2021-)",
-iniit,,,,niit,,niit,PS/niit,%^SPiniit,1,,ask alex/inge - unclear which niit this is an allomorph of - or both?
-iit,,,,niit,,niit; iniit; niit; iniit,PS/niit; PS/niit,iit; i2it,2,,ask alex/inge - unclear which niit this is an allomorph of - or both?
-omoht,ins,,," oht,iiht",,iiht,PS/oht,%^SPomoht,1,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp; frantz uses 'means/source'
-omaa,yet,continuously,,oma,,iimaa; iimaa,PS/omaa; PS/omaa,omaa; omaa,2,"BNTC on Korp, Genee (2021-)","todo: is ""yet"" reading only when combined w negation"
-ohsi,by_the_wall,,,oohsi,,oohsi; oohsi,PS/oohsi; PS/oohsi,ohsi; ohsi,2,Genee (2021-),"not labelled as a prefix: gen.rt ""by the wall""; note similarity to -ohsi suffix"
-ipoohsap,towards,,,poohsap,,poohsap; poohsap,PS/poohsap; PS/poohsap,ipoohsap; i2poohsap,2,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge: gloss as ""toward"" as in bntc? Dict: ""toward speaker"""
-ssk,back,,,issk,,issk; issk,PS/ssk; PS/ssk,ssk; ssk,2,"BNTC on Korp, Genee (2021-)","""back, behind"""
-ssp,up/high,,,issp,,issp; issp,PS/ssp; PS/ssp,ssp; ssp,2,"BNTC on Korp, Genee (2021-)","note sometimes glossed in BNTC as upward, high; also note ""spooht - up"" in Frantz"
-sstsaap,bright,,,isstsaap,,isstsaap; isstsaap,PS/sstsaap; PS/sstsaap,sstsaap; sstsaap,2,Genee (2021-),gen.rt
-sstsim,reluctant,,,isstsim,,isstsim; isstsim,PS/sstsim; PS/sstsim,sstsim; sstsim,2,Genee (2021-),"gen.rt; note ambiguous with vta sstsim ""throw"""
-sstsina',first_must,,,isstsina',,isstsina'; isstsina',PS/sstsina'; PS/sstsina',sstsina'; sstsina',2,"BNTC on Korp, Genee (2021-)",
-yaak,fut,,aak,,,aak,PS/yaak,@R.pos.VERB@@D.mode.IMP@yaak%<,1,Smith (2025),
-ikaa,prf,,,akaa,,,PS/ikaa,%^SPikaa,1,"BNTC on Korp, Smith (2025)","~ akaa- cf. Smith Appendix A; note that this is glossed once as ""many"" in BNTC, resembling ""aka"""
-anist,mnr,,,"niit,aanist",,niit; aanist,PS/aanist,anist,1,BNTC on Korp,
-ikak,just,,,kaak,,kaak; ikaak,PS/kaak,i2kak,1,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance"" note often ""even"" in bntc"
-iksikk,white/clean,carefully?,,ksikk,,ksikk,PS/ksikk,i2ksikk,1,"BNTC on Korp, Genee (2021-)","ask alex/inge: do all the definitions for iksikk also go for ksikk? If so, how to glossalso see ""iksikk"""
-oohkatt,also,,,noohkatt,,noohkatt,PS/noohkatt,oohkatt,1,"BNTC on Korp, Genee (2021-)",
-oht,ins,,,"omoht, iiht",,iiht; omoht,PS/oht,oht,1,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp - e.g. 'along'; frantz uses 'means/source'
-ipiitsiyoohk,as_soon_as,,,piitsiyoohk,,piitsiyoohk,PS/piitsiyoohk,i2piitsiyoohk,1,Genee (2021-),"""when, as soon as"""
-isistsik,tired,,,sistsik,,sistsik,PS/sistsik,i2sistsik,1,Genee (2021-),"gen.rt ""tired, exhausted""; note also can take various verb forms"
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,todo: check underlying/surface alternations in lexc code
+morpheme,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,fst tag,original morpheme,lexicon+continuation,continuation,count,,,,,,
+nit,1,,,,,,BNTC on Korp,,,,@P.person.NI@nit%<,BASIC_IND_PREFIXES+PERS; BASIC_CNJ_PREFIXES+PERS; BASIC_IRR_PREFIXES+PERS; NOUN_INDEP_PREFIXES+PERS; NOUN_DEP_PREFIXES+DEP_STEMS,PERS; DEP_STEMS,5,,,,,,
+kit,2,,,,,,BNTC on Korp,,,,@P.person.KI@kit%<,BASIC_IND_PREFIXES+PERS; BASIC_CNJ_PREFIXES+PERS; BASIC_IRR_PREFIXES+PERS; NOUN_INDEP_PREFIXES+PERS; NOUN_DEP_PREFIXES+DEP_STEMS,PERS; DEP_STEMS,5,,,,,,
+ot,3,collective,,,,,"BNTC on Korp; for ""collective"" see Olden Days ",ambiguous; add 4?,,,@P.person.OT@ot%<,BASIC_IND_PREFIXES+PERS; BASIC_CNJ_PREFIXES+PERS; NOUN_INDEP_PREFIXES+PERS; NOUN_DEP_PREFIXES+DEP_STEMS,PERS; DEP_STEMS,4,,,,,,
+maat,neg,,,,imaat,,BNTC on Korp,,,PS/maat,@R.mode.IND@@P.neg.NEG@maat%<,INIT_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+miin,neg,,,,piin,,BNTC on Korp,"ambiguous with ""berry""; only used in imperatives",,PS/miin,@R.mode.IMP@@P.neg.NEG@miin%<,INIT_PRESTEMS+PRESTEMS,PRESTEMS,1,,,,,,
+piin,neg,,,,miin,,"Frantz (2017), Genee (2021-)",only used in imperatives,,PS/piin,@R.mode.IMP@@P.neg.NEG@piin%<,INIT_PRESTEMS+PRESTEMS,PRESTEMS,1,,,,,,
+maataommita'p,possible,,,,imaataommita'p,,Genee (2021-),"ask alex/inge (""not out of the question"" or ""possible""); note that fst uses neg flag diacritic",,PS/maataommita'p,@R.mode.IND@@P.neg.NEG@maataommita'p%<,INIT_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+kata',neg,,,,ikata',,"Frantz (2017), Genee (2021-)",ask alex/inge about dictionary def - interr??,,PS/kata',@P.neg.NEG@kata'%<,INIT_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+aahk,might,,,,,,"BNTC on Korp, Frantz (2017)","Q: ""might, non-factive"" - better to gloss as non-factive ?",,PS/aahk,@P.neg.NEG@aahk%<; @P.neg.NEG@%^SPaahk%<,INIT_PRESTEMS+TENSE_PREFIXES; PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,2,,,,,,
+aahksaw,might-neg,,,,,,"BNTC on Korp, Frantz (2017)",NOTE: chunked,,PS/aahksaw,@P.neg.NEG@aahksaw%<; @P.neg.NEG@%^SPaahksaw%<,INIT_PRESTEMS+TENSE_PREFIXES; PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,2,,,,,,
+aahksikkam,might/might-fast?,,,,,,"Genee (2021-), BNTC on Korp","ask alex/inge - bntc says might-fast, online dict says might",,PS/aahksikkam,@P.neg.NEG@aahksikkam%<; @P.neg.NEG@%^SPaahksikkam%<,INIT_PRESTEMS+TENSE_PREFIXES; PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,2,,,,,,
+aahksta',,,,,,,,?,,PS/aahksta',@P.neg.NEG@aahksta'%<; @P.neg.NEG@%^SPaahksta'%<,INIT_PRESTEMS+TENSE_PREFIXES; PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,2,,,,,,
+aaksta',fut_interr,,,,,,Genee (2021-),"Q: - should I chunk segmentation & gloss into yaak-sta'? Also not sure on glossing standard - ""interrogative prefix (future)""",,PS/aaksta',@P.neg.NEG@aaksta'%<; @P.neg.NEG@%^SPaaksta'%<,INIT_PRESTEMS+TENSE_PREFIXES; PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,2,,,,,,
+ayaak,imfut,,,,,,"BNTC on Korp, Frantz (2017), Smith (2025) Appendix A",,,PS/ayaak,@R.pos.VERB@@D.mode.IMP@ayaak%<,INIT_PRESTEMS+PRESTEMS; PERS_PRESTEMS+PRESTEMS; TENSE_PREFIXES+PRESTEMS,PRESTEMS,3,,,,,,
+aak,fut,,,yaak,yaak,,Smith (2025),,,PS/yaak,@R.pos.VERB@@D.mode.IMP@aak%<,INIT_PRESTEMS+PRESTEMS; PERS_PRESTEMS+PRESTEMS,PRESTEMS,2,,,,,,
+ii,pst,,,,,,Smith (2025),,,PS/ii,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<,INIT_PRESTEMS+PRESTEMS; PERS_PRESTEMS+PRESTEMS; TENSE_PREFIXES+PRESTEMS,PRESTEMS,3,,,,,,
+na,pst,,,,,,Frantz (2017),Siksika only,,PS/na,@R.pos.VERB@@D.mode.IMP@na%<,INIT_PRESTEMS+PRESTEMS,PRESTEMS,1,,,,,,
+a,dur,,,,,,"BNTC on Korp, Frantz (2017)",,,PS/a,a,INIT_PRESTEMS+PSBOUND1; PERS_PRESTEMS+PSBOUND1; PSSET1+PSBOUND1,PSBOUND1,3,,,,,,
+a',inch,,,,,,"Smith (2025), BNTC on Korp, Frantz (2017)",,,PS/a',a',INIT_PRESTEMS+PSBOUND1; PERS_PRESTEMS+PSBOUND1; PSSET1+PSBOUND1,PSBOUND1,3,,,,,,
+akaa,prf,,,,ikaa,,"BNTC on Korp, Smith (2025)","~ Ikaa- cf. Smith Appendix A; note that this is glossed once as ""many"" in BNTC, resembling ""aka""",,PS/akaa,akaa,INIT_PRESTEMS+PSBOUND1; PERS_PRESTEMS+PSBOUND1,PSBOUND1,2,,,,,,
+yaahs,enjoy,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge; Variety of glosses including ""pleasing, enjoy, kind"" Frantz 2017: like/enjoy/be pleased by Online dict: good, pleasing, to one's advantage",,PS/aahs; PS/yaahs,yaahs,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,4,,,,,,
+niit,mnr,genuine,,,"aanist,iniit",,"BNTC on Korp, Frantz (2017), Smith (2025)","ambiguous; meaning 2 = original, genuine; also glossed as ""real"" in Olden Days on Korp",,PS/aanist; PS/niit,niit,INIT_PRESTEMS+PSBOUND2,PSBOUND2,2,,,,,,
+aapam,across_water,,,,opam?,,"BNTC on Korp, Genee (2021-)","not labelled as affix; only see  gen.rt ""across water""",,PS/aapam,aapam,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+ahkiaap,homeward,,,,,,"BNTC on Korp, Frantz (2017)","not labelled as affix; only see  gen.rt ""homeward""",,PS/ahkiaap,ahkiaap,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+aiist,to_location,,,,aist,,Genee (2021-),,,PS/aiist,aiist,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+aisskahs,always,,,,,,"BNTC on Korp, Genee (2021-)",,,PS/aisskahs,aisskahs,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+aka,many,old,,,ika,,"BNTC on Korp, Frantz (2017)",ambiguous,,PS/aka,aka,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+akka,voluminous,,,,,,Genee(2021-),akka(w/y),,PS/akkaw,akkaG,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+akoksska,of_paramount_rank,,,,,,Genee (2021-),,,PS/akoksska,akoksska,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ama,pitiful,,,,,,"BNTC on Korp, Genee (2021-)","pitiful, pathetic (Frantz&Russel); iima-  = dialect variant",,PS/ama,ama,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ano,ever,,,,,,Genee (2021-),ano(w/y); speaker variant:   ono(?),,PS/anow,anoG,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+a'p,,,,,,,,"ask alex/inge. glossed just as ""pref"" or ""pre"" in Frantz, but sometimes also ""about/around""; but then BNTC has ""PRF"" - is this a mistake from ""PREF""?",,PS/a'p,a'p,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+apoyi,brown,,,,,,Genee (2021-),"not labelled as affix; Only see gen.rt ""brown""",,PS/apoyi,apoyi,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+atso't,from_all_sides,,,,,,Genee (2021-),gen.rt,,PS/atso't,atso't,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+iik,ints,,,,,,"Smith (2025), BNTC on Korp","Frantz uses ""very""",,PS/iik,iik; i2ik,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+iitsiksist,slow,,,,,,"Frantz (2017), Genee (2021-)",,,PS/iitsiksist,iitsiksist,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+kipp,might,,,,,,"Frantz (2017), Genee (2021-)","ask alex/inge. Glossed as ""please""? In Frantz Cf. Frantz (2017) p. 122",,PS/ikipp,%^ICkipp,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+ikkam,fast,if,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)",ambiguous,kam,PS/ikkam,ikkam; i2kkam,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+kam,might,,,,,,Genee (2021-),,ikkam,PS/ikkam,kam,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+iksisap,down,,,,,,"BNTC on Korp, Genee (2021-)",,,PS/iksisap,iksisap; i2ksisap,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ksist,finish,,,iksist,"iksist,iksistt",,"BNTC on Korp, Frantz (2017), Genee (2021-)",variant in Frantz: iksistt,,PS/iksist,ksist,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+i'nak,small,,,,,,"BNTC on Korp, Genee (2021-)",gen.rt,,PS/i'nak,i'nak; i2'nak,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+piihk,in_front,,,,ipiihk,,Genee (2021-),"""in front of, converging upon the path of someone or something moving""",,PS/ipiihk,piihk,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+pii,far,,,ipii(w/y),,,"BNTC on Korp, Frantz (2017), Genee (2021-)","NOTE ambiguous with a vai form; not labelled as affix; only see vai ""enter"" and gen.rt ipii(y/w) ""far""; var. for ""enter"": IpiiM (Frantz)",,PS/ipiiw,piiG,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+istsa',at_last,,,,stsa',,"BNTC on Korp, Genee (2021-)","ask alex/inge; dictionary: ""last or final time""",stsa',PS/istsa',istsa'; i2stsa',INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+stsa',at_last,,,,istsa',,"BNTC on Korp, Genee (2021-)","ask alex/inge; dictionary: ""last or final time""",istsa',PS/istsa',stsa',INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+isttani,down_below,,,,,,Genee (2021-),,,PS/isttani,isttani; i2sttani,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+isttsikohpo,grimy,,,,,,Genee (2021-),,,PS/isttsikohpo,isttsikohpo; i2sttsikohpo,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+it,dct,,,,,,"Smith (2025), BNTC on Korp",note Frantz uses then/there,,PS/it,it,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+itam,only.if,then,,,,,"Frantz (2017), Genee (2021-)","""only if"" in dictionary; ""then"" in Frantz - should this be ""iitam""?",,PS/itam,itam,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+itap,toward,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)","or ""to""",,PS/itap,itap,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+i'tsin,everything,,,,itsini,,"BNTC on Korp (for i'tsini), Genee (2021-)",todo: add i'tsini?,,PS/i'tsin,i'tsin,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+kaak,just,,,,ikak,,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance""",,PS/kaak,kaak,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+kaat,result,,,,,,Genee (2021-),,,PS/kaat,kaat,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ksikk,white/clean,carefully?,,,iksikk,,"BNTC on Korp, Genee (2021-)","ask alex/inge: do all the definitions for iksikk also go for ksikk? If so, how to gloss? also see ""iksikk""",,PS/ksikk,ksikk,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2,PSBOUND2,2,,,,,,
+maak,forthcoming,,,,,,Genee (2021-),"""forthcoming, planned""",,PS/maak,maak,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+maohk,red,,,,,,Genee (2021-),"not labelled as affix; Only see gen.rt ""red""",,PS/maohk,maohk,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+matoom,former/first,,,,"otoom,iitoom",,Genee (2021-),,,PS/matoom,matoom,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+matt,again,other,,,"att,imatt",,BNTC on Korp; Genee (2021-),"in BNTC also glossed as 'other', 'also' Todo: does att need to be added to fst?",imatt,PS/matt,matt,INIT_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+miistap,away,,,,yiistap,,"Frantz (2017), Genee (2021-)",,,PS/miistap,miistap,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+mi'k,red,,,mi'ki,"mi'ki,i'k",,Genee (2021-),"mi'k(i): should ""mi'ki"" be added to fst",,PS/mi'k,mi'k,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+misam,long_time,,,,isam,,"BNTC on Korp, Genee (2021-)",,,PS/misam,misam,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+noohkatt,also,,,,oohkatt,,"BNTC on Korp, Genee (2021-)",,,PS/noohkatt,noohkatt,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2,PSBOUND2,2,,,,,,
+ohkana,all,,,,ohkan,,"BNTC on Korp, Frantz (2017), Genee (2021-)",,,PS/ohkana,ohkana,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ohkan,all,,,,ohkana,,"BNTC on Korp, Frantz (2017), Genee (2021-)",,,PS/ohkan,ohkan,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ohko,have.for,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge - what does ""have for"" mean ? BNTC glosses include ""contrary"", ""hand.for"", ""have.for""; dictionary says ""have the wherewithal for""",,PS/ohko,ohko,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ohkott,able,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)",,,PS/ohkott,ohkott,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+ohpo,greasy,,,,,,Genee (2021-),"assuming this is the gen.rt ""greasy, oily""",,PS/ohpo,ohpo,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+pok,with,,,ohpok,ohpok,,,assuming variant of ohpok,,PS/ohpok,pok,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+ohpok,with,small,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)",note that accompinament suffix -m requires ohpok (cf. Frantz p.113),pok,PS/ohpok,ohpok,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ohsohkat,rear_of_group,,,,,,Genee (2021-),,,PS/ohsohkat,ohsohkat,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+iiht,ins,,,,"omoht, oht",,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp; frantz uses 'means/source',,PS/oht,iiht,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+iimaa,yet,,,,,,Genee (2021-),,,PS/omaa,iimaa,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+omahk,big/old,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)",can combine glosses if hard to disambiguate,,PS/omahk,omahk,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+omia'nist,various,,,,,,"BNTC on Korp, Genee (2021-)","""various, different, miscellaneous""",,PS/omia'nist,omia'nist,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+oohsi,by_the_wall,,,,ohsi,,Genee (2021-),"not labelled as a prefix: gen.rt ""by the wall""; note similarity to -ohsi suffix",,PS/oohsi,oohsi,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+oomok,crooked,turn,,,,,Genee (2021-),"""crooked, twisted, turn""",,PS/oomok,oomok,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+o't,near,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)","""near, by speaker's location""",,PS/o't,o't,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+otam,later,important,,,,,Genee (2021-),"note ""later"" categorized as affix, ""important"" as stem todo: should important be removed here?",,PS/otam,otam,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+piitsiyoohk,as_soon_as,,,,ipiitsiyoohk,,Genee (2021-),"""when, as soon as""",,PS/piitsiyoohk,piitsiyoohk,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2,PSBOUND2,2,,,,,,
+poohsap,towards,,,,ipoohsap,,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge: gloss as ""toward"" as in bntc? Dict: ""toward speaker""",,PS/poohsap,poohsap,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+sa,out,,,,,,"BNTC on Korp, Frantz (2017), Genee (2021-)","""outside"" in Frantz; ""out,away"" in dictionary; note once in bntc ""sa(w/y)""- NEG is segmented as ""sa""",,PS/sa,sa,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+sik,black,,,,,,"BNTC on Korp, Genee (2021-)","not labelled as affix; only see gen.rt ""black, dark""",,PS/sik,sik,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+sikotahko,brown,,,,,,Genee (2021-),"not labelled as affix; Only see gen.rt ""brown""",,PS/sikotahko,sikotahko,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+sistsik,tired,,,,isistsik,,Genee (2021-),"gen.rt ""tired, exhausted""; note also can take various verb forms",,PS/sistsik,sistsik,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2,PSBOUND2,2,,,,,,
+sotam,just,,,,"stam,sootam",,"BNTC on Korp, Frantz (2017), Genee (2021-)","sootam missing !! Note: hard to gloss; also ""unqualifiedly, genuinely, so, next""",,PS/sotam,sotam,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+issk,back,,,,ssk,,"BNTC on Korp, Genee (2021-)","""back, behind""",,PS/ssk,issk,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+issp,up/high,,,,ssp,,"BNTC on Korp, Genee (2021-)","note sometimes glossed in BNTC as upward, high; also note ""spooht - up"" in Frantz",,PS/ssp,issp,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+isstsaap,bright,,,,sstsaap,,Genee (2021-),gen.rt,,PS/sstsaap,isstsaap,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+isstsim,reluctant,,,,sstsim,,Genee (2021-),"gen.rt; note ambiguous with vta sstsim ""throw""",,PS/sstsim,isstsim,INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+isstsina',first_must,,,,sstsina',,"BNTC on Korp, Genee (2021-)",,,PS/sstsina',isstsina',INIT_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+stam,just,,,,sotam,,"BNTC on Korp, Frantz (2017), Genee (2021-)","Note: hard to gloss; also ""unqualifiedly, genuinely, so, next""",,PS/stam,stam,INIT_PRESTEMS+PSBOUND2; PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,3,,,,,,
+imaat,neg,,,,maat,,"Smith (2025), Genee (2021-)",,maat,PS/maat,@R.mode.IND@@P.neg.NEG@%^SPimaat%<,PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+imaataommita'p,possible,,,,maataommita'p,,Genee (2021-),assuming allomorph of maataommita'p,maataommita'p,PS/maataommita'p,@R.mode.IND@@P.neg.NEG@%^SPimaataommita'p%<,PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+ikata',neg,,,,kata',,"Frantz (2017), Genee (2021-)",assuming allomorph of kata',kata',PS/kata',@P.neg.NEG@%^SPikata'%<,PERS_PRESTEMS+TENSE_PREFIXES,TENSE_PREFIXES,1,,,,,,
+yahs,,,,,,,,?,yaahs,PS/aahs,yahs,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+aanist,mnr,,,,"niit,anist",,"BNTC on Korp, Frantz (2017), Smith (2025), Genee (2021-)",,niit,PS/aanist,%^SPaanist,PERS_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+opam,across,,,,aapam?,,Genee (2021-),"ask alex/inge if allomorph of aapam. Dict: ""across from one side to the opposite side, over, or through, usually a body of water""",aapam,PS/aapam,opam,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+aist,to_location  ,,,,aiist,,"BNTC on Korp, Genee (2021-)","ask alex/inge: ""here"" or ""to_location""? note BNTC glosses once as ""here""; dictionary has ""to location""; note alt form in BNTC ""waist"" glossed as ""near""",aiist,PS/aiist,aist,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ika,many,old,,,aka,,"BNTC on Korp, Frantz (2017)",missing aaka !! (unless in other lexc); allomorphy assumed from lexc structure,aka,PS/aka,%^SPika; i2ka,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ikipp,briefly,,,,,,Genee (2021-),,kipp,PS/ikipp,%^ICikipp; %^ICi2kipp,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+iksist,finish,,,,"ksist,iksistt",,"BNTC on Korp, Frantz (2017), Genee (2021-)",varant in Frantz: iksistt,ksist,PS/iksist,iksist; i2ksist,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ipiihk,in.front,,,,piihk,,Genee (2021-),"""in front of, converging upon the path of someone or something moving""; gen.rt",piihk,PS/ipiihk,ipiihk; i2piihk,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ipii,far,,,ipii(w/y),pii,,"BNTC on Korp, Frantz (2017), Genee (2021-)","NOTE ambiguous with a vai form; not labelled as affix; only see vai ""enter"" and gen.rt ipii(y/w) ""far""; var. for ""enter"": IpiiM (Frantz)",pii,PS/ipiiw,ipiiG; i2piiG,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ikaak,just,,,kaak,kaak,,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance""; underlying assumed from lexc",kaak,PS/kaak,%^SPi2kaak,PERS_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+omaohk,,,,maohk,maohk,,,?,maohk,PS/maohk,omaohk,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+otoom,former/first,,,,"matoom,iitoom",,Genee (2021-),todo: iitoom missing from fst,matoom,PS/matoom,otoom,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+imatt,again (v) ,other (n),,,"matt,att",,BNTC on Korp; Genee (2021-),"in BNTC also glossed as 'other', 'also' Todo: does att need to be added to fst?; todo: can glosses be unified?",matt,PS/matt,%^SPimatt,PERS_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+yiistap,away,,,,miistap,,"BNTC on Korp, Frantz (2017), Genee (2021-)",,miistap,PS/miistap,yiistap,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+i'k,red,,,mi'ki,"mi'ki,mi'k",,,assumed underlying from lexc,mi'k,PS/mi'k,i'k; i2'k,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+isam,long_time,,,,misam,,"BNTC on Korp, Genee (2021-)",,misam,PS/misam,isam,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+iniit,,,,,niit,,,ask alex/inge - unclear which niit this is an allomorph of - or both?,niit,PS/niit,%^SPiniit,PERS_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+iit,,,,,niit,,,ask alex/inge - unclear which niit this is an allomorph of - or both?,niit; iniit,PS/niit,iit; i2it,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+omoht,ins,,,," oht,iiht",,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp; frantz uses 'means/source',iiht,PS/oht,%^SPomoht,PERS_PRESTEMS+PSBOUND2,PSBOUND2,1,,,,,,
+omaa,yet,continuously,,,oma,,"BNTC on Korp, Genee (2021-)","todo: is ""yet"" reading only when combined w negation",iimaa,PS/omaa,omaa,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ohsi,by_the_wall,,,,oohsi,,Genee (2021-),"not labelled as a prefix: gen.rt ""by the wall""; note similarity to -ohsi suffix",oohsi,PS/oohsi,ohsi,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ipoohsap,towards,,,,poohsap,,"BNTC on Korp, Frantz (2017), Genee (2021-)","ask alex/inge: gloss as ""toward"" as in bntc? Dict: ""toward speaker""",poohsap,PS/poohsap,ipoohsap; i2poohsap,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ssk,back,,,,issk,,"BNTC on Korp, Genee (2021-)","""back, behind""",issk,PS/ssk,ssk,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+ssp,up/high,,,,issp,,"BNTC on Korp, Genee (2021-)","note sometimes glossed in BNTC as upward, high; also note ""spooht - up"" in Frantz",issp,PS/ssp,ssp,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+sstsaap,bright,,,,isstsaap,,Genee (2021-),gen.rt,isstsaap,PS/sstsaap,sstsaap,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+sstsim,reluctant,,,,isstsim,,Genee (2021-),"gen.rt; note ambiguous with vta sstsim ""throw""",isstsim,PS/sstsim,sstsim,PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+sstsina',first_must,,,,isstsina',,"BNTC on Korp, Genee (2021-)",,isstsina',PS/sstsina',sstsina',PERS_PRESTEMS+PSBOUND2; PSSET2+PSBOUND2,PSBOUND2,2,,,,,,
+yaak,fut,,,,aak,,Smith (2025),,aak,PS/yaak,@R.pos.VERB@@D.mode.IMP@yaak%<,TENSE_PREFIXES+PRESTEMS,PRESTEMS,1,,,,,,
+ikaa,prf,,,,akaa,,"BNTC on Korp, Smith (2025)","~ akaa- cf. Smith Appendix A; note that this is glossed once as ""many"" in BNTC, resembling ""aka""",,PS/ikaa,%^SPikaa,PSSET1+PSBOUND1,PSBOUND1,1,,,,,,
+anist,mnr,,,,"niit,aanist",,BNTC on Korp,,niit; aanist,PS/aanist,anist,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+ikak,just,,,,kaak,,"BNTC on Korp, Genee (2021-)","""just, only, even, merely, of no great importance"" note often ""even"" in bntc",kaak; ikaak,PS/kaak,i2kak,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+iksikk,white/clean,carefully?,,,ksikk,,"BNTC on Korp, Genee (2021-)","ask alex/inge: do all the definitions for iksikk also go for ksikk? If so, how to glossalso see ""iksikk""",ksikk,PS/ksikk,i2ksikk,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+oohkatt,also,,,,noohkatt,,"BNTC on Korp, Genee (2021-)",,noohkatt,PS/noohkatt,oohkatt,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+oht,ins,,,,"omoht, iiht",,"Smith (2025), BNTC on Korp, Frantz (2017)",note some variation in gloss on Korp - e.g. 'along'; frantz uses 'means/source',iiht; omoht,PS/oht,oht,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+ipiitsiyoohk,as_soon_as,,,,piitsiyoohk,,Genee (2021-),"""when, as soon as""",piitsiyoohk,PS/piitsiyoohk,i2piitsiyoohk,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,
+isistsik,tired,,,,sistsik,,Genee (2021-),"gen.rt ""tired, exhausted""; note also can take various verb forms",sistsik,PS/sistsik,i2sistsik,PSSET2+PSBOUND2,PSBOUND2,1,,,,,,todo: check underlying/surface alternations in lexc code
