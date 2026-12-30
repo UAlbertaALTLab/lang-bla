@@ -1,10 +1,13 @@
-morpheme,gloss1,gloss2,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,lexicon+continuation,continuation,count,source,notes
-im,poss,,,,,,,@D.person.NULL@%>im,IM+POSS_NUM,POSS_NUM,1,,"sometimes -m cf. Frantz p.79, Smith appendix 1"
-innaan,1pl,,,,,,Px1Pl,@R.person.NI@%>%^POSSinnaan,POSS_NUM+NOUN_FINALS,NOUN_FINALS,1,,"the (i) of (i)nnaan is not present after stems ending in i, a, w, y (Frantz p.81)"
-innoon,21.poss,,,,,,Px21Pl,@R.person.KI@%>%^POSSinnoon,POSS_NUM+NOUN_FINALS,NOUN_FINALS,1,,"the (i) of (i)nnoon is not present after stems ending in i, a, w, y  (Frantz p.81); NOTE sometimes seen simply as ""21"""
-oaawa,"2pl.poss, 3pl.poss",,,,,,Px2Pl; Px3Pl,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,POSS_NUM+NOUN_FINALS,NOUN_FINALS; NOUN_FINALS,2,,ambiguous. Add 4pl.poss?
-yi,"in.sg, 4sg",,,,,wa,Obv; Obv; Obv; Sg,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,NA_SUFFIXES+#; NI_SUFFIXES+#,#; #; #; #,4,,ambiguous. Should this also be 3pl? Cf. Smith p.31. NOTE sometimes seen as sg.in
-iksi,an.pl,,,,,,Pl,%>iksi,NA_SUFFIXES+#,#,1,,
-i,nref,,,,,,Non; Non,%>i; @D.number.SG@@D.number.PL@%>i,NA_SUFFIXES+#; NI_SUFFIXES+#,#; #,2,,
-wa,an.sg,,,,,,Sg,@D.person.OT@%>wa,NA_SUFFIXES+#,#,1,,
-istsi,in.pl,,,,,iksi,Pl,@D.number.SG@%>istsi,NI_SUFFIXES+#,#,1,,
+morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,key
+im,im,,poss_num,poss,,,,,,"sometimes -m cf. Frantz p.79, Smith appendix 1",,,@D.person.NULL@%>im,1,im +  + poss_num
+innaan,poss_num,Px1Pl,noun_finals,1pl,,,,,,"the (i) of (i)nnaan is not present after stems ending in i, a, w, y (Frantz p.81)",,,@R.person.NI@%>%^POSSinnaan,1,poss_num + Px1Pl + noun_finals
+innoon,poss_num,Px21Pl,noun_finals,21.poss,,,,,,"the (i) of (i)nnoon is not present after stems ending in i, a, w, y  (Frantz p.81); NOTE sometimes seen simply as ""21""",,,@R.person.KI@%>%^POSSinnoon,1,poss_num + Px21Pl + noun_finals
+oaawa,poss_num,Px2Pl,noun_finals,2pl.poss,,,,,,ambiguous. Add 4pl.poss?,,,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,poss_num + Px2Pl + noun_finals
+oaawa,poss_num,Px3Pl,noun_finals,3pl.poss,,,,,,ambiguous. Add 4pl.poss?,,,@R.person.KI@%>oaawa; @R.person.OT@%>oaawa,2,poss_num + Px3Pl + noun_finals
+yi,na_suffixes,Obv,#,4sg,,,,,,ambiguous. Should this also be 3pl? Cf. Smith p.31. NOTE sometimes seen as sg.in,,wa,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,na_suffixes + Obv + #
+yi,ni_suffixes,Sg,#,in.sg,,,,,,ambiguous. Should this also be 3pl? Cf. Smith p.31. NOTE sometimes seen as sg.in,,wa,@R.person.NULL@%>yi; @D.person.NULL@@R.person.OT@%>yi; @D.person.NULL@@D.person.OT@%>yi; @D.number.PL@%>yi,4,ni_suffixes + Sg + #
+iksi,na_suffixes,Pl,#,an.pl,,,,,,,,,%>iksi,1,na_suffixes + Pl + #
+i,na_suffixes,Non,#,nref,,,,,,,,,%>i; @D.number.SG@@D.number.PL@%>i,2,na_suffixes + Non + #
+i,ni_suffixes,Non,#,nref,,,,,,,,,%>i; @D.number.SG@@D.number.PL@%>i,2,ni_suffixes + Non + #
+wa,na_suffixes,Sg,#,an.sg,,,,,,,,,@D.person.OT@%>wa,1,na_suffixes + Sg + #
+istsi,ni_suffixes,Pl,#,in.pl,,,,,,,,iksi,@D.number.SG@%>istsi,1,ni_suffixes + Pl + #
