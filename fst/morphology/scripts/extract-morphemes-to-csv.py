@@ -42,19 +42,18 @@ def extractMorfs(lexc_path, triggers, out_path):
                 if tag in tags:
                     allomorphs = [t for t in tags[tag] if t != clean_morf]
 
-                key = LEXICON  + " + " + tag + " + " + continuation
+                #key = LEXICON  + " + " + tag + " + " + continuation
                 # add to morf dictionary
                 if clean_morf not in morfs:
-                    morfs[clean_morf] = [i, allomorphs,  [tag], [original_morf], [LEXICON], [key], [continuation], 1] # value is a list of lists
+                    morfs[clean_morf] = [i, allomorphs,  [tag], [original_morf], [LEXICON], [continuation], 1] # value is a list of lists
                     # i stores the first index at which this morpheme was found, not any later ones
                 else:
                     morfs[clean_morf][1].extend(allomorphs) # allomorph column
                     morfs[clean_morf][2].append(tag) # tag column
                     morfs[clean_morf][3].append(original_morf)   # original morpheme column
                     morfs[clean_morf][4].append(LEXICON) # lexicon and continuation info
-                    morfs[clean_morf][5].append(key) # lexicon and continuation info
-                    morfs[clean_morf][6].append(continuation) # continuation from lexc
-                    morfs[clean_morf][7] += 1 # count how many times this morpheme appears in the lexc
+                    morfs[clean_morf][5].append(continuation) # continuation from lexc
+                    morfs[clean_morf][6] += 1 # count how many times this morpheme appears in the lexc
                 i += 1 # only increment if we added to the dict
 
             # add to tag dicitonary (for finding future allomorphs)
@@ -64,23 +63,32 @@ def extractMorfs(lexc_path, triggers, out_path):
                 else:
                     if clean_morf not in tags[tag]: tags[tag].append(clean_morf) # add allomorph if not already in the list
 
-
     # convert to df
-    df = pd.DataFrame.from_dict(morfs, orient='index',columns=["first appearance",  "fst allomorphs", "fst tag", "original morpheme", "lexicon", "key", "continuation", "count"])
+    df = pd.DataFrame.from_dict(morfs, orient='index',columns=["first appearance",  "fst allomorphs", "fst tag", "original morpheme", "lexicon", "continuation", "count"])
     df.index.name = "morpheme"
 
-    # sort dictionary by index
-    df = df.sort_values(by='first appearance') #TODO grab only unique values
+    if not df.empty:
+        # sort dictionary by first appearance
+        df = df.sort_values(by='first appearance') 
 
-    # keep only unique instances of fst allomorphs, fst tag, og morpheme, lexicon, and continuation
-    for category in ["fst allomorphs", "original morpheme"]:
-        df[category] = df[category].apply(lambda x: list(dict.fromkeys(x))) # select unique values
-        df[category] = df[category].str.join("; ") # remove brackets
+        # keep only unique instances of fst allomorphs, og morpheme, 
+        for category in ["fst allomorphs", "original morpheme"]:
+            df[category] = df[category].apply(lambda x: list(dict.fromkeys(x))) # select unique values
+            df[category] = df[category].str.join("; ") # remove brackets
 
-    df = df.explode(['key','lexicon', 'fst tag', 'continuation'], ignore_index=False)
+        # combine init, person, and psset2 into a single lexicon type (to reduce redundancy)
+        if "prefixes" in lexc_path:
+            df['lexicon'] = df['lexicon'].apply(combineLexica)
 
-    # now remove duplicate rows
-    df = df.drop_duplicates()
+        df = df.explode(['lexicon', 'fst tag', 'continuation'], ignore_index=False)
+
+        # now remove duplicate rows
+        df = df.drop_duplicates()
+
+        # create key column
+        df['key'] = df[['lexicon', 'fst tag', 'continuation']].agg(' + '.join, axis=1)
+    else:
+        df['key'] = pd.DataFrame([""])
 
     # add empty cols
     df[["gloss1",	"gloss2", "gloss3",	"underlying",	"allomorphs",	"variants", "source",	"notes"]] = pd.DataFrame([["", "", "", "", "", "", "", "",]])

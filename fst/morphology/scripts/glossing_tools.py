@@ -110,6 +110,7 @@ def checkIfAllElemsSame(string):
     take a string separated by semicolons (the format seen in lookup_csvs) and check if all elements in the "list"
     are the same
     '''
+    assert isinstance(str, string)
     lst = str(string).split(";")
 
     if len(lst) == 1: 
@@ -122,3 +123,23 @@ def checkIfAllElemsSame(string):
     if len(set(new_lst)) == 1:
         return True
     return False
+
+def combineLexica(lst):
+    '''
+    helper function for combining init_prestems, pers_prestems, and psset1/2 labels
+    when processing lexicon information
+    '''
+    assert isinstance(lst, list)
+
+    to_combine = ["init_prestems", "pers_prestems", "psset1", "psset2"]
+    found = [elem for elem in to_combine if elem in lst]
+    if not found:
+        return lst
+
+    res = []
+    combined = ", ".join(found)
+
+    for elem in lst:
+        res.append(combined) if elem in to_combine else res.append(elem)
+        
+    return res
