@@ -1,4 +1,4 @@
-morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,lexicon+tag+continuation
+morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,key
 attsi,vai_derivation,VAIDer/Caus,vta,,,,,,,,,,@R.pos.VERB@%>attsi,1,vai_derivation + VAIDer/Caus + vta
 pi,vai_derivation,VAIDer/Caus2,vta,,,,,,,,,,@R.pos.VERB@%>pi,1,vai_derivation + VAIDer/Caus2 + vta
 mo,vai_derivation,VAIDer/BnfVTA,vta_suffixes,,,,,,,,,,@R.pos.VERB@@P.class.VTA@%>mo,2,vai_derivation + VAIDer/BnfVTA + vta_suffixes

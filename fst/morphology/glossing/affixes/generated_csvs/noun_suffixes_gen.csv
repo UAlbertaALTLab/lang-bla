@@ -1,4 +1,4 @@
-morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,lexicon+tag+continuation
+morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,key
 im,im,,poss_num,,,,,,,,,,@D.person.NULL@%>im,1,im +  + poss_num
 innaan,poss_num,Px1Pl,noun_finals,,,,,,,,,,@R.person.NI@%>%^POSSinnaan,1,poss_num + Px1Pl + noun_finals
 innoon,poss_num,Px21Pl,noun_finals,,,,,,,,,,@R.person.KI@%>%^POSSinnoon,1,poss_num + Px21Pl + noun_finals

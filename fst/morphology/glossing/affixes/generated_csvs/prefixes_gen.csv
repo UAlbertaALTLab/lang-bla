@@ -1,4 +1,4 @@
-morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,lexicon+tag+continuation
+morpheme,lexicon,fst tag,continuation,gloss1,gloss2,gloss3,underlying,allomorphs,variants,source,notes,fst allomorphs,original morpheme,count,key
 nit,basic_ind_prefixes,,pers,,,,,,,,,,@P.person.NI@nit%<,5,basic_ind_prefixes +  + pers
 nit,basic_cnj_prefixes,,pers,,,,,,,,,,@P.person.NI@nit%<,5,basic_cnj_prefixes +  + pers
 nit,basic_irr_prefixes,,pers,,,,,,,,,,@P.person.NI@nit%<,5,basic_irr_prefixes +  + pers
@@ -18,246 +18,124 @@ miin,init_prestems,PS/miin,prestems,,,,,,,,,,@R.mode.IMP@@P.neg.NEG@miin%<,1,ini
 piin,init_prestems,PS/piin,prestems,,,,,,,,,,@R.mode.IMP@@P.neg.NEG@piin%<,1,init_prestems + PS/piin + prestems
 maataommita'p,init_prestems,PS/maataommita'p,tense_prefixes,,,,,,,,,,@R.mode.IND@@P.neg.NEG@maataommita'p%<,1,init_prestems + PS/maataommita'p + tense_prefixes
 kata',init_prestems,PS/kata',tense_prefixes,,,,,,,,,,@P.neg.NEG@kata'%<,1,init_prestems + PS/kata' + tense_prefixes
-aahk,init_prestems,PS/aahk,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahk%<; @P.neg.NEG@%^SPaahk%<,2,init_prestems + PS/aahk + tense_prefixes
-aahk,pers_prestems,PS/aahk,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahk%<; @P.neg.NEG@%^SPaahk%<,2,pers_prestems + PS/aahk + tense_prefixes
-aahksaw,init_prestems,PS/aahksaw,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksaw%<; @P.neg.NEG@%^SPaahksaw%<,2,init_prestems + PS/aahksaw + tense_prefixes
-aahksaw,pers_prestems,PS/aahksaw,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksaw%<; @P.neg.NEG@%^SPaahksaw%<,2,pers_prestems + PS/aahksaw + tense_prefixes
-aahksikkam,init_prestems,PS/aahksikkam,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksikkam%<; @P.neg.NEG@%^SPaahksikkam%<,2,init_prestems + PS/aahksikkam + tense_prefixes
-aahksikkam,pers_prestems,PS/aahksikkam,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksikkam%<; @P.neg.NEG@%^SPaahksikkam%<,2,pers_prestems + PS/aahksikkam + tense_prefixes
-aahksta',init_prestems,PS/aahksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksta'%<; @P.neg.NEG@%^SPaahksta'%<,2,init_prestems + PS/aahksta' + tense_prefixes
-aahksta',pers_prestems,PS/aahksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksta'%<; @P.neg.NEG@%^SPaahksta'%<,2,pers_prestems + PS/aahksta' + tense_prefixes
-aaksta',init_prestems,PS/aaksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aaksta'%<; @P.neg.NEG@%^SPaaksta'%<,2,init_prestems + PS/aaksta' + tense_prefixes
-aaksta',pers_prestems,PS/aaksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aaksta'%<; @P.neg.NEG@%^SPaaksta'%<,2,pers_prestems + PS/aaksta' + tense_prefixes
-ayaak,init_prestems,PS/ayaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ayaak%<,3,init_prestems + PS/ayaak + prestems
-ayaak,pers_prestems,PS/ayaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ayaak%<,3,pers_prestems + PS/ayaak + prestems
+aahk,"init_prestems, pers_prestems",PS/aahk,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahk%<; @P.neg.NEG@%^SPaahk%<,2,"init_prestems, pers_prestems + PS/aahk + tense_prefixes"
+aahksaw,"init_prestems, pers_prestems",PS/aahksaw,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksaw%<; @P.neg.NEG@%^SPaahksaw%<,2,"init_prestems, pers_prestems + PS/aahksaw + tense_prefixes"
+aahksikkam,"init_prestems, pers_prestems",PS/aahksikkam,tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksikkam%<; @P.neg.NEG@%^SPaahksikkam%<,2,"init_prestems, pers_prestems + PS/aahksikkam + tense_prefixes"
+aahksta',"init_prestems, pers_prestems",PS/aahksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aahksta'%<; @P.neg.NEG@%^SPaahksta'%<,2,"init_prestems, pers_prestems + PS/aahksta' + tense_prefixes"
+aaksta',"init_prestems, pers_prestems",PS/aaksta',tense_prefixes,,,,,,,,,,@P.neg.NEG@aaksta'%<; @P.neg.NEG@%^SPaaksta'%<,2,"init_prestems, pers_prestems + PS/aaksta' + tense_prefixes"
+ayaak,"init_prestems, pers_prestems",PS/ayaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ayaak%<,3,"init_prestems, pers_prestems + PS/ayaak + prestems"
 ayaak,tense_prefixes,PS/ayaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ayaak%<,3,tense_prefixes + PS/ayaak + prestems
-aak,init_prestems,PS/yaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@aak%<,2,init_prestems + PS/yaak + prestems
-aak,pers_prestems,PS/yaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@aak%<,2,pers_prestems + PS/yaak + prestems
-ii,init_prestems,PS/ii,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<,3,init_prestems + PS/ii + prestems
-ii,pers_prestems,PS/ii,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<,3,pers_prestems + PS/ii + prestems
+aak,"init_prestems, pers_prestems",PS/yaak,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@aak%<,2,"init_prestems, pers_prestems + PS/yaak + prestems"
+ii,"init_prestems, pers_prestems",PS/ii,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<,3,"init_prestems, pers_prestems + PS/ii + prestems"
 ii,tense_prefixes,PS/ii,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@ii%^IC%<; @R.pos.VERB@@D.mode.IMP@ii%<,3,tense_prefixes + PS/ii + prestems
 na,init_prestems,PS/na,prestems,,,,,,,,,,@R.pos.VERB@@D.mode.IMP@na%<,1,init_prestems + PS/na + prestems
-a,init_prestems,PS/a,psbound1,,,,,,,,,,a,3,init_prestems + PS/a + psbound1
-a,pers_prestems,PS/a,psbound1,,,,,,,,,,a,3,pers_prestems + PS/a + psbound1
-a,psset1,PS/a,psbound1,,,,,,,,,,a,3,psset1 + PS/a + psbound1
-a',init_prestems,PS/a',psbound1,,,,,,,,,,a',3,init_prestems + PS/a' + psbound1
-a',pers_prestems,PS/a',psbound1,,,,,,,,,,a',3,pers_prestems + PS/a' + psbound1
-a',psset1,PS/a',psbound1,,,,,,,,,,a',3,psset1 + PS/a' + psbound1
-akaa,init_prestems,PS/akaa,psbound1,,,,,,,,,,akaa,2,init_prestems + PS/akaa + psbound1
-akaa,pers_prestems,PS/akaa,psbound1,,,,,,,,,,akaa,2,pers_prestems + PS/akaa + psbound1
-yaahs,init_prestems,PS/aahs,psbound2,,,,,,,,,,yaahs,4,init_prestems + PS/aahs + psbound2
-yaahs,init_prestems,PS/yaahs,psbound2,,,,,,,,,,yaahs,4,init_prestems + PS/yaahs + psbound2
-yaahs,pers_prestems,PS/yaahs,psbound2,,,,,,,,,,yaahs,4,pers_prestems + PS/yaahs + psbound2
-yaahs,psset2,PS/yaahs,psbound2,,,,,,,,,,yaahs,4,psset2 + PS/yaahs + psbound2
+a,"init_prestems, pers_prestems, psset1",PS/a,psbound1,,,,,,,,,,a,3,"init_prestems, pers_prestems, psset1 + PS/a + psbound1"
+a',"init_prestems, pers_prestems, psset1",PS/a',psbound1,,,,,,,,,,a',3,"init_prestems, pers_prestems, psset1 + PS/a' + psbound1"
+akaa,"init_prestems, pers_prestems",PS/akaa,psbound1,,,,,,,,,,akaa,2,"init_prestems, pers_prestems + PS/akaa + psbound1"
+yaahs,"init_prestems, pers_prestems, psset2",PS/aahs,psbound2,,,,,,,,,,yaahs,4,"init_prestems, pers_prestems, psset2 + PS/aahs + psbound2"
+yaahs,"init_prestems, pers_prestems, psset2",PS/yaahs,psbound2,,,,,,,,,,yaahs,4,"init_prestems, pers_prestems, psset2 + PS/yaahs + psbound2"
 niit,init_prestems,PS/aanist,psbound2,,,,,,,,,,niit,2,init_prestems + PS/aanist + psbound2
 niit,init_prestems,PS/niit,psbound2,,,,,,,,,,niit,2,init_prestems + PS/niit + psbound2
 aapam,init_prestems,PS/aapam,psbound2,,,,,,,,,,aapam,1,init_prestems + PS/aapam + psbound2
-ahkiaap,init_prestems,PS/ahkiaap,psbound2,,,,,,,,,,ahkiaap,3,init_prestems + PS/ahkiaap + psbound2
-ahkiaap,pers_prestems,PS/ahkiaap,psbound2,,,,,,,,,,ahkiaap,3,pers_prestems + PS/ahkiaap + psbound2
-ahkiaap,psset2,PS/ahkiaap,psbound2,,,,,,,,,,ahkiaap,3,psset2 + PS/ahkiaap + psbound2
+ahkiaap,"init_prestems, pers_prestems, psset2",PS/ahkiaap,psbound2,,,,,,,,,,ahkiaap,3,"init_prestems, pers_prestems, psset2 + PS/ahkiaap + psbound2"
 aiist,init_prestems,PS/aiist,psbound2,,,,,,,,,,aiist,1,init_prestems + PS/aiist + psbound2
-aisskahs,init_prestems,PS/aisskahs,psbound2,,,,,,,,,,aisskahs,3,init_prestems + PS/aisskahs + psbound2
-aisskahs,pers_prestems,PS/aisskahs,psbound2,,,,,,,,,,aisskahs,3,pers_prestems + PS/aisskahs + psbound2
-aisskahs,psset2,PS/aisskahs,psbound2,,,,,,,,,,aisskahs,3,psset2 + PS/aisskahs + psbound2
+aisskahs,"init_prestems, pers_prestems, psset2",PS/aisskahs,psbound2,,,,,,,,,,aisskahs,3,"init_prestems, pers_prestems, psset2 + PS/aisskahs + psbound2"
 aka,init_prestems,PS/aka,psbound2,,,,,,,,,,aka,1,init_prestems + PS/aka + psbound2
-akka,init_prestems,PS/akkaw,psbound2,,,,,,,,,,akkaG,3,init_prestems + PS/akkaw + psbound2
-akka,pers_prestems,PS/akkaw,psbound2,,,,,,,,,,akkaG,3,pers_prestems + PS/akkaw + psbound2
-akka,psset2,PS/akkaw,psbound2,,,,,,,,,,akkaG,3,psset2 + PS/akkaw + psbound2
-akoksska,init_prestems,PS/akoksska,psbound2,,,,,,,,,,akoksska,3,init_prestems + PS/akoksska + psbound2
-akoksska,pers_prestems,PS/akoksska,psbound2,,,,,,,,,,akoksska,3,pers_prestems + PS/akoksska + psbound2
-akoksska,psset2,PS/akoksska,psbound2,,,,,,,,,,akoksska,3,psset2 + PS/akoksska + psbound2
-ama,init_prestems,PS/ama,psbound2,,,,,,,,,,ama,3,init_prestems + PS/ama + psbound2
-ama,pers_prestems,PS/ama,psbound2,,,,,,,,,,ama,3,pers_prestems + PS/ama + psbound2
-ama,psset2,PS/ama,psbound2,,,,,,,,,,ama,3,psset2 + PS/ama + psbound2
-ano,init_prestems,PS/anow,psbound2,,,,,,,,,,anoG,3,init_prestems + PS/anow + psbound2
-ano,pers_prestems,PS/anow,psbound2,,,,,,,,,,anoG,3,pers_prestems + PS/anow + psbound2
-ano,psset2,PS/anow,psbound2,,,,,,,,,,anoG,3,psset2 + PS/anow + psbound2
-a'p,init_prestems,PS/a'p,psbound2,,,,,,,,,,a'p,3,init_prestems + PS/a'p + psbound2
-a'p,pers_prestems,PS/a'p,psbound2,,,,,,,,,,a'p,3,pers_prestems + PS/a'p + psbound2
-a'p,psset2,PS/a'p,psbound2,,,,,,,,,,a'p,3,psset2 + PS/a'p + psbound2
-apoyi,init_prestems,PS/apoyi,psbound2,,,,,,,,,,apoyi,3,init_prestems + PS/apoyi + psbound2
-apoyi,pers_prestems,PS/apoyi,psbound2,,,,,,,,,,apoyi,3,pers_prestems + PS/apoyi + psbound2
-apoyi,psset2,PS/apoyi,psbound2,,,,,,,,,,apoyi,3,psset2 + PS/apoyi + psbound2
-atso't,init_prestems,PS/atso't,psbound2,,,,,,,,,,atso't,3,init_prestems + PS/atso't + psbound2
-atso't,pers_prestems,PS/atso't,psbound2,,,,,,,,,,atso't,3,pers_prestems + PS/atso't + psbound2
-atso't,psset2,PS/atso't,psbound2,,,,,,,,,,atso't,3,psset2 + PS/atso't + psbound2
-iik,init_prestems,PS/iik,psbound2,,,,,,,,,,iik; i2ik,3,init_prestems + PS/iik + psbound2
-iik,pers_prestems,PS/iik,psbound2,,,,,,,,,,iik; i2ik,3,pers_prestems + PS/iik + psbound2
-iik,psset2,PS/iik,psbound2,,,,,,,,,,iik; i2ik,3,psset2 + PS/iik + psbound2
-iitsiksist,init_prestems,PS/iitsiksist,psbound2,,,,,,,,,,iitsiksist,3,init_prestems + PS/iitsiksist + psbound2
-iitsiksist,pers_prestems,PS/iitsiksist,psbound2,,,,,,,,,,iitsiksist,3,pers_prestems + PS/iitsiksist + psbound2
-iitsiksist,psset2,PS/iitsiksist,psbound2,,,,,,,,,,iitsiksist,3,psset2 + PS/iitsiksist + psbound2
+akka,"init_prestems, pers_prestems, psset2",PS/akkaw,psbound2,,,,,,,,,,akkaG,3,"init_prestems, pers_prestems, psset2 + PS/akkaw + psbound2"
+akoksska,"init_prestems, pers_prestems, psset2",PS/akoksska,psbound2,,,,,,,,,,akoksska,3,"init_prestems, pers_prestems, psset2 + PS/akoksska + psbound2"
+ama,"init_prestems, pers_prestems, psset2",PS/ama,psbound2,,,,,,,,,,ama,3,"init_prestems, pers_prestems, psset2 + PS/ama + psbound2"
+ano,"init_prestems, pers_prestems, psset2",PS/anow,psbound2,,,,,,,,,,anoG,3,"init_prestems, pers_prestems, psset2 + PS/anow + psbound2"
+a'p,"init_prestems, pers_prestems, psset2",PS/a'p,psbound2,,,,,,,,,,a'p,3,"init_prestems, pers_prestems, psset2 + PS/a'p + psbound2"
+apoyi,"init_prestems, pers_prestems, psset2",PS/apoyi,psbound2,,,,,,,,,,apoyi,3,"init_prestems, pers_prestems, psset2 + PS/apoyi + psbound2"
+atso't,"init_prestems, pers_prestems, psset2",PS/atso't,psbound2,,,,,,,,,,atso't,3,"init_prestems, pers_prestems, psset2 + PS/atso't + psbound2"
+iik,"init_prestems, pers_prestems, psset2",PS/iik,psbound2,,,,,,,,,,iik; i2ik,3,"init_prestems, pers_prestems, psset2 + PS/iik + psbound2"
+iitsiksist,"init_prestems, pers_prestems, psset2",PS/iitsiksist,psbound2,,,,,,,,,,iitsiksist,3,"init_prestems, pers_prestems, psset2 + PS/iitsiksist + psbound2"
 kipp,init_prestems,PS/ikipp,psbound2,,,,,,,,,,%^ICkipp,1,init_prestems + PS/ikipp + psbound2
-ikkam,init_prestems,PS/ikkam,psbound2,,,,,,,,,kam,ikkam; i2kkam,3,init_prestems + PS/ikkam + psbound2
-ikkam,pers_prestems,PS/ikkam,psbound2,,,,,,,,,kam,ikkam; i2kkam,3,pers_prestems + PS/ikkam + psbound2
-ikkam,psset2,PS/ikkam,psbound2,,,,,,,,,kam,ikkam; i2kkam,3,psset2 + PS/ikkam + psbound2
+ikkam,"init_prestems, pers_prestems, psset2",PS/ikkam,psbound2,,,,,,,,,kam,ikkam; i2kkam,3,"init_prestems, pers_prestems, psset2 + PS/ikkam + psbound2"
 kam,init_prestems,PS/ikkam,psbound2,,,,,,,,,ikkam,kam,1,init_prestems + PS/ikkam + psbound2
-iksisap,init_prestems,PS/iksisap,psbound2,,,,,,,,,,iksisap; i2ksisap,3,init_prestems + PS/iksisap + psbound2
-iksisap,pers_prestems,PS/iksisap,psbound2,,,,,,,,,,iksisap; i2ksisap,3,pers_prestems + PS/iksisap + psbound2
-iksisap,psset2,PS/iksisap,psbound2,,,,,,,,,,iksisap; i2ksisap,3,psset2 + PS/iksisap + psbound2
+iksisap,"init_prestems, pers_prestems, psset2",PS/iksisap,psbound2,,,,,,,,,,iksisap; i2ksisap,3,"init_prestems, pers_prestems, psset2 + PS/iksisap + psbound2"
 ksist,init_prestems,PS/iksist,psbound2,,,,,,,,,,ksist,1,init_prestems + PS/iksist + psbound2
-i'nak,init_prestems,PS/i'nak,psbound2,,,,,,,,,,i'nak; i2'nak,3,init_prestems + PS/i'nak + psbound2
-i'nak,pers_prestems,PS/i'nak,psbound2,,,,,,,,,,i'nak; i2'nak,3,pers_prestems + PS/i'nak + psbound2
-i'nak,psset2,PS/i'nak,psbound2,,,,,,,,,,i'nak; i2'nak,3,psset2 + PS/i'nak + psbound2
+i'nak,"init_prestems, pers_prestems, psset2",PS/i'nak,psbound2,,,,,,,,,,i'nak; i2'nak,3,"init_prestems, pers_prestems, psset2 + PS/i'nak + psbound2"
 piihk,init_prestems,PS/ipiihk,psbound2,,,,,,,,,,piihk,1,init_prestems + PS/ipiihk + psbound2
 pii,init_prestems,PS/ipiiw,psbound2,,,,,,,,,,piiG,1,init_prestems + PS/ipiiw + psbound2
-istsa',init_prestems,PS/istsa',psbound2,,,,,,,,,stsa',istsa'; i2stsa',3,init_prestems + PS/istsa' + psbound2
-istsa',pers_prestems,PS/istsa',psbound2,,,,,,,,,stsa',istsa'; i2stsa',3,pers_prestems + PS/istsa' + psbound2
-istsa',psset2,PS/istsa',psbound2,,,,,,,,,stsa',istsa'; i2stsa',3,psset2 + PS/istsa' + psbound2
+istsa',"init_prestems, pers_prestems, psset2",PS/istsa',psbound2,,,,,,,,,stsa',istsa'; i2stsa',3,"init_prestems, pers_prestems, psset2 + PS/istsa' + psbound2"
 stsa',init_prestems,PS/istsa',psbound2,,,,,,,,,istsa',stsa',1,init_prestems + PS/istsa' + psbound2
-isttani,init_prestems,PS/isttani,psbound2,,,,,,,,,,isttani; i2sttani,3,init_prestems + PS/isttani + psbound2
-isttani,pers_prestems,PS/isttani,psbound2,,,,,,,,,,isttani; i2sttani,3,pers_prestems + PS/isttani + psbound2
-isttani,psset2,PS/isttani,psbound2,,,,,,,,,,isttani; i2sttani,3,psset2 + PS/isttani + psbound2
-isttsikohpo,init_prestems,PS/isttsikohpo,psbound2,,,,,,,,,,isttsikohpo; i2sttsikohpo,3,init_prestems + PS/isttsikohpo + psbound2
-isttsikohpo,pers_prestems,PS/isttsikohpo,psbound2,,,,,,,,,,isttsikohpo; i2sttsikohpo,3,pers_prestems + PS/isttsikohpo + psbound2
-isttsikohpo,psset2,PS/isttsikohpo,psbound2,,,,,,,,,,isttsikohpo; i2sttsikohpo,3,psset2 + PS/isttsikohpo + psbound2
-it,init_prestems,PS/it,psbound2,,,,,,,,,,it,3,init_prestems + PS/it + psbound2
-it,pers_prestems,PS/it,psbound2,,,,,,,,,,it,3,pers_prestems + PS/it + psbound2
-it,psset2,PS/it,psbound2,,,,,,,,,,it,3,psset2 + PS/it + psbound2
-itam,init_prestems,PS/itam,psbound2,,,,,,,,,,itam,3,init_prestems + PS/itam + psbound2
-itam,pers_prestems,PS/itam,psbound2,,,,,,,,,,itam,3,pers_prestems + PS/itam + psbound2
-itam,psset2,PS/itam,psbound2,,,,,,,,,,itam,3,psset2 + PS/itam + psbound2
-itap,init_prestems,PS/itap,psbound2,,,,,,,,,,itap,3,init_prestems + PS/itap + psbound2
-itap,pers_prestems,PS/itap,psbound2,,,,,,,,,,itap,3,pers_prestems + PS/itap + psbound2
-itap,psset2,PS/itap,psbound2,,,,,,,,,,itap,3,psset2 + PS/itap + psbound2
-i'tsin,init_prestems,PS/i'tsin,psbound2,,,,,,,,,,i'tsin,3,init_prestems + PS/i'tsin + psbound2
-i'tsin,pers_prestems,PS/i'tsin,psbound2,,,,,,,,,,i'tsin,3,pers_prestems + PS/i'tsin + psbound2
-i'tsin,psset2,PS/i'tsin,psbound2,,,,,,,,,,i'tsin,3,psset2 + PS/i'tsin + psbound2
+isttani,"init_prestems, pers_prestems, psset2",PS/isttani,psbound2,,,,,,,,,,isttani; i2sttani,3,"init_prestems, pers_prestems, psset2 + PS/isttani + psbound2"
+isttsikohpo,"init_prestems, pers_prestems, psset2",PS/isttsikohpo,psbound2,,,,,,,,,,isttsikohpo; i2sttsikohpo,3,"init_prestems, pers_prestems, psset2 + PS/isttsikohpo + psbound2"
+it,"init_prestems, pers_prestems, psset2",PS/it,psbound2,,,,,,,,,,it,3,"init_prestems, pers_prestems, psset2 + PS/it + psbound2"
+itam,"init_prestems, pers_prestems, psset2",PS/itam,psbound2,,,,,,,,,,itam,3,"init_prestems, pers_prestems, psset2 + PS/itam + psbound2"
+itap,"init_prestems, pers_prestems, psset2",PS/itap,psbound2,,,,,,,,,,itap,3,"init_prestems, pers_prestems, psset2 + PS/itap + psbound2"
+i'tsin,"init_prestems, pers_prestems, psset2",PS/i'tsin,psbound2,,,,,,,,,,i'tsin,3,"init_prestems, pers_prestems, psset2 + PS/i'tsin + psbound2"
 kaak,init_prestems,PS/kaak,psbound2,,,,,,,,,,kaak,1,init_prestems + PS/kaak + psbound2
-kaat,init_prestems,PS/kaat,psbound2,,,,,,,,,,kaat,3,init_prestems + PS/kaat + psbound2
-kaat,pers_prestems,PS/kaat,psbound2,,,,,,,,,,kaat,3,pers_prestems + PS/kaat + psbound2
-kaat,psset2,PS/kaat,psbound2,,,,,,,,,,kaat,3,psset2 + PS/kaat + psbound2
-ksikk,init_prestems,PS/ksikk,psbound2,,,,,,,,,,ksikk,2,init_prestems + PS/ksikk + psbound2
-ksikk,pers_prestems,PS/ksikk,psbound2,,,,,,,,,,ksikk,2,pers_prestems + PS/ksikk + psbound2
-maak,init_prestems,PS/maak,psbound2,,,,,,,,,,maak,3,init_prestems + PS/maak + psbound2
-maak,pers_prestems,PS/maak,psbound2,,,,,,,,,,maak,3,pers_prestems + PS/maak + psbound2
-maak,psset2,PS/maak,psbound2,,,,,,,,,,maak,3,psset2 + PS/maak + psbound2
+kaat,"init_prestems, pers_prestems, psset2",PS/kaat,psbound2,,,,,,,,,,kaat,3,"init_prestems, pers_prestems, psset2 + PS/kaat + psbound2"
+ksikk,"init_prestems, pers_prestems",PS/ksikk,psbound2,,,,,,,,,,ksikk,2,"init_prestems, pers_prestems + PS/ksikk + psbound2"
+maak,"init_prestems, pers_prestems, psset2",PS/maak,psbound2,,,,,,,,,,maak,3,"init_prestems, pers_prestems, psset2 + PS/maak + psbound2"
 maohk,init_prestems,PS/maohk,psbound2,,,,,,,,,,maohk,1,init_prestems + PS/maohk + psbound2
 matoom,init_prestems,PS/matoom,psbound2,,,,,,,,,,matoom,1,init_prestems + PS/matoom + psbound2
-matt,init_prestems,PS/matt,psbound2,,,,,,,,,imatt,matt,2,init_prestems + PS/matt + psbound2
-matt,psset2,PS/matt,psbound2,,,,,,,,,imatt,matt,2,psset2 + PS/matt + psbound2
+matt,"init_prestems, psset2",PS/matt,psbound2,,,,,,,,,imatt,matt,2,"init_prestems, psset2 + PS/matt + psbound2"
 miistap,init_prestems,PS/miistap,psbound2,,,,,,,,,,miistap,1,init_prestems + PS/miistap + psbound2
 mi'k,init_prestems,PS/mi'k,psbound2,,,,,,,,,,mi'k,1,init_prestems + PS/mi'k + psbound2
 misam,init_prestems,PS/misam,psbound2,,,,,,,,,,misam,1,init_prestems + PS/misam + psbound2
-noohkatt,init_prestems,PS/noohkatt,psbound2,,,,,,,,,,noohkatt,2,init_prestems + PS/noohkatt + psbound2
-noohkatt,pers_prestems,PS/noohkatt,psbound2,,,,,,,,,,noohkatt,2,pers_prestems + PS/noohkatt + psbound2
-ohkana,init_prestems,PS/ohkana,psbound2,,,,,,,,,,ohkana,3,init_prestems + PS/ohkana + psbound2
-ohkana,pers_prestems,PS/ohkana,psbound2,,,,,,,,,,ohkana,3,pers_prestems + PS/ohkana + psbound2
-ohkana,psset2,PS/ohkana,psbound2,,,,,,,,,,ohkana,3,psset2 + PS/ohkana + psbound2
-ohkan,init_prestems,PS/ohkan,psbound2,,,,,,,,,,ohkan,3,init_prestems + PS/ohkan + psbound2
-ohkan,pers_prestems,PS/ohkan,psbound2,,,,,,,,,,ohkan,3,pers_prestems + PS/ohkan + psbound2
-ohkan,psset2,PS/ohkan,psbound2,,,,,,,,,,ohkan,3,psset2 + PS/ohkan + psbound2
-ohko,init_prestems,PS/ohko,psbound2,,,,,,,,,,ohko,3,init_prestems + PS/ohko + psbound2
-ohko,pers_prestems,PS/ohko,psbound2,,,,,,,,,,ohko,3,pers_prestems + PS/ohko + psbound2
-ohko,psset2,PS/ohko,psbound2,,,,,,,,,,ohko,3,psset2 + PS/ohko + psbound2
-ohkott,init_prestems,PS/ohkott,psbound2,,,,,,,,,,ohkott,3,init_prestems + PS/ohkott + psbound2
-ohkott,pers_prestems,PS/ohkott,psbound2,,,,,,,,,,ohkott,3,pers_prestems + PS/ohkott + psbound2
-ohkott,psset2,PS/ohkott,psbound2,,,,,,,,,,ohkott,3,psset2 + PS/ohkott + psbound2
-ohpo,init_prestems,PS/ohpo,psbound2,,,,,,,,,,ohpo,3,init_prestems + PS/ohpo + psbound2
-ohpo,pers_prestems,PS/ohpo,psbound2,,,,,,,,,,ohpo,3,pers_prestems + PS/ohpo + psbound2
-ohpo,psset2,PS/ohpo,psbound2,,,,,,,,,,ohpo,3,psset2 + PS/ohpo + psbound2
+noohkatt,"init_prestems, pers_prestems",PS/noohkatt,psbound2,,,,,,,,,,noohkatt,2,"init_prestems, pers_prestems + PS/noohkatt + psbound2"
+ohkana,"init_prestems, pers_prestems, psset2",PS/ohkana,psbound2,,,,,,,,,,ohkana,3,"init_prestems, pers_prestems, psset2 + PS/ohkana + psbound2"
+ohkan,"init_prestems, pers_prestems, psset2",PS/ohkan,psbound2,,,,,,,,,,ohkan,3,"init_prestems, pers_prestems, psset2 + PS/ohkan + psbound2"
+ohko,"init_prestems, pers_prestems, psset2",PS/ohko,psbound2,,,,,,,,,,ohko,3,"init_prestems, pers_prestems, psset2 + PS/ohko + psbound2"
+ohkott,"init_prestems, pers_prestems, psset2",PS/ohkott,psbound2,,,,,,,,,,ohkott,3,"init_prestems, pers_prestems, psset2 + PS/ohkott + psbound2"
+ohpo,"init_prestems, pers_prestems, psset2",PS/ohpo,psbound2,,,,,,,,,,ohpo,3,"init_prestems, pers_prestems, psset2 + PS/ohpo + psbound2"
 pok,init_prestems,PS/ohpok,psbound2,,,,,,,,,,pok,1,init_prestems + PS/ohpok + psbound2
-ohpok,init_prestems,PS/ohpok,psbound2,,,,,,,,,pok,ohpok,3,init_prestems + PS/ohpok + psbound2
-ohpok,pers_prestems,PS/ohpok,psbound2,,,,,,,,,pok,ohpok,3,pers_prestems + PS/ohpok + psbound2
-ohpok,psset2,PS/ohpok,psbound2,,,,,,,,,pok,ohpok,3,psset2 + PS/ohpok + psbound2
-ohsohkat,init_prestems,PS/ohsohkat,psbound2,,,,,,,,,,ohsohkat,3,init_prestems + PS/ohsohkat + psbound2
-ohsohkat,pers_prestems,PS/ohsohkat,psbound2,,,,,,,,,,ohsohkat,3,pers_prestems + PS/ohsohkat + psbound2
-ohsohkat,psset2,PS/ohsohkat,psbound2,,,,,,,,,,ohsohkat,3,psset2 + PS/ohsohkat + psbound2
+ohpok,"init_prestems, pers_prestems, psset2",PS/ohpok,psbound2,,,,,,,,,pok,ohpok,3,"init_prestems, pers_prestems, psset2 + PS/ohpok + psbound2"
+ohsohkat,"init_prestems, pers_prestems, psset2",PS/ohsohkat,psbound2,,,,,,,,,,ohsohkat,3,"init_prestems, pers_prestems, psset2 + PS/ohsohkat + psbound2"
 iiht,init_prestems,PS/oht,psbound2,,,,,,,,,,iiht,1,init_prestems + PS/oht + psbound2
 iimaa,init_prestems,PS/omaa,psbound2,,,,,,,,,,iimaa,1,init_prestems + PS/omaa + psbound2
-omahk,init_prestems,PS/omahk,psbound2,,,,,,,,,,omahk,3,init_prestems + PS/omahk + psbound2
-omahk,pers_prestems,PS/omahk,psbound2,,,,,,,,,,omahk,3,pers_prestems + PS/omahk + psbound2
-omahk,psset2,PS/omahk,psbound2,,,,,,,,,,omahk,3,psset2 + PS/omahk + psbound2
-omia'nist,init_prestems,PS/omia'nist,psbound2,,,,,,,,,,omia'nist,3,init_prestems + PS/omia'nist + psbound2
-omia'nist,pers_prestems,PS/omia'nist,psbound2,,,,,,,,,,omia'nist,3,pers_prestems + PS/omia'nist + psbound2
-omia'nist,psset2,PS/omia'nist,psbound2,,,,,,,,,,omia'nist,3,psset2 + PS/omia'nist + psbound2
+omahk,"init_prestems, pers_prestems, psset2",PS/omahk,psbound2,,,,,,,,,,omahk,3,"init_prestems, pers_prestems, psset2 + PS/omahk + psbound2"
+omia'nist,"init_prestems, pers_prestems, psset2",PS/omia'nist,psbound2,,,,,,,,,,omia'nist,3,"init_prestems, pers_prestems, psset2 + PS/omia'nist + psbound2"
 oohsi,init_prestems,PS/oohsi,psbound2,,,,,,,,,,oohsi,1,init_prestems + PS/oohsi + psbound2
-oomok,init_prestems,PS/oomok,psbound2,,,,,,,,,,oomok,3,init_prestems + PS/oomok + psbound2
-oomok,pers_prestems,PS/oomok,psbound2,,,,,,,,,,oomok,3,pers_prestems + PS/oomok + psbound2
-oomok,psset2,PS/oomok,psbound2,,,,,,,,,,oomok,3,psset2 + PS/oomok + psbound2
-o't,init_prestems,PS/o't,psbound2,,,,,,,,,,o't,3,init_prestems + PS/o't + psbound2
-o't,pers_prestems,PS/o't,psbound2,,,,,,,,,,o't,3,pers_prestems + PS/o't + psbound2
-o't,psset2,PS/o't,psbound2,,,,,,,,,,o't,3,psset2 + PS/o't + psbound2
-otam,init_prestems,PS/otam,psbound2,,,,,,,,,,otam,3,init_prestems + PS/otam + psbound2
-otam,pers_prestems,PS/otam,psbound2,,,,,,,,,,otam,3,pers_prestems + PS/otam + psbound2
-otam,psset2,PS/otam,psbound2,,,,,,,,,,otam,3,psset2 + PS/otam + psbound2
-piitsiyoohk,init_prestems,PS/piitsiyoohk,psbound2,,,,,,,,,,piitsiyoohk,2,init_prestems + PS/piitsiyoohk + psbound2
-piitsiyoohk,pers_prestems,PS/piitsiyoohk,psbound2,,,,,,,,,,piitsiyoohk,2,pers_prestems + PS/piitsiyoohk + psbound2
+oomok,"init_prestems, pers_prestems, psset2",PS/oomok,psbound2,,,,,,,,,,oomok,3,"init_prestems, pers_prestems, psset2 + PS/oomok + psbound2"
+o't,"init_prestems, pers_prestems, psset2",PS/o't,psbound2,,,,,,,,,,o't,3,"init_prestems, pers_prestems, psset2 + PS/o't + psbound2"
+otam,"init_prestems, pers_prestems, psset2",PS/otam,psbound2,,,,,,,,,,otam,3,"init_prestems, pers_prestems, psset2 + PS/otam + psbound2"
+piitsiyoohk,"init_prestems, pers_prestems",PS/piitsiyoohk,psbound2,,,,,,,,,,piitsiyoohk,2,"init_prestems, pers_prestems + PS/piitsiyoohk + psbound2"
 poohsap,init_prestems,PS/poohsap,psbound2,,,,,,,,,,poohsap,1,init_prestems + PS/poohsap + psbound2
-sa,init_prestems,PS/sa,psbound2,,,,,,,,,,sa,3,init_prestems + PS/sa + psbound2
-sa,pers_prestems,PS/sa,psbound2,,,,,,,,,,sa,3,pers_prestems + PS/sa + psbound2
-sa,psset2,PS/sa,psbound2,,,,,,,,,,sa,3,psset2 + PS/sa + psbound2
-sik,init_prestems,PS/sik,psbound2,,,,,,,,,,sik,3,init_prestems + PS/sik + psbound2
-sik,pers_prestems,PS/sik,psbound2,,,,,,,,,,sik,3,pers_prestems + PS/sik + psbound2
-sik,psset2,PS/sik,psbound2,,,,,,,,,,sik,3,psset2 + PS/sik + psbound2
-sikotahko,init_prestems,PS/sikotahko,psbound2,,,,,,,,,,sikotahko,3,init_prestems + PS/sikotahko + psbound2
-sikotahko,pers_prestems,PS/sikotahko,psbound2,,,,,,,,,,sikotahko,3,pers_prestems + PS/sikotahko + psbound2
-sikotahko,psset2,PS/sikotahko,psbound2,,,,,,,,,,sikotahko,3,psset2 + PS/sikotahko + psbound2
-sistsik,init_prestems,PS/sistsik,psbound2,,,,,,,,,,sistsik,2,init_prestems + PS/sistsik + psbound2
-sistsik,pers_prestems,PS/sistsik,psbound2,,,,,,,,,,sistsik,2,pers_prestems + PS/sistsik + psbound2
-sotam,init_prestems,PS/sotam,psbound2,,,,,,,,,,sotam,3,init_prestems + PS/sotam + psbound2
-sotam,pers_prestems,PS/sotam,psbound2,,,,,,,,,,sotam,3,pers_prestems + PS/sotam + psbound2
-sotam,psset2,PS/sotam,psbound2,,,,,,,,,,sotam,3,psset2 + PS/sotam + psbound2
+sa,"init_prestems, pers_prestems, psset2",PS/sa,psbound2,,,,,,,,,,sa,3,"init_prestems, pers_prestems, psset2 + PS/sa + psbound2"
+sik,"init_prestems, pers_prestems, psset2",PS/sik,psbound2,,,,,,,,,,sik,3,"init_prestems, pers_prestems, psset2 + PS/sik + psbound2"
+sikotahko,"init_prestems, pers_prestems, psset2",PS/sikotahko,psbound2,,,,,,,,,,sikotahko,3,"init_prestems, pers_prestems, psset2 + PS/sikotahko + psbound2"
+sistsik,"init_prestems, pers_prestems",PS/sistsik,psbound2,,,,,,,,,,sistsik,2,"init_prestems, pers_prestems + PS/sistsik + psbound2"
+sotam,"init_prestems, pers_prestems, psset2",PS/sotam,psbound2,,,,,,,,,,sotam,3,"init_prestems, pers_prestems, psset2 + PS/sotam + psbound2"
 issk,init_prestems,PS/ssk,psbound2,,,,,,,,,,issk,1,init_prestems + PS/ssk + psbound2
 issp,init_prestems,PS/ssp,psbound2,,,,,,,,,,issp,1,init_prestems + PS/ssp + psbound2
 isstsaap,init_prestems,PS/sstsaap,psbound2,,,,,,,,,,isstsaap,1,init_prestems + PS/sstsaap + psbound2
 isstsim,init_prestems,PS/sstsim,psbound2,,,,,,,,,,isstsim,1,init_prestems + PS/sstsim + psbound2
 isstsina',init_prestems,PS/sstsina',psbound2,,,,,,,,,,isstsina',1,init_prestems + PS/sstsina' + psbound2
-stam,init_prestems,PS/stam,psbound2,,,,,,,,,,stam,3,init_prestems + PS/stam + psbound2
-stam,pers_prestems,PS/stam,psbound2,,,,,,,,,,stam,3,pers_prestems + PS/stam + psbound2
-stam,psset2,PS/stam,psbound2,,,,,,,,,,stam,3,psset2 + PS/stam + psbound2
+stam,"init_prestems, pers_prestems, psset2",PS/stam,psbound2,,,,,,,,,,stam,3,"init_prestems, pers_prestems, psset2 + PS/stam + psbound2"
 imaat,pers_prestems,PS/maat,tense_prefixes,,,,,,,,,maat,@R.mode.IND@@P.neg.NEG@%^SPimaat%<,1,pers_prestems + PS/maat + tense_prefixes
 imaataommita'p,pers_prestems,PS/maataommita'p,tense_prefixes,,,,,,,,,maataommita'p,@R.mode.IND@@P.neg.NEG@%^SPimaataommita'p%<,1,pers_prestems + PS/maataommita'p + tense_prefixes
 ikata',pers_prestems,PS/kata',tense_prefixes,,,,,,,,,kata',@P.neg.NEG@%^SPikata'%<,1,pers_prestems + PS/kata' + tense_prefixes
-yahs,pers_prestems,PS/aahs,psbound2,,,,,,,,,yaahs,yahs,2,pers_prestems + PS/aahs + psbound2
-yahs,psset2,PS/aahs,psbound2,,,,,,,,,yaahs,yahs,2,psset2 + PS/aahs + psbound2
+yahs,"pers_prestems, psset2",PS/aahs,psbound2,,,,,,,,,yaahs,yahs,2,"pers_prestems, psset2 + PS/aahs + psbound2"
 aanist,pers_prestems,PS/aanist,psbound2,,,,,,,,,niit,%^SPaanist,1,pers_prestems + PS/aanist + psbound2
-opam,pers_prestems,PS/aapam,psbound2,,,,,,,,,aapam,opam,2,pers_prestems + PS/aapam + psbound2
-opam,psset2,PS/aapam,psbound2,,,,,,,,,aapam,opam,2,psset2 + PS/aapam + psbound2
-aist,pers_prestems,PS/aiist,psbound2,,,,,,,,,aiist,aist,2,pers_prestems + PS/aiist + psbound2
-aist,psset2,PS/aiist,psbound2,,,,,,,,,aiist,aist,2,psset2 + PS/aiist + psbound2
-ika,pers_prestems,PS/aka,psbound2,,,,,,,,,aka,%^SPika; i2ka,2,pers_prestems + PS/aka + psbound2
-ika,psset2,PS/aka,psbound2,,,,,,,,,aka,%^SPika; i2ka,2,psset2 + PS/aka + psbound2
-ikipp,pers_prestems,PS/ikipp,psbound2,,,,,,,,,kipp,%^ICikipp; %^ICi2kipp,2,pers_prestems + PS/ikipp + psbound2
-ikipp,psset2,PS/ikipp,psbound2,,,,,,,,,kipp,%^ICikipp; %^ICi2kipp,2,psset2 + PS/ikipp + psbound2
-iksist,pers_prestems,PS/iksist,psbound2,,,,,,,,,ksist,iksist; i2ksist,2,pers_prestems + PS/iksist + psbound2
-iksist,psset2,PS/iksist,psbound2,,,,,,,,,ksist,iksist; i2ksist,2,psset2 + PS/iksist + psbound2
-ipiihk,pers_prestems,PS/ipiihk,psbound2,,,,,,,,,piihk,ipiihk; i2piihk,2,pers_prestems + PS/ipiihk + psbound2
-ipiihk,psset2,PS/ipiihk,psbound2,,,,,,,,,piihk,ipiihk; i2piihk,2,psset2 + PS/ipiihk + psbound2
-ipii,pers_prestems,PS/ipiiw,psbound2,,,,,,,,,pii,ipiiG; i2piiG,2,pers_prestems + PS/ipiiw + psbound2
-ipii,psset2,PS/ipiiw,psbound2,,,,,,,,,pii,ipiiG; i2piiG,2,psset2 + PS/ipiiw + psbound2
+opam,"pers_prestems, psset2",PS/aapam,psbound2,,,,,,,,,aapam,opam,2,"pers_prestems, psset2 + PS/aapam + psbound2"
+aist,"pers_prestems, psset2",PS/aiist,psbound2,,,,,,,,,aiist,aist,2,"pers_prestems, psset2 + PS/aiist + psbound2"
+ika,"pers_prestems, psset2",PS/aka,psbound2,,,,,,,,,aka,%^SPika; i2ka,2,"pers_prestems, psset2 + PS/aka + psbound2"
+ikipp,"pers_prestems, psset2",PS/ikipp,psbound2,,,,,,,,,kipp,%^ICikipp; %^ICi2kipp,2,"pers_prestems, psset2 + PS/ikipp + psbound2"
+iksist,"pers_prestems, psset2",PS/iksist,psbound2,,,,,,,,,ksist,iksist; i2ksist,2,"pers_prestems, psset2 + PS/iksist + psbound2"
+ipiihk,"pers_prestems, psset2",PS/ipiihk,psbound2,,,,,,,,,piihk,ipiihk; i2piihk,2,"pers_prestems, psset2 + PS/ipiihk + psbound2"
+ipii,"pers_prestems, psset2",PS/ipiiw,psbound2,,,,,,,,,pii,ipiiG; i2piiG,2,"pers_prestems, psset2 + PS/ipiiw + psbound2"
 ikaak,pers_prestems,PS/kaak,psbound2,,,,,,,,,kaak,%^SPi2kaak,1,pers_prestems + PS/kaak + psbound2
-omaohk,pers_prestems,PS/maohk,psbound2,,,,,,,,,maohk,omaohk,2,pers_prestems + PS/maohk + psbound2
-omaohk,psset2,PS/maohk,psbound2,,,,,,,,,maohk,omaohk,2,psset2 + PS/maohk + psbound2
-otoom,pers_prestems,PS/matoom,psbound2,,,,,,,,,matoom,otoom,2,pers_prestems + PS/matoom + psbound2
-otoom,psset2,PS/matoom,psbound2,,,,,,,,,matoom,otoom,2,psset2 + PS/matoom + psbound2
+omaohk,"pers_prestems, psset2",PS/maohk,psbound2,,,,,,,,,maohk,omaohk,2,"pers_prestems, psset2 + PS/maohk + psbound2"
+otoom,"pers_prestems, psset2",PS/matoom,psbound2,,,,,,,,,matoom,otoom,2,"pers_prestems, psset2 + PS/matoom + psbound2"
 imatt,pers_prestems,PS/matt,psbound2,,,,,,,,,matt,%^SPimatt,1,pers_prestems + PS/matt + psbound2
-yiistap,pers_prestems,PS/miistap,psbound2,,,,,,,,,miistap,yiistap,2,pers_prestems + PS/miistap + psbound2
-yiistap,psset2,PS/miistap,psbound2,,,,,,,,,miistap,yiistap,2,psset2 + PS/miistap + psbound2
-i'k,pers_prestems,PS/mi'k,psbound2,,,,,,,,,mi'k,i'k; i2'k,2,pers_prestems + PS/mi'k + psbound2
-i'k,psset2,PS/mi'k,psbound2,,,,,,,,,mi'k,i'k; i2'k,2,psset2 + PS/mi'k + psbound2
-isam,pers_prestems,PS/misam,psbound2,,,,,,,,,misam,isam,2,pers_prestems + PS/misam + psbound2
-isam,psset2,PS/misam,psbound2,,,,,,,,,misam,isam,2,psset2 + PS/misam + psbound2
+yiistap,"pers_prestems, psset2",PS/miistap,psbound2,,,,,,,,,miistap,yiistap,2,"pers_prestems, psset2 + PS/miistap + psbound2"
+i'k,"pers_prestems, psset2",PS/mi'k,psbound2,,,,,,,,,mi'k,i'k; i2'k,2,"pers_prestems, psset2 + PS/mi'k + psbound2"
+isam,"pers_prestems, psset2",PS/misam,psbound2,,,,,,,,,misam,isam,2,"pers_prestems, psset2 + PS/misam + psbound2"
 iniit,pers_prestems,PS/niit,psbound2,,,,,,,,,niit,%^SPiniit,1,pers_prestems + PS/niit + psbound2
-iit,pers_prestems,PS/niit,psbound2,,,,,,,,,niit; iniit,iit; i2it,2,pers_prestems + PS/niit + psbound2
-iit,psset2,PS/niit,psbound2,,,,,,,,,niit; iniit,iit; i2it,2,psset2 + PS/niit + psbound2
+iit,"pers_prestems, psset2",PS/niit,psbound2,,,,,,,,,niit; iniit,iit; i2it,2,"pers_prestems, psset2 + PS/niit + psbound2"
 omoht,pers_prestems,PS/oht,psbound2,,,,,,,,,iiht,%^SPomoht,1,pers_prestems + PS/oht + psbound2
-omaa,pers_prestems,PS/omaa,psbound2,,,,,,,,,iimaa,omaa,2,pers_prestems + PS/omaa + psbound2
-omaa,psset2,PS/omaa,psbound2,,,,,,,,,iimaa,omaa,2,psset2 + PS/omaa + psbound2
-ohsi,pers_prestems,PS/oohsi,psbound2,,,,,,,,,oohsi,ohsi,2,pers_prestems + PS/oohsi + psbound2
-ohsi,psset2,PS/oohsi,psbound2,,,,,,,,,oohsi,ohsi,2,psset2 + PS/oohsi + psbound2
-ipoohsap,pers_prestems,PS/poohsap,psbound2,,,,,,,,,poohsap,ipoohsap; i2poohsap,2,pers_prestems + PS/poohsap + psbound2
-ipoohsap,psset2,PS/poohsap,psbound2,,,,,,,,,poohsap,ipoohsap; i2poohsap,2,psset2 + PS/poohsap + psbound2
-ssk,pers_prestems,PS/ssk,psbound2,,,,,,,,,issk,ssk,2,pers_prestems + PS/ssk + psbound2
-ssk,psset2,PS/ssk,psbound2,,,,,,,,,issk,ssk,2,psset2 + PS/ssk + psbound2
-ssp,pers_prestems,PS/ssp,psbound2,,,,,,,,,issp,ssp,2,pers_prestems + PS/ssp + psbound2
-ssp,psset2,PS/ssp,psbound2,,,,,,,,,issp,ssp,2,psset2 + PS/ssp + psbound2
-sstsaap,pers_prestems,PS/sstsaap,psbound2,,,,,,,,,isstsaap,sstsaap,2,pers_prestems + PS/sstsaap + psbound2
-sstsaap,psset2,PS/sstsaap,psbound2,,,,,,,,,isstsaap,sstsaap,2,psset2 + PS/sstsaap + psbound2
-sstsim,pers_prestems,PS/sstsim,psbound2,,,,,,,,,isstsim,sstsim,2,pers_prestems + PS/sstsim + psbound2
-sstsim,psset2,PS/sstsim,psbound2,,,,,,,,,isstsim,sstsim,2,psset2 + PS/sstsim + psbound2
-sstsina',pers_prestems,PS/sstsina',psbound2,,,,,,,,,isstsina',sstsina',2,pers_prestems + PS/sstsina' + psbound2
-sstsina',psset2,PS/sstsina',psbound2,,,,,,,,,isstsina',sstsina',2,psset2 + PS/sstsina' + psbound2
+omaa,"pers_prestems, psset2",PS/omaa,psbound2,,,,,,,,,iimaa,omaa,2,"pers_prestems, psset2 + PS/omaa + psbound2"
+ohsi,"pers_prestems, psset2",PS/oohsi,psbound2,,,,,,,,,oohsi,ohsi,2,"pers_prestems, psset2 + PS/oohsi + psbound2"
+ipoohsap,"pers_prestems, psset2",PS/poohsap,psbound2,,,,,,,,,poohsap,ipoohsap; i2poohsap,2,"pers_prestems, psset2 + PS/poohsap + psbound2"
+ssk,"pers_prestems, psset2",PS/ssk,psbound2,,,,,,,,,issk,ssk,2,"pers_prestems, psset2 + PS/ssk + psbound2"
+ssp,"pers_prestems, psset2",PS/ssp,psbound2,,,,,,,,,issp,ssp,2,"pers_prestems, psset2 + PS/ssp + psbound2"
+sstsaap,"pers_prestems, psset2",PS/sstsaap,psbound2,,,,,,,,,isstsaap,sstsaap,2,"pers_prestems, psset2 + PS/sstsaap + psbound2"
+sstsim,"pers_prestems, psset2",PS/sstsim,psbound2,,,,,,,,,isstsim,sstsim,2,"pers_prestems, psset2 + PS/sstsim + psbound2"
+sstsina',"pers_prestems, psset2",PS/sstsina',psbound2,,,,,,,,,isstsina',sstsina',2,"pers_prestems, psset2 + PS/sstsina' + psbound2"
 yaak,tense_prefixes,PS/yaak,prestems,,,,,,,,,aak,@R.pos.VERB@@D.mode.IMP@yaak%<,1,tense_prefixes + PS/yaak + prestems
 ikaa,psset1,PS/ikaa,psbound1,,,,,,,,,,%^SPikaa,1,psset1 + PS/ikaa + psbound1
 anist,psset2,PS/aanist,psbound2,,,,,,,,,niit; aanist,anist,1,psset2 + PS/aanist + psbound2
