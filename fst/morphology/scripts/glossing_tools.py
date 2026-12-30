@@ -42,7 +42,7 @@ def addFlagsToMultichars(flags, multichar_path, filename):
 def loadLookupTable(csv_path):
     '''
     given a path to a morpheme-lookup csv, load the csv to a pandas df
-    returns df 
+    returns dict with str values and dict keys: {'morpheme': {'gloss1': 'a', 'gloss2': 'b'}}
     '''
     if Path(csv_path).exists():
         try: 
@@ -50,13 +50,16 @@ def loadLookupTable(csv_path):
         except Exception as e:
             print(f"WARNING: unable to open lookup csv at {csv_path} - check for unknown characters")
             return {}
-        
-        lookup_dict = pd.Series(lookup_table['gloss1'].values,index=lookup_table['morpheme']).to_dict()
 
     else:
         print(f"WARNING: no lookup csv exists at {csv_path}")
         return {}
-        
+
+    lookup_table['morpheme'] = lookup_table['morpheme'] + lookup_table['key']
+    lookup_table = lookup_table[['morpheme','gloss1','gloss2', 'fst tag', 'original morpheme', 'continuation', 'lexicon+continuation']] 
+    lookup_table = lookup_table.set_index(['morpheme'])
+    lookup_dict = lookup_table.to_dict(orient='index')
+
     return lookup_dict
 
 
@@ -78,6 +81,10 @@ def morfsFromLine(line, triggers):
     clean_tag = ""
     left_side = ""
     right_side = ""
+    continuation = ""
+
+    if "LEXICON" in line:
+        left_side = line.lower()
     
     # extract underlying morphemes from lexc
     match = re.match(contentful_line_re, line) 
@@ -87,6 +94,7 @@ def morfsFromLine(line, triggers):
         right_side = split[1] # grab everything after the colon
 
         original_morf = right_side.split()[0]  # grab first word after the colon 
+        continuation = right_side.split()[1].lower()
         morf = re.sub(flags_re, r"", original_morf)
         morf = re.sub(triggers_re, r"", morf)
         clean_morf = re.sub(symbols_re, r"", morf) # remove flag diacritics and symbols 
@@ -94,6 +102,44 @@ def morfsFromLine(line, triggers):
         tag = re.sub(flags_re, r"", left_side)
         clean_tag = tag.replace("+", "")
 
-    return original_morf, clean_morf, clean_tag, left_side, right_side
+    return original_morf, clean_morf, clean_tag, left_side, right_side, continuation
 
 
+def checkIfAllElemsSame(string):
+    '''
+    take a string separated by semicolons (the format seen in lookup_csvs) and check if all elements in the "list"
+    are the same
+    '''
+    assert isinstance(str, string)
+    lst = str(string).split(";")
+
+    if len(lst) == 1: 
+        return True
+
+    new_lst = []
+    for elem in lst: 
+        new_lst.append(elem.strip())
+    
+    if len(set(new_lst)) == 1:
+        return True
+    return False
+
+def combineLexica(lst):
+    '''
+    helper function for combining init_prestems, pers_prestems, and psset1/2 labels
+    when processing lexicon information
+    '''
+    assert isinstance(lst, list)
+
+    to_combine = ["init_prestems", "pers_prestems", "psset1", "psset2"]
+    found = [elem for elem in to_combine if elem in lst]
+    if not found:
+        return lst
+
+    res = []
+    combined = ", ".join(found)
+
+    for elem in lst:
+        res.append(combined) if elem in to_combine else res.append(elem)
+        
+    return res
