@@ -1,7 +1,0 @@
-,morpheme,gloss1,gloss2,gloss3,underlying,allomorphs,variants,fst allomorphs,fst tag,original morpheme,count,source,notes,Unnamed: 13
-2,mo,ben(.ta?),,,,omo,,,VAIDer/BnfVTA; VTIDer/BnfVTA,@R.pos.VERB@@P.class.VTA@%>mo; @R.pos.VERB@@P.class.VTA@%>mo,2,"Frantz (2017), Genee (2021-)",confirmed allomorphs in frantz. Todo: determine underlying,
-3,omo,ben,,,,mo,,mo; mo,VAIDer/BnfVTA; VTIDer/BnfVTA; VTADer/BnfVTA,@R.pos.VERB@@P.class.VTA@%>omo; @R.pos.VERB@@P.class.VTA@%>omo; @R.pos.VERB@@P.class.VTA@%>%^BNFomo,3,"BNTC on Korp, Frantz (2017), Genee (2021-)","Q: how to gloss? Inferred from caus.ta + Frantz notation ben(TA). Note: confirmed allomorphs in frantz. Q: ""applicative (benefactive)"" in dictionary",
-14,hpinnaana,1pl,,,,hpinnaan,,,1Pl; 1Pl%0SgO,@R.person.NI@%>hpinnaana; @R.person.NI@%>hpinnaana,2,"BNTC on Korp, Frantz (2017)","Frantz: The final a of -hpinnaana and -o'pa is a predictable addition after an otherwise word-final consonant, rather than part of these morphemes per se",
-15,hpinnaan,1pl,,,,hpinnaana,,hpinnaana,1Pl,@R.person.NI@%>hpinnaan,1,"BNTC on Korp, Frantz (2017)",todo: allomorphy?,
-16,o'pa,21,21:cn?,,o'p,o'p,,,21Pl,@R.person.NULL@%>o'pa,1,"BNTC on Korp, Frantz (2017)","Q: o'p and o'pa exact same ? (hard to find o'pa glossed as 2:1.cn) Frantz: The final a of -hpinnaana and -o'pa is a predictable addition after an otherwise word-final consonant, rather than part of these morphemes per se",
-17,o'p,21,21:cn,,,o'pa,,o'pa,21Pl; Der/Nom5,@R.person.NULL@%>o'p; %>o'p,2,"Smith (2025), BNTC on Korp, Frantz (2017)",,
